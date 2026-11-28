@@ -1,18 +1,24 @@
 import type { AcademicYear, Subject } from './types';
 
 /** Subjects of every year, in the order the year columns show them. */
+
+/** First year */
+/** First semester */
+
 const fundamentalsOfComputerScience: Subject = {
   id: '111',
   name: 'Fundamentals Of Computer Science',
   description:
-    'Basics of OS, programming, networks and databases. Linux environments and C++ programming paradigms.',
+    'Basics of OS, programming, networks and databases. Linux environments and C++ introduction.',
   projects: [
     {
       title:
-        'Coursework on virtual machines, with GitHub, C++, CMake, Doxygen and VS Code',
+        'Coursework on virtual machines, with GitHub, C++, CMake and Doxygen',
       summary:
         'Bash commands and C++ exercises on Jutge, Exercism and other platforms. Google style guide.',
-      directories: [{ path: 'assets/projects/fundamentals-cpp' }],
+      directories: [
+        { path: 'assets/projects/fundamentals-of-computer-science' },
+      ],
     },
   ],
 };
@@ -69,10 +75,14 @@ const businessOrganization: Subject = {
       title: 'Group project',
       summary:
         'Aula Empresarial: a business model built from scratch, applying the theory of the subject.',
-      files: [{ path: 'assets/projects/aula-empresarial.pdf' }],
+      files: [
+        { path: 'assets/projects/business-organization/aula-empresarial.pdf' },
+      ],
     },
   ],
 };
+
+/** Second semester */
 
 const algorithmsAndDataStructure: Subject = {
   id: '121',
@@ -82,7 +92,8 @@ const algorithmsAndDataStructure: Subject = {
   projects: [
     {
       title: 'Coursework, with Visual Studio Code',
-      summary: 'No content recorded.',
+      summary: 'C++ class design to model the data structures.',
+      directories: [{ path: 'assets/projects/algorithms-and-data-structure' }],
     },
   ],
 };
@@ -96,7 +107,7 @@ const computerPrinciples: Subject = {
     {
       title: 'Coursework, with QtSpim in MIPS32 assembly',
       summary: 'MIPS32 programs and subroutines.',
-      directories: [{ path: 'assets/projects/fundamentals-assembly' }],
+      directories: [{ path: 'assets/projects/computer-principles' }],
     },
   ],
 };
@@ -115,7 +126,7 @@ const optimization: Subject = {
       title: 'Coursework: digital representation of graphs, with C++',
       summary:
         'Completion of C++ programs that solve graph problems: Kruskal and PDM.',
-      directories: [{ path: 'assets/projects/graphs-cpp' }],
+      directories: [{ path: 'assets/projects/optimization/graphs-cpp' }],
     },
   ],
 };
@@ -131,10 +142,18 @@ const electronicAndDigitalSystems: Subject = {
       summary:
         'Simulation of logic functions and of a random counter, also run on a development board based on a Xilinx Artix-7 FPGA.',
       files: [
-        { path: 'assets/projects/report-logic-functions.docx.pdf' },
-        { path: 'assets/projects/report-random-counter.pdf' },
+        {
+          path: 'assets/projects/electronic-and-digital-systems/report-logic-functions.pdf',
+        },
+        {
+          path: 'assets/projects/electronic-and-digital-systems/report-random-counter.pdf',
+        },
       ],
-      directories: [{ path: 'assets/projects/simulations-vhdl' }],
+      directories: [
+        {
+          path: 'assets/projects/electronic-and-digital-systems/simulations-vhdl',
+        },
+      ],
     },
   ],
 };
@@ -151,9 +170,15 @@ const engineeringGraphics: Subject = {
       summary:
         'Introduction to 3D modelling, custom 3D design and graphics challenges.',
       files: [
-        { path: 'assets/projects/report-point-clouds-3D-meshes.pdf' },
-        { path: 'assets/projects/report-custom-3d-design.pdf' },
-        { path: 'assets/projects/report-graphics-challenges.pdf' },
+        {
+          path: 'assets/projects/engineering-graphics/report-point-clouds-3D-meshes.pdf',
+        },
+        {
+          path: 'assets/projects/engineering-graphics/report-custom-3d-design.pdf',
+        },
+        {
+          path: 'assets/projects/engineering-graphics/report-graphics-challenges.pdf',
+        },
       ],
     },
     {
@@ -161,12 +186,15 @@ const engineeringGraphics: Subject = {
       summary: 'Virtual tour of an engineering project.',
       files: [
         {
-          path: 'assets/projects/report-engineering-project-virtual-tour.pdf',
+          path: 'assets/projects/engineering-graphics/report-engineering-project-virtual-tour.pdf',
         },
       ],
     },
   ],
 };
+
+/** Second year */
+/** First semester */
 
 const statics: Subject = {
   id: '211',
@@ -228,6 +256,8 @@ const technicalEnglish: Subject = {
   ],
 };
 
+/** Second semester */
+
 const advancedAlgorithmsAndDataStructure: Subject = {
   id: '221',
   name: 'Advanced Algorithms and Data Structure',
@@ -287,6 +317,9 @@ const codeOfEthicsAndLegalAspects: Subject = {
     },
   ],
 };
+
+/** Third year */
+/** First semester */
 
 const databases: Subject = {
   id: '311',
@@ -348,6 +381,8 @@ const informaticProjectManagement: Subject = {
   ],
 };
 
+/** Second semester */
+
 const languageProcessors: Subject = {
   id: '321',
   name: 'Language Processors',
@@ -408,6 +443,9 @@ const intelligentDataProcessing: Subject = {
   ],
 };
 
+/** Fourth year */
+/** First semester */
+
 const computerVision: Subject = {
   id: '411',
   name: 'Computer Vision',
@@ -467,6 +505,8 @@ const computationalComplexity: Subject = {
     },
   ],
 };
+
+/** Second semester */
 
 const emotionalIntelligence: Subject = {
   id: '421',

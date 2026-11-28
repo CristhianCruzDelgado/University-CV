@@ -75,14 +75,17 @@ All content lives in `content/years.ts`. Each subject is a constant with an
   summary: 'Short summary.',
   link: 'https://github.com/owner/repository',
   files: [
-    { path: 'assets/projects/report.pdf' },
-    { path: 'assets/projects/slides.pdf', label: 'Slides' },
+    { path: 'assets/projects/subject-name/report.pdf' },
+    { path: 'assets/projects/subject-name/slides.pdf', label: 'Slides' },
   ],
-  directories: [{ path: 'assets/projects/source-code' }],
+  directories: [{ path: 'assets/projects/subject-name/source-code' }],
 },
 ```
 
 - `path` is relative to the repository root.
+- Keep each subject's files in its own folder,
+  `assets/projects/<subject-name>/`, named after the subject in lowercase
+  kebab-case.
 - `label` is optional. Without it, the link shows the file or folder name.
 - Files open on GitHub at `/blob/main/<path>` and folders at
   `/tree/main/<path>`. The repository URL is set once, in `REPOSITORY_URL`
@@ -119,9 +122,10 @@ warnings.
 npm run build
 ```
 
-The build writes the site to `docs/`, copies `assets/` and `public/` into it,
-and empties `docs/` first. Commit `docs/` together with `src/` and `content/`,
-because GitHub Pages serves the committed files.
+The build writes the site to `docs/`, copies `public/` into it, and empties
+`docs/` first. Project files are not copied: the site links to them on GitHub,
+so `assets/` is published by committing it. Commit `docs/` together with
+`src/` and `content/`, because GitHub Pages serves the committed files.
 
 ## Publish to GitHub Pages
 
