@@ -1,0 +1,185 @@
+# Available Gemini Clients
+
+## Terminal Clients
+
+### Amfora
+* **Description**: feature-rich Gemini client for the terminal
+* **Platform**: Linux, macOS, Windows
+* **Language**: Go
+* **Features**:
+  * Keyboard navigation
+  * Bookmark support
+  * Browsing history
+  * File downloads
+  * Customisable configuration
+* **Install**: go install github.com/makeworld-the-better-one/amfora@latest
+* **Usage**: amfora gemini://example.com
+
+=> https://github.com/makeworld-the-better-one/amfora Amfora repository
+
+### Bombadillo
+* **Description**: multi-protocol client (Gemini, Gopher, Finger)
+* **Platform**: Linux, macOS, BSD
+* **Language**: Go
+* **Features**:
+  * Support for several protocols
+  * Vim-style interface
+  * Bookmarks and history
+  * Command-line mode
+* **Install**: go install tildegit.org/sloum/bombadillo@latest
+* **Usage**: bombadillo gemini://example.com
+
+=> https://tildegit.org/sloum/bombadillo Bombadillo repository
+
+### Telescope
+* **Description**: minimalist Gemini client for the terminal
+* **Platform**: Linux, macOS, BSD
+* **Language**: C
+* **Features**:
+  * Very light and fast
+  * Simple interface
+  * Configured through a file
+* **Install**: build from source
+* **Usage**: telescope gemini://example.com
+
+=> https://telescope.omarpolo.com/ Telescope website
+
+## Graphical Clients (GUI)
+
+### Lagrange
+* **Description**: a beautiful, modern Gemini client
+* **Platform**: Linux, macOS, Windows, iOS
+* **Language**: C
+* **Features**:
+  * Elegant graphical interface
+  * Custom font support
+  * Colour themes
+  * Multiple tabs
+  * Bookmarks and feeds
+  * Identities (client certificates)
+* **Install**: download a binary or build it
+* **Usage**: intuitive graphical interface
+
+=> https://gmi.skyjake.fi/lagrange/ Official Lagrange website
+
+### Kristall
+* **Description**: multi-protocol client with a GUI
+* **Platform**: Linux, Windows
+* **Language**: C++ (Qt)
+* **Features**:
+  * Support for Gemini, HTTP, HTTPS, Gopher, Finger
+  * Native Qt interface
+  * Bookmarks
+  * Favourites
+* **Install**: build from source
+* **Usage**: graphical interface
+
+=> https://github.com/MasterQ32/kristall Kristall repository
+
+### Castor
+* **Description**: Gemini client for web browsers
+* **Platform**: any with a modern browser
+* **Language**: Rust (compiled to WebAssembly)
+* **Features**:
+  * Runs in the browser
+  * No installation needed
+  * Modern web interface
+* **Usage**: open it on the web
+
+=> https://git.sr.ht/~julienxx/castor Castor repository
+
+## Mobile Clients
+
+### Lagrange (iOS)
+* **Description**: iOS version of the Lagrange client
+* **Platform**: iOS, iPadOS
+* **Features**:
+  * Same features as the desktop version
+  * Optimised for touch
+  * Bookmark sync
+* **Install**: App Store
+
+### Ariane
+* **Description**: Gemini client for Android
+* **Platform**: Android
+* **Language**: Kotlin
+* **Features**:
+  * Material Design interface
+  * Bookmarks
+  * History
+  * Content sharing
+* **Install**: F-Droid or Google Play
+
+=> https://oppen.digital/software/ariane/ Ariane website
+
+### Elaho
+* **Description**: Gemini client for iOS
+* **Platform**: iOS
+* **Features**:
+  * Native iOS design
+  * Bookmarks and history
+  * Certificate support
+* **Install**: App Store
+
+## Programmatic Clients
+
+### gemget
+* **Description**: wget-style command-line client
+* **Platform**: any with Python
+* **Language**: Python
+* **Usage**: gemget gemini://example.com/file.gmi
+
+### curl (experimental)
+* **Description**: curl with Gemini support (experimental)
+* **Note**: requires a special build
+
+## Web Browsers with Gemini Support
+
+### Agregore
+* **Description**: browser for peer-to-peer protocols
+* **Platform**: Linux, macOS, Windows
+* **Features**:
+  * Support for Gemini, IPFS, Hypercore
+  * Built on Electron
+  * Familiar web interface
+
+=> https://agregore.mauve.moe/ Agregore website
+
+## Browser Extensions
+
+### Gemini Proxy
+* **Description**: extensions that show Gemini pages in web browsers
+* **How it works**: HTTP to Gemini proxy
+* **Note**: not the recommended native experience
+
+## Recommendations
+
+### For Beginners
+* **GUI**: Lagrange - beautiful and easy to use
+* **Terminal**: Amfora - feature-rich
+
+### For Purists
+* **Terminal**: Telescope - minimalist and fast
+* **GUI**: Kristall - multi-protocol
+
+### For Mobile
+* **iOS**: Lagrange or Elaho
+* **Android**: Ariane
+
+## Build Your Own Client
+
+Gemini clients are relatively easy to implement:
+
+* Simple protocol
+* No JavaScript or CSS
+* All you need is:
+  * TCP sockets
+  * TLS/SSL
+  * A basic Gemtext parser
+
+=> /docs/client_example.txt See example code in Python
+
+## Resources
+
+=> gemini://gemini.circumlunar.space/clients.html Full list of clients
+=> gemini://gemini.circumlunar.space/software/ Gemini software

@@ -135,7 +135,7 @@ function buildResourceItem(
   resource: ProjectResource,
   kind: ResourceKind,
 ): HTMLLIElement {
-  const label = resource.label ?? getPathName(resource.path);
+  const name = getPathName(resource.path);
   const anchor = createExternalLink(
     '',
     kind.buildUrl(resource.path),
@@ -148,7 +148,7 @@ function buildResourceItem(
       className: VISUALLY_HIDDEN_CLASS,
       text: kind.spokenPrefix,
     }),
-    createElement('span', { className: 'resource-label', text: label }),
+    createElement('span', { className: 'resource-name', text: name }),
   );
   const item = createElement('li', { className: 'resources-item' });
   item.append(anchor);

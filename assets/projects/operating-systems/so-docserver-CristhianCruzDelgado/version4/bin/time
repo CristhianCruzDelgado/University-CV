@@ -1,0 +1,88 @@
+#!/bin/bash
+
+# Operating Systems
+# Cristhian Adoney Cruz Delgado
+
+DATE=$(date +"%x %r%Z")
+
+Show_time() {
+  echo
+  echo "    Date: $DATE"
+  echo "    Refresh by: $USER"
+  echo
+}
+
+Show_envs() {
+  echo
+  echo "    Request path: $REQUEST_PATH"
+  echo "    Request path: $SERVER_BASEDIR"
+  echo "    Request path: $REMOTE_PORT"
+  echo "    Request path: $REMOTE_IP"
+  echo
+}
+
+# Script
+
+Show_time
+
+Show_envs
+
+echo
+echo
+echo
+echo
+echo
+
+echo
+echo
+echo
+echo
+echo
+
+echo
+echo
+echo
+echo
+echo
+
+echo
+echo
+echo
+echo
+echo
+
+echo
+echo
+echo
+echo
+echo
+
+echo
+echo
+echo
+echo
+echo
+
+echo
+echo
+echo
+echo
+echo
+
+echo
+echo
+echo
+echo
+echo
+
+echo
+echo
+echo
+echo
+echo
+
+echo
+echo
+echo
+echo
+echo

@@ -1,0 +1,13 @@
+#!/bin/bash
+
+# Operating Systems
+# Cristhian Adoney Cruz Delgado
+
+DATE=$(date +"%x %r%Z")
+
+Show_time() {
+  echo
+  echo "    Date: $DATE"
+  echo "    Refresh by: $USER"
+  echo
+}

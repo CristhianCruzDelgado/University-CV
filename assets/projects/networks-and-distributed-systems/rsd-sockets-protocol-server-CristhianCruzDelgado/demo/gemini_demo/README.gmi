@@ -1,0 +1,39 @@
+# Welcome to the Gemini Demo Server
+
+This is a sample Gemini server that demonstrates this modern Internet protocol.
+
+## What is Gemini?
+
+Gemini is an Internet protocol designed in 2019 as a middle ground between Gopher and HTTP. It is lighter than the modern Web but more capable than Gopher.
+
+## Main features:
+
+* URL-based navigation
+* Simple text-based protocol
+* Support for different MIME types
+* Native text format: Gemtext (.gmi)
+* Designed for privacy and simplicity
+
+## Contents of this server:
+
+=> /docs/history.gmi History of the Gemini protocol
+=> /docs/protocol.gmi Technical specification
+=> /docs/clients.gmi Available Gemini clients
+=> /docs/client_example.txt Example code in Python
+
+## Sample files:
+
+=> /index.html HTML demo page
+=> /gemini_spec.pdf Specification in PDF
+=> /images/gemini_logo.png Gemini logo
+
+## Gemtext format
+
+This file is written in Gemtext, the native format of Gemini. It is simple and readable:
+
+* Lines that start with # are headings
+* Lines that start with => are links
+* Lines that start with * are list items
+* Normal text is just text
+
+Enjoy exploring this Gemini server!

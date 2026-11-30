@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Demo Server</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            padding: 40px;
+        }
+        
+        h1 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+            text-align: center;
+        }
+        
+        h2 {
+            color: #764ba2;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .highlight {
+            background: linear-gradient(120deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .highlight h3 {
+            margin-bottom: 10px;
+        }
+        
+        ul {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .code-block {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            color: #666;
+        }
+        
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Gemini Demo Server</h1>
+        
+        <div class="highlight">
+            <h3>Welcome to the Gemini Protocol!</h3>
+            <p>This is an HTML file served over the Gemini protocol, showing that the server can handle different MIME types.</p>
+        </div>
+        
+        <h2>What is Gemini?</h2>
+        <p>
+            Gemini is a modern Internet protocol designed in 2019 as a middle ground between
+            Gopher and HTTP. It combines the simplicity of Gopher with some modern features,
+            creating a browsing experience focused on content and privacy.
+        </p>
+        
+        <h2>Main Features</h2>
+        <ul>
+            <li><strong>Simplicity:</strong> a minimalist protocol that is easy to implement</li>
+            <li><strong>Privacy:</strong> no cookies, no JavaScript, no tracking</li>
+            <li><strong>Security:</strong> TLS mandatory in production</li>
+            <li><strong>Gemtext:</strong> a simple, readable native markup format</li>
+            <li><strong>MIME types:</strong> support for different file types</li>
+        </ul>
+        
+        <h2>Example Gemini Request</h2>
+        <div class="code-block">
+gemini://localhost:1965/index.html\r\n
+        </div>
+        
+        <h2>Example Response</h2>
+        <div class="code-block">
+20 text/html\r\n
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+...
+        </div>
+        
+        <h2>Contents of this Server</h2>
+        <p>This demo server includes:</p>
+        <ul>
+            <li><code>README.gmi</code> - main page in Gemtext format</li>
+            <li><code>docs/</code> - documentation about the Gemini protocol</li>
+            <li><code>index.html</code> - this HTML page</li>
+            <li><code>gemini_spec.pdf</code> - specification in PDF</li>
+            <li><code>images/</code> - sample images</li>
+        </ul>
+        
+        <h2>Recommended Gemini Clients</h2>
+        <ul>
+            <li><strong>Lagrange:</strong> a beautiful, modern graphical client</li>
+            <li><strong>Amfora:</strong> a feature-rich terminal client</li>
+            <li><strong>Bombadillo:</strong> a multi-protocol terminal client</li>
+            <li><strong>Kristall:</strong> a cross-platform Qt client</li>
+        </ul>
+        
+        <h2>Further Resources</h2>
+        <p>
+            For more information about the Gemini protocol, visit:
+        </p>
+        <ul>
+            <li><a href="https://gemini.circumlunar.space/">Project Gemini</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Gemini_(protocol)">Gemini on Wikipedia</a></li>
+        </ul>
+        
+        <div class="footer">
+            <p>Gemini Demo Server | Gemini Protocol</p>
+            <p>This file shows MIME type support in Gemini</p>
+        </div>
+    </div>
+</body>
+</html>

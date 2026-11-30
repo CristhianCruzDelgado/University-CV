@@ -1,0 +1,48 @@
+Gopher Protocol Specification (RFC 1436)
+========================================
+
+REQUEST FORMAT:
+The client sends a selector followed by CR+LF:
+  <selector><CR><LF>
+
+Examples:
+  /                    (root directory)
+  /docs/file.txt       (specific file)
+  /images/             (subdirectory)
+
+RESPONSE FORMAT:
+
+For files:
+  - The file contents are sent directly
+  - The connection closes when done
+
+For directories (menus):
+  - Each line is one item
+  - Format: <type><text><TAB><selector><TAB><host><TAB><port><CR><LF>
+  - Ends with a dot on its own line: .<CR><LF>
+
+ITEM TYPES:
+  0 - Text file
+  1 - Directory/menu
+  3 - Error
+  9 - Binary file
+  g - GIF image
+  I - Image (other formats)
+  h - HTML file
+  i - Informational text (not selectable)
+
+MENU EXAMPLE:
+  iDemo Server	fake	fake	0
+  i	fake	fake	0
+  0README.txt	/README.txt	localhost	7070
+  1Documents	/docs	localhost	7070
+  9file.zip	/files/file.zip	localhost	7070
+  .
+
+STANDARD PORT:
+  The standard Gopher port is 70, although any port can be used.
+
+SECURITY:
+  - Validate selectors to prevent traversal attacks
+  - Reject selectors containing ".."
+  - Limit the length of selectors

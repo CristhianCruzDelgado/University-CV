@@ -54,7 +54,7 @@ export function buildDirectoryUrl(path: string): string {
 /**
  * Returns the last segment of a repository path: the file or folder name.
  * @param path Path relative to the repository root.
- * @returns The name shown when a resource has no label.
+ * @returns The file or folder name, which the resource link shows.
  */
 export function getPathName(path: string): string {
   const segments = path.split(PATH_SEPARATOR).filter((part) => part !== '');

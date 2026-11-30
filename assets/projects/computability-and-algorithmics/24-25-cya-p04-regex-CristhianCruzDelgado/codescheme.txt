@@ -1,0 +1,44 @@
+PROGRAM: scheme.cc
+DESCRIPTION:
+/* Universidad de La Laguna
+ * Escuela Superior de Ingeniería y Tecnología
+ * Bachelor's Degree in Computer Engineering
+ * Subject: Computability and Algorithmics
+ * Year: 2nd
+ * Lab 4: regex
+ * Author: Cristhian Adoney Cruz Delgado
+ * Email: alu0101648293@ull.edu.es
+ * Date: 29/09/2024
+ * File scheme.cc: implementation file.
+ */
+
+VARIABLES:
+[LINE 164] INT: line_num = 1
+
+STATEMENTS:
+[LINE 167] LOOP: while
+
+MAIN:
+False
+
+COMMENTS:
+[LINE 1-11]
+/* Universidad de La Laguna
+ * Escuela Superior de Ingeniería y Tecnología
+ * Bachelor's Degree in Computer Engineering
+ * Subject: Computability and Algorithmics
+ * Year: 2nd
+ * Lab 4: regex
+ * Author: Cristhian Adoney Cruz Delgado
+ * Email: alu0101648293@ull.edu.es
+ * Date: 29/09/2024
+ * File scheme.cc: implementation file.
+ */
+[LINE 15] // Comment implementation
+[LINE 40] // Variable implementation
+[LINE 80] // Statement implementation
+[LINE 97] // Default onstructor
+[LINE 100] // Destructor
+[LINE 103] // Getters
+[LINE 111] // Setters
+[LINE 129] // input/output stream operator

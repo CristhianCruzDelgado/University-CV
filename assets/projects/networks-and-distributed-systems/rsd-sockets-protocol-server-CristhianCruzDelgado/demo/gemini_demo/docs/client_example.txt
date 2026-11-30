@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+"""
+Simple Gemini Client in Python
+==============================
+
+This is a basic example of how to implement a Gemini client.
+It shows the core concepts of the protocol.
+
+Usage:
+    python3 gemini_client.py gemini://example.com/path
+"""
+
+import socket
+import ssl
+import sys
+from urllib.parse import urlparse
+
+
+def parse_gemini_url(url):
+    """
+    Parses a Gemini URL and extracts its components.
+    
+    Args:
+        url: complete URL (e.g. gemini://example.com:1965/path)
+    
+    Returns:
+        tuple: (host, port, path)
+    """
+    if not url.startswith('gemini://'):
+        raise ValueError("The URL must start with gemini://")
+    
+    parsed = urlparse(url)
+    host = parsed.hostname
+    port = parsed.port or 1965  # Default port
+    path = parsed.path or '/'
+    
+    return host, port, path
+
+
+def fetch_gemini(url, verify_ssl=False):
+    """
+    Sends a Gemini request and returns the response.
+    
+    Args:
+        url: complete Gemini URL
+        verify_ssl: whether to verify SSL certificates (False for development)
+    
+    Returns:
+        tuple: (status_code, meta, content)
+    """
+    # Parse the URL
+    host, port, path = parse_gemini_url(url)
+    
+    # Create a TCP socket
+    sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    
+    # Set up the SSL/TLS context
+    context = ssl.create_default_context()
+    if not verify_ssl:
+        # For development: accept self-signed certificates
+        context.check_hostname = False
+        context.verify_mode = ssl.CERT_NONE
+    
+    # Wrap the socket with TLS
+    secure_sock = context.wrap_socket(sock, server_hostname=host)
+    
+    try:
+        # Connect to the server
+        secure_sock.connect((host, port))
+        
+        # Build and send the request
+        # Format: gemini://host/path\r\n
+        request = f"{url}\r\n"
+        secure_sock.sendall(request.encode('utf-8'))
+        
+        # Read the response
+        response = b''
+        while True:
+            chunk = secure_sock.recv(4096)
+            if not chunk:
+                break
+            response += chunk
+        
+        # Decode the response
+        response_text = response.decode('utf-8', errors='replace')
+        
+        # Parse the first line (header)
+        lines = response_text.split('\r\n', 1)
+        header = lines[0]
+        content = lines[1] if len(lines) > 1 else ''
+        
+        # Extract the status code and meta
+        parts = header.split(' ', 1)
+        status_code = parts[0]
+        meta = parts[1] if len(parts) > 1 else ''
+        
+        return status_code, meta, content
+        
+    finally:
+        secure_sock.close()
+
+
+def display_response(status_code, meta, content):
+    """
+    Prints the response in a readable way.
+    
+    Args:
+        status_code: status code (e.g. "20")
+        meta: meta information (e.g. "text/gemini")
+        content: response content
+    """
+    print(f"Status: {status_code}")
+    print(f"Meta: {meta}")
+    print("-" * 60)
+    
+    # Interpret the status code
+    status_category = status_code[0] if status_code else '0'
+    
+    if status_category == '1':
+        print(f"INPUT REQUIRED: {meta}")
+    elif status_category == '2':
+        print("SUCCESS")
+        print()
+        print(content)
+    elif status_category == '3':
+        print(f"REDIRECT TO: {meta}")
+    elif status_category == '4':
+        print(f"TEMPORARY FAILURE: {meta}")
+    elif status_category == '5':
+        print(f"PERMANENT FAILURE: {meta}")
+    elif status_category == '6':
+        print(f"CLIENT CERTIFICATE REQUIRED: {meta}")
+    else:
+        print("UNKNOWN STATUS CODE")
+
+
+def main():
+    """Entry point of the client."""
+    if len(sys.argv) != 2:
+        print("Usage: python3 gemini_client.py <url>")
+        print("Example: python3 gemini_client.py gemini://localhost:1965/")
+        sys.exit(1)
+    
+    url = sys.argv[1]
+    
+    try:
+        print(f"Connecting to: {url}")
+        print()
+        
+        status_code, meta, content = fetch_gemini(url, verify_ssl=False)
+        display_response(status_code, meta, content)
+        
+    except Exception as e:
+        print(f"Error: {e}", file=sys.stderr)
+        sys.exit(1)
+
+
+if __name__ == '__main__':
+    main()
+
+
+# USAGE EXAMPLE:
+# ==============
+#
+# 1. Save this file as gemini_client.py
+#
+# 2. Run it against a local server:
+#    python3 gemini_client.py gemini://localhost:1965/
+#
+# 3. Run it against a remote server:
+#    python3 gemini_client.py gemini://gemini.circumlunar.space/
+#
+# NOTES:
+# ======
+#
+# - This is a basic client for demonstration
+# - It does not handle every error case
+# - It does not implement TOFU (Trust On First Use)
+# - It does not follow redirects automatically
+# - It does not handle client certificates
+#
+# For a complete client, consider existing libraries
+# or established clients such as Amfora, Lagrange, etc.

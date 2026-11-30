@@ -12,38 +12,3 @@ package-lock.json
 # Operating system and logs
 .DS_Store
 *.log
-
-# Build output of the C++ coursework in assets/projects. Only the sources are
-# published; each program rebuilds with its Makefile or CMakeLists.txt.
-assets/**/build/
-*.o
-*.d
-a.out
-
-# Executables from the Makefiles in assets/projects
-/assets/projects/algorithms-and-data-structure/*/main_*
-!/assets/projects/algorithms-and-data-structure/*/main_*.*
-/assets/projects/optimization/graphs-cpp/main
-
-# Executables compiled in place, which have no extension to match
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p07-iterations-CristhianCruzDelgado-main/P1_sum/sum_nums_in_integer
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p07-iterations-CristhianCruzDelgado-main/P2_Fibonacci/serie_fibonacci
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p07-iterations-CristhianCruzDelgado-main/P33839_en/sum_digits
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p07-iterations-CristhianCruzDelgado-main/P36668_en/sum_square
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p07-iterations-CristhianCruzDelgado-main/P3_B2D/binary_decimal
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p07-iterations-CristhianCruzDelgado-main/P4_D2B/decimal_binary
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p07-iterations-CristhianCruzDelgado-main/P5_leap_year/leap_year
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p07-iterations-CristhianCruzDelgado-main/X43166_en/zero_one
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p08-functions-CristhianCruzDelgado-main/P1_math_function/math_function
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p08-functions-CristhianCruzDelgado-main/P2_change_case/change_case
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p08-functions-CristhianCruzDelgado-main/P34091_en/perfect_num
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p08-functions-CristhianCruzDelgado-main/P3_random_number/random_number
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p08-functions-CristhianCruzDelgado-main/P4_floating_point/floating-point-arithmetics
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p08-functions-CristhianCruzDelgado-main/P5_triangle_area/triangle_area
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p08-functions-CristhianCruzDelgado-main/P99541_en/print_line
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p08-functions-CristhianCruzDelgado-main/src/fibonacci_sum
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p10-string-array-vector-CristhianCruzDelgado-main/challenge/exec
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p10-string-array-vector-CristhianCruzDelgado-main/P_strings/string_espacios
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p10-string-array-vector-CristhianCruzDelgado-main/P_vectors/\*/string_espacios
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p12-intro-oop-CristhianCruzDelgado-main/fibonacci_sum/fibonacci_sum
-/assets/projects/fundamentals-of-computer-science/ib-2023-2024-p12-intro-oop-CristhianCruzDelgado-main/projects/hello_world_debug

@@ -1,0 +1,51 @@
+Available Gopher Clients
+========================
+
+TEXT BROWSERS:
+--------------
+Lynx
+  - Text web browser that also supports Gopher
+  - Usage: lynx gopher://localhost:7070
+  - Available on most Unix/Linux systems
+  - Very stable and mature
+
+DEDICATED GOPHER CLIENTS:
+-------------------------
+Gopher (original client)
+  - The original command-line client
+  - Rarely used today
+
+Overbite (Firefox)
+  - Firefox extension
+  - Lets you browse Gopher from Firefox
+  - No longer actively maintained
+
+MODERN CLIENTS:
+---------------
+Bombadillo
+  - Modern terminal client
+  - Supports Gopher, Gemini and more
+  - Vim-style interface
+  - Actively maintained
+
+Lagrange
+  - Modern graphical client
+  - Mainly for Gemini, but supports Gopher
+  - Nice, modern interface
+
+WEB BROWSERS:
+-------------
+Most modern web browsers (Chrome, Firefox, Safari)
+NO LONGER support Gopher natively. You need to:
+  - Use an HTTP-to-Gopher proxy
+  - Install extensions
+  - Use specialised browsers
+
+TESTS WITH TELNET/NETCAT:
+-------------------------
+For basic tests:
+  echo -e "/\r\n" | nc localhost 7070
+  
+Or with telnet:
+  telnet localhost 7070
+  (then type / and press Enter)

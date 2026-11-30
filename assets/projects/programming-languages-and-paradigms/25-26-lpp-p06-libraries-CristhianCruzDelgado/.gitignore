@@ -1,0 +1,24 @@
+# Bundle dependencies
+vendor/bundle/
+.bundle/
+
+# Unit test files
+coverage/
+
+# System files
+*.lock
+*.gem
+*.rbc
+*.so
+*.out
+
+# Temporary files
+*.swp
+*~
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local

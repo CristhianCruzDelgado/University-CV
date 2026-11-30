@@ -77,22 +77,22 @@
   text-decoration: none;
 }
 
-.resource-label {
+.resource-name {
   overflow-wrap: anywhere;
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
 }
 
-.resource:hover .resource-label {
+.resource:hover .resource-name {
   text-decoration-thickness: 2px;
 }
 
-.resource-folder .resource-label {
+.resource-folder .resource-name {
   font-weight: 700;
 }
 
-.resource-folder .resource-label::after {
+.resource-folder .resource-name::after {
   content: '/';
 }
 

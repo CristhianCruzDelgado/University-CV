@@ -1,0 +1,20 @@
+[
+    {
+        "content": "hello",
+        "sender": "iker",
+        "receiver": "bruno",
+        "timestamp": "2025-04-21 17:54:10"
+    },
+    {
+        "content": "hello",
+        "sender": "hello",
+        "receiver": "hello",
+        "timestamp": "2025-04-21 20:37:35"
+    },
+    {
+        "content": "pineapple",
+        "sender": "1",
+        "receiver": "bruno",
+        "timestamp": "2025-04-21 21:42:22"
+    }
+]

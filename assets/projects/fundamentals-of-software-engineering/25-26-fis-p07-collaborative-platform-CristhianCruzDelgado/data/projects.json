@@ -1,0 +1,29 @@
+[
+    {
+        "description": "Sample project to check that it works",
+        "documents": "0",
+        "endDate": "2025-05-09",
+        "is_favorite": false,
+        "name": "project-Iker-1",
+        "owner": "iker",
+        "startDate": "2025-04-21"
+    },
+    {
+        "description": "Test for marking a favorite",
+        "documents": "0",
+        "endDate": "2025-05-09",
+        "is_favorite": true,
+        "name": "project-favorite1",
+        "owner": "iker",
+        "startDate": "2025-04-21"
+    },
+    {
+        "description": "x",
+        "documents": "0",
+        "endDate": "x",
+        "is_favorite": false,
+        "name": "ProjectDoc",
+        "owner": "cris",
+        "startDate": "x"
+    }
+]

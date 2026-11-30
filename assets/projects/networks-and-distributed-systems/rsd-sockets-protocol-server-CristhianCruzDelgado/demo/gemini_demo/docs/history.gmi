@@ -1,0 +1,97 @@
+# History of the Gemini Protocol
+
+## Origin
+
+The Gemini protocol was created in 2019 by Solderpunk, an anonymous developer concerned about the complexity and the privacy problems of the modern Web.
+
+## Motivation
+
+The project grew out of frustration with:
+
+* The excessive complexity of HTTP and HTML
+* Ubiquitous JavaScript and web tracking
+* Slow, bloated web pages
+* Lack of privacy while browsing
+* How hard it is to publish simple content
+
+## Design Philosophy
+
+Gemini was designed around these principles:
+
+* **Simplicity**: simpler than HTTP, but more capable than Gopher
+* **Privacy**: no cookies, no JavaScript, no tracking
+* **Sustainability**: low bandwidth and resource use
+* **Accessibility**: clients and servers are easy to implement
+* **Focus on content**: text comes first
+
+## Timeline
+
+### 2019 - Birth
+* Solderpunk publishes the first specification
+* First experimental servers and clients
+* A small but enthusiastic community
+
+### 2020 - Growth
+* The protocol stabilises
+* More Gemini servers (capsules)
+* Cross-platform clients are developed
+* Original content is created
+
+### 2021-2023 - Maturity
+* Stable specification
+* A diverse ecosystem of clients and servers
+* An active, growing community
+* Use in education and experimentation
+
+### 2024-Present
+* An established, stable protocol
+* Thousands of active Gemini capsules
+* Use in educational projects
+* A viable alternative for simple content
+
+## Comparison with Other Protocols
+
+### vs Gopher (1991)
+* Gemini is more modern and flexible
+* Better support for MIME types
+* Designed for TLS from the start
+* A richer text format (Gemtext)
+
+### vs HTTP/Web (1991/present)
+* Gemini is much simpler
+* No JavaScript or dynamic content
+* Better privacy by design
+* Lower resource use
+
+## Community
+
+The Gemini community is known for:
+
+* Focus on quality over quantity of content
+* Respect for privacy
+* Technical experimentation
+* Nostalgia for the early Web
+* Rejection of commercialisation
+
+## Impact
+
+Although Gemini will not replace the Web, it has shown:
+
+* That simple protocols are still viable
+* The value of privacy by design
+* That there is demand for alternatives to the Web
+* The importance of content over form
+
+## Specification
+
+The protocol is documented in:
+=> gemini://gemini.circumlunar.space/docs/specification.gmi Official specification
+
+## Legacy
+
+Gemini stands for a movement towards:
+
+* More human, accessible technology
+* A decentralised Internet
+* Privacy as the default
+* Digital sustainability

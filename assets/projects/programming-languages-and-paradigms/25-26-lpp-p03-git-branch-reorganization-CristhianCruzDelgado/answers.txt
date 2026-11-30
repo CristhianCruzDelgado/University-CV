@@ -1,0 +1,22 @@
+Setting up the Ruby interpreter manager
+
+These two graphs show the number of branches, and the difference between local and remote
+Local: C1 - C2 - C3 __ main
+		               \ doc
+Remote: C1 - C2 - C3 __ ghp03/main
+
+This graph shows the new local graph, and where head is
+C1 - C2 - C3 - C5 __ main 
+	         \ C4 __ doc <- head
+
+This graph shows where the doc and main branches are
+C1 - C2 - C3 - C5 - C4 - C6 __ main
+			                \ doc
+
+Ruby Version Manager (RVM) is the tool that installs, manages and uses different versions of Ruby.
+The version it let me install was 2.7.2p137
+
+The ruby command takes the code from the file and runs it, while the irb command takes the lines of code to run from the shell.
+
+The irb command has no code attached. Its history is empty.
+On the other hand, the pry gem opens an irb session while the code runs. That is, we have a history of lines of code, as well as lines of code still to run, depending on where it was called

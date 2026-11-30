@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gopher Demo Server</title>
+    <style>
+        body {
+            font-family: 'Courier New', monospace;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #f0f0f0;
+            color: #333;
+        }
+
+        h1 {
+            color: #0066cc;
+            border-bottom: 3px solid #0066cc;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #0088aa;
+            margin-top: 30px;
+        }
+
+        .retro-box {
+            background-color: #fff;
+            border: 2px solid #333;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 5px 5px 0px #333;
+        }
+
+        code {
+            background-color: #e0e0e0;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+
+        pre {
+            background-color: #2d2d2d;
+            color: #f0f0f0;
+            padding: 15px;
+            overflow-x: auto;
+            border-left: 4px solid #0066cc;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        .info {
+            background-color: #e6f3ff;
+            border-left: 4px solid #0066cc;
+            padding: 10px 15px;
+            margin: 15px 0;
+        }
+
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="retro-box">
+        <h1>🌐 Gopher Demo Server</h1>
+
+        <div class="info">
+            <strong>Note:</strong> this is an HTML file served over the Gopher protocol.
+            Although Gopher was designed mainly for plain text, it can also serve
+            other file types, including HTML.
+        </div>
+
+        <h2>What is Gopher?</h2>
+        <p>
+            Gopher is an Internet protocol designed in 1991 at the University of Minnesota.
+            It was one of the first document distribution systems on the Internet,
+            predating the World Wide Web.
+        </p>
+
+        <h2>Protocol Features</h2>
+        <ul>
+            <li><strong>Simple:</strong> a minimalist design that is easy to implement</li>
+            <li><strong>Hierarchical:</strong> organised in menus and directories</li>
+            <li><strong>Efficient:</strong> low bandwidth use</li>
+            <li><strong>Cross-platform:</strong> works on any system</li>
+        </ul>
+
+        <h2>Gopher Item Types</h2>
+        <div class="retro-box">
+            <table style="width: 100%; border-collapse: collapse;">
+                <tr style="background-color: #0066cc; color: white;">
+                    <th style="padding: 10px; text-align: left;">Type</th>
+                    <th style="padding: 10px; text-align: left;">Description</th>
+                </tr>
+                <tr>
+                    <td style="padding: 8px; border-bottom: 1px solid #ddd;"><code>0</code></td>
+                    <td style="padding: 8px; border-bottom: 1px solid #ddd;">Text file</td>
+                </tr>
+                <tr>
+                    <td style="padding: 8px; border-bottom: 1px solid #ddd;"><code>1</code></td>
+                    <td style="padding: 8px; border-bottom: 1px solid #ddd;">Directory/menu</td>
+                </tr>
+                <tr>
+                    <td style="padding: 8px; border-bottom: 1px solid #ddd;"><code>9</code></td>
+                    <td style="padding: 8px; border-bottom: 1px solid #ddd;">Binary file (PDF, executables, etc.)
+                    </td>
+                </tr>
+                <tr>
+                    <td style="padding: 8px; border-bottom: 1px solid #ddd;"><code>g</code></td>
+                    <td style="padding: 8px; border-bottom: 1px solid #ddd;">GIF file</td>
+                </tr>
+                <tr>
+                    <td style="padding: 8px; border-bottom: 1px solid #ddd;"><code>I</code></td>
+                    <td style="padding: 8px; border-bottom: 1px solid #ddd;">Image file (PNG, JPEG, etc.)</td>
+                </tr>
+                <tr>
+                    <td style="padding: 8px; border-bottom: 1px solid #ddd;"><code>h</code></td>
+                    <td style="padding: 8px; border-bottom: 1px solid #ddd;">HTML document</td>
+                </tr>
+                <tr>
+                    <td style="padding: 8px; border-bottom: 1px solid #ddd;"><code>i</code></td>
+                    <td style="padding: 8px; border-bottom: 1px solid #ddd;">Informational text</td>
+                </tr>
+            </table>
+        </div>
+
+        <h2>Connection Example</h2>
+        <p>To connect to this Gopher server, you can use:</p>
+        <pre>lynx gopher://localhost:7070</pre>
+
+        <p>Or netcat, to see the protocol in action:</p>
+        <pre>echo -e "/\r\n" | nc localhost 7070</pre>
+
+        <h2>Contents of this Server</h2>
+        <ul>
+            <li><code>/README.txt</code> - introduction to the server</li>
+            <li><code>/docs/history.txt</code> - history of the Gopher protocol</li>
+            <li><code>/docs/protocol.txt</code> - technical specification</li>
+            <li><code>/docs/clients.txt</code> - information about clients</li>
+            <li><code>/docs/client_example.txt</code> - example code</li>
+            <li><code>/index.html</code> - this HTML file (type h)</li>
+            <li><code>/gopher_protocol.pdf</code> - PDF document (binary, type 9)</li>
+            <li><code>/images/gopher_logo.png</code> - Gopher logo (image, type I)</li>
+        </ul>
+
+        <h2>References</h2>
+        <ul>
+            <li><a href="https://www.rfc-editor.org/rfc/rfc1436">RFC 1436 - Gopher specification</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Gopher_(protocol)">Wikipedia: Gopher Protocol</a></li>
+        </ul>
+
+        <hr style="margin: 30px 0; border: 1px solid #ccc;">
+        <p style="text-align: center; color: #666;">
+            <em>Gopher Demo Server - Universidad de La Laguna</em>
+        </p>
+    </div>
+</body>
+
+</html>

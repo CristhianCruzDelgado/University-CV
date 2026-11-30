@@ -1,0 +1,36 @@
+task :default => :spec_PE103
+
+desc "Expectations for the mean tests"
+task :spec_mean do
+  sh "rspec -I. spec/spec_mean.rb"
+end
+
+desc "Expectations for the median tests"
+task :spec_median do
+  sh "rspec -I. spec/spec_median.rb"
+end
+
+desc "Expectations for the mode tests"
+task :spec_mode do
+  sh "rspec -I. spec/spec_mode.rb"
+end
+
+desc "Expectations for the maximum tests"
+task :spec_maximum do
+  sh "rspec -I. spec/spec_maximum.rb"
+end
+
+desc "Expectations for the minimum tests"
+task :spec_minimum do
+  sh "rspec -I. spec/spec_minimum.rb"
+end
+
+desc "Expectations for the standard deviation tests"
+task :spec_standard_deviation do
+  sh "rspec -I. spec/spec_standard_deviation.rb"
+end
+
+desc "Expectations for the PE103 tests"
+task :spec_PE103 do
+  sh "rspec -I. spec/spec_PE103.rb"
+end

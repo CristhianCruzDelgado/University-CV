@@ -1,0 +1,11 @@
+task :default => :unit_tests
+
+desc "Unit tests for PE103"
+task :unit_tests do
+    sh "ruby -I. test/tc_pe103.rb"
+end
+
+desc "Run only the simple tests"
+task :simple do
+    sh "ruby -I. test/tc_pe103.rb -n /simple/"
+end

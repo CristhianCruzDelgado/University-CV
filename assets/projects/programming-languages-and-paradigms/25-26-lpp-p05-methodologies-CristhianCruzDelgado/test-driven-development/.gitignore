@@ -1,0 +1,12 @@
+# System and editor
+.DS_Store
+*.swp
+*~
+
+# Logs, temporary files and databases
+/log/*.log
+/tmp
+/db/*.sqlite3
+
+# Environment configuration
+.env

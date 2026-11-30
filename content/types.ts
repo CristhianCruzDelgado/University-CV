@@ -2,8 +2,6 @@
 export interface ProjectResource {
   /** Path relative to the repository root, for example "assets/report.pdf". */
   readonly path: string;
-  /** Visible text. When missing, the file or folder name is shown. */
-  readonly label?: string;
 }
 
 /** A project the author produced for a subject. */

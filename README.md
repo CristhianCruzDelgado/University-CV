@@ -69,6 +69,12 @@ All content lives in `content/years.ts`. Each subject is a constant with an
 - `files`: files of this repository.
 - `directories`: folders of this repository.
 
+Format `content/years.ts` by hand; Prettier skips it (see `.prettierignore`).
+Keep every key and its value on the same line, for example
+`summary: 'Short summary.'`, however long the value is. When `files` or
+`directories` has more than one element, put each element on its own line, as
+in the example below. A single element stays on the line of its key.
+
 ```ts
 {
   title: 'Project title',
@@ -76,7 +82,7 @@ All content lives in `content/years.ts`. Each subject is a constant with an
   link: 'https://github.com/owner/repository',
   files: [
     { path: 'assets/projects/subject-name/report.pdf' },
-    { path: 'assets/projects/subject-name/slides.pdf', label: 'Slides' },
+    { path: 'assets/projects/subject-name/slides.pdf' },
   ],
   directories: [{ path: 'assets/projects/subject-name/source-code' }],
 },
@@ -86,7 +92,7 @@ All content lives in `content/years.ts`. Each subject is a constant with an
 - Keep each subject's files in its own folder,
   `assets/projects/<subject-name>/`, named after the subject in lowercase
   kebab-case.
-- `label` is optional. Without it, the link shows the file or folder name.
+- The link shows the file or folder name.
 - Files open on GitHub at `/blob/main/<path>` and folders at
   `/tree/main/<path>`. The repository URL is set once, in `REPOSITORY_URL`
   in `src/paths.ts`. Change it there if the repository is renamed.

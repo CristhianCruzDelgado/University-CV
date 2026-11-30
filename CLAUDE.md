@@ -44,6 +44,7 @@ An online academic CV for Cristhian Cruz Delgado, student at the Universidad de 
 ### TypeScript (Google style, enforced by ESLint and Prettier)
 
 - Indentation: 2 spaces. Maximum line length: 80 characters.
+  - Exception: `content/years.ts` follows its own layout, described under Content. Prettier does not format it (it is listed in `.prettierignore`), because Prettier cannot keep one array element per line.
 - Strings: single quotes. Always end statements with semicolons.
 - Use `const` by default and `let` only when reassignment is needed. Never use `var`.
 - Never use `any`. Use `unknown` and narrow it, or define a proper type.
@@ -135,12 +136,29 @@ Breadcrumbs show the current path, for example: Home › 1st Year › First Seme
 ## Content
 
 - All content lives in `content/`, as typed TypeScript data. This is the single source of truth.
+- `content/years.ts` is formatted by hand, not by Prettier. Every project follows this layout:
+  - Each key and its value stay on the same line (for example `summary: '...'`), even past 80 characters. Never wrap a value onto the next line.
+  - When `files` or `directories` has one element, keep it on the same line as the key.
+  - When `files` or `directories` has more than one element, put each element on its own line.
+
+```ts
+{
+  title: 'Project title',
+  summary: 'Short summary.',
+  link: 'https://github.com/owner/repository',
+  files: [
+    { path: 'assets/projects/subject-name/report.pdf' },
+    { path: 'assets/projects/subject-name/slides.pdf' },
+  ],
+  directories: [{ path: 'assets/projects/subject-name/source-code' }],
+},
+```
+
 - Suggested schema:
 
 ```ts
 export interface ProjectResource {
   readonly path: string;    // Path relative to the repository root
-  readonly label?: string;  // Visible text; defaults to the file or folder name
 }
 
 export interface Project {

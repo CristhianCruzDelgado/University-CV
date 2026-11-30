@@ -1,0 +1,13 @@
+Σ: {a, b, c}
+V: {A, B, C, D, E, F, G, H, I}
+S: A
+P:
+A -> DF|DH|DI|DE
+B -> DC|EC|a|b
+C -> DC|EC|a|b|c
+D -> a
+E -> b
+F -> BG
+G -> EB
+H -> EB
+I -> BE

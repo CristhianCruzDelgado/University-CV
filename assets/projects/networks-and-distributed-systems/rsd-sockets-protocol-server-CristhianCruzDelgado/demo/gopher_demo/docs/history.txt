@@ -1,0 +1,33 @@
+History of the Gopher Protocol
+==============================
+
+ORIGIN:
+The Gopher protocol was created in 1991 at the University of Minnesota
+by Mark P. McCahill and a team of programmers.
+
+NAME:
+The name "Gopher" has a double meaning:
+1. The mascot of the University of Minnesota is the "Golden Gopher"
+2. "Go for" information
+
+PEAK (1991-1993):
+During this period, Gopher was extremely popular:
+- Thousands of Gopher servers around the world
+- Seen as the future of the Internet
+- A friendlier interface than FTP or Telnet
+
+DECLINE (1993-1995):
+Several factors led to its decline:
+- The arrival of the World Wide Web
+- The University of Minnesota's decision to charge licence fees
+- The greater flexibility of HTTP and HTML
+
+LEGACY:
+Although it is no longer widely used, Gopher:
+- Proved that hypertext systems were viable
+- Influenced the design of the Web
+- Still has a small community of enthusiasts
+- Some Gopher servers are still active today
+
+SPECIFICATION:
+The protocol is documented in RFC 1436.
