@@ -145,6 +145,7 @@ Breadcrumbs show the current path, for example: Home › 1st Year › First Seme
 {
   title: 'Project title',
   summary: 'Short summary.',
+  tools: ['C++', 'CMake', 'Doxygen'],
   link: 'https://github.com/owner/repository',
   files: [
     { path: 'assets/projects/subject-name/report.pdf' },
@@ -164,6 +165,7 @@ export interface ProjectResource {
 export interface Project {
   readonly title: string;
   readonly summary: string;
+  readonly tools?: readonly string[];              // Languages, frameworks, apps
   readonly link?: string;                          // External URL
   readonly files?: readonly ProjectResource[];
   readonly directories?: readonly ProjectResource[];
@@ -199,6 +201,13 @@ export interface AcademicYear {
 ## Assets
 
 - `assets/projects/`: files referenced by projects, such as PDFs.
+- Every file and folder name is in English, in lowercase kebab-case.
+- A project folder is `<years>-<code>-p<NN>-<topic>` (for example `24-25-cya-p02-strings`), without the author's name or student ID. Drop `p<NN>` when the lab has no number.
+- Inside a project folder: `README.md` and build files at the root, code in `src/`, documents in `docs/`, input and output data in `data/`.
+- Statements are `p<NN>-assignment.pdf` and reports `p<NN>-report.pdf`; without a number, `<topic>-assignment.pdf`, `<topic>-report.pdf`, `<topic>-video.mp4`.
+- A lab with a single document has no folder; the file sits in the subject folder.
+- No compiled binaries, archives or generated output. Moving code must keep its build working: update `Makefile`, `CMakeLists.txt` and any hard-coded data paths.
+- Every project in `content/years.ts` lists its `tools`: languages, frameworks and applications, taken from the project itself (build files, dependencies, reports), never guessed.
 
 ## Working rules for Claude
 

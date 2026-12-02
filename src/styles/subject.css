@@ -51,6 +51,26 @@
   line-height: 1.45;
 }
 
+/* Tools read as quiet labels: outlined like the cards, but thinner and
+   smaller, so the title and summary keep the lead. */
+.project-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-tool {
+  padding: 2px 8px;
+  border: 1px solid var(--fg);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
 .project-link {
   justify-self: start;
   margin-top: 4px;
@@ -86,10 +106,6 @@
 
 .resource:hover .resource-name {
   text-decoration-thickness: 2px;
-}
-
-.resource-folder .resource-name {
-  font-weight: 700;
 }
 
 .resource-folder .resource-name::after {

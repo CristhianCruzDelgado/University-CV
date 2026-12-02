@@ -8,6 +8,7 @@ export const UI_TEXT = {
   subjectsPending: '[SUBJECTS PENDING]',
   projectsPending: '[PROJECTS PENDING]',
   openLink: 'Open link',
+  tools: 'Tools',
   fileResource: 'File: ',
   directoryResource: 'Folder: ',
   metaSeparator: ' · ',

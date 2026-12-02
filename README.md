@@ -63,8 +63,10 @@ npm install
 
 All content lives in `content/years.ts`. Each subject is a constant with an
 `id`, a `name`, a `description` of two lines at most, and a list of
-`projects`. Each project has a `title` and a `summary`, and may point to:
+`projects`. Each project has a `title` and a `summary`, and may add:
 
+- `tools`: the languages, frameworks and applications used, most important
+  first. The subject view shows them as small labels under the summary.
 - `link`: an external URL, such as a GitHub repository.
 - `files`: files of this repository.
 - `directories`: folders of this repository.
@@ -79,6 +81,7 @@ in the example below. A single element stays on the line of its key.
 {
   title: 'Project title',
   summary: 'Short summary.',
+  tools: ['C++', 'CMake', 'Doxygen'],
   link: 'https://github.com/owner/repository',
   files: [
     { path: 'assets/projects/subject-name/report.pdf' },
@@ -91,7 +94,8 @@ in the example below. A single element stays on the line of its key.
 - `path` is relative to the repository root.
 - Keep each subject's files in its own folder,
   `assets/projects/<subject-name>/`, named after the subject in lowercase
-  kebab-case.
+  kebab-case. Name every file and folder in English and in lowercase
+  kebab-case; see [Naming project files](#naming-project-files).
 - The link shows the file or folder name.
 - Files open on GitHub at `/blob/main/<path>` and folders at
   `/tree/main/<path>`. The repository URL is set once, in `REPOSITORY_URL`
@@ -102,6 +106,23 @@ in the example below. A single element stays on the line of its key.
   if a file path points to a folder or the reverse. Fix the path, or add the
   file to the repository, and run the check again.
 - Links only work once the files are pushed to the `main` branch on GitHub.
+
+### Naming project files
+
+- A project folder is named `<years>-<code>-p<NN>-<topic>`, for example
+  `24-25-cya-p02-strings`: the academic years, the subject code, the lab
+  number and the topic. Leave the number out when the lab has none, for
+  example `25-26-rsd-network-devices`.
+- Inside a project folder, `README.md` and the build files (`Makefile`,
+  `CMakeLists.txt`, `package.json`) stay at the root. Code goes in `src/`,
+  documents in `docs/`, and input and output data in `data/`.
+- An assignment statement is `p<NN>-assignment.pdf` and a report is
+  `p<NN>-report.pdf`. Without a lab number, use the topic instead:
+  `<topic>-assignment.pdf`, `<topic>-report.pdf`, `<topic>-video.mp4`.
+- A lab with a single document has no folder of its own; the document sits in
+  the subject folder, for example `p01-synthetic-data-and-data-protection-report.pdf`.
+- Do not commit compiled binaries, archives (`.zip`, `.tar.gz`) or generated
+  output such as Doxygen HTML; commit the sources instead.
 
 The identifiers (`id`) of years, semesters and subjects appear in the URL. If
 you change one, the deep links that point to it change too.

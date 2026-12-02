@@ -102,6 +102,9 @@ function buildProjectItem(project: Project): HTMLLIElement {
     createElement('h4', { className: 'project-title', text: project.title }),
     createElement('p', { className: 'project-summary', text: project.summary }),
   );
+  if (project.tools !== undefined && project.tools.length > 0) {
+    item.append(buildToolList(project.tools));
+  }
   if (project.link !== undefined) {
     item.append(
       createExternalLink(UI_TEXT.openLink, project.link, PROJECT_LINK_CLASS),
@@ -110,6 +113,22 @@ function buildProjectItem(project: Project): HTMLLIElement {
   const resources = buildResourceList(project);
   if (resources !== undefined) item.append(resources);
   return item;
+}
+
+/**
+ * Lists the languages, frameworks and applications a project used.
+ * @param tools Tool names, most important first.
+ * @returns The labelled list.
+ */
+function buildToolList(tools: readonly string[]): HTMLUListElement {
+  const list = createElement('ul', { className: 'project-tools' });
+  list.setAttribute('aria-label', UI_TEXT.tools);
+  list.append(
+    ...tools.map((tool) =>
+      createElement('li', { className: 'project-tool', text: tool }),
+    ),
+  );
+  return list;
 }
 
 /**

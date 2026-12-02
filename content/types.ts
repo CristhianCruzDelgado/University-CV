@@ -10,6 +10,8 @@ export interface Project {
   readonly title: string;
   /** One or two sentences describing the project. */
   readonly summary: string;
+  /** Languages, frameworks and applications used, most important first. */
+  readonly tools?: readonly string[];
   /** External link, for example a GitHub repository. */
   readonly link?: string;
   /** Files of this repository, opened on GitHub. */

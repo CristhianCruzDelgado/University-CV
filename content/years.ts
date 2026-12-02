@@ -13,7 +13,15 @@ const fundamentalsOfComputerScience: Subject = {
     {
       title: 'Coursework on virtual machines, with GitHub, C++, CMake and Doxygen',
       summary: 'Bash commands and C++ exercises on Jutge, Exercism and other platforms. Google style guide.',
-      directories: [{ path: 'assets/projects/fundamentals-of-computer-science' }],
+      tools: ['C++', 'Bash', 'Make', 'CMake', 'Doxygen', 'Git', 'GitHub Classroom', 'Visual Studio Code', 'Jutge.org', 'Exercism'],
+      directories: [
+        { path: 'assets/projects/fundamentals-of-computer-science/23-24-ib-p07-iterations' },
+        { path: 'assets/projects/fundamentals-of-computer-science/23-24-ib-p08-functions' },
+        { path: 'assets/projects/fundamentals-of-computer-science/23-24-ib-p09-functions-cmake-constexpr' },
+        { path: 'assets/projects/fundamentals-of-computer-science/23-24-ib-p10-string-array-vector' },
+        { path: 'assets/projects/fundamentals-of-computer-science/23-24-ib-p11-files' },
+        { path: 'assets/projects/fundamentals-of-computer-science/23-24-ib-p12-intro-oop' },
+      ],
     },
   ],
 };
@@ -45,7 +53,7 @@ const calculus: Subject = {
 const physicalFoundationsOfEngineering: Subject = {
   id: '114',
   name: 'Physical Foundations of Engineering',
-  description: 'Classical and modern physics. Signal theory: direct and alternating current, electric and magnetic fields, and semiconductors.',
+  description: 'Classical and modern physics. Signal theory: direct and alternating current, electric and magnetic fields. Semiconductors.',
   projects: [
     {
       title: 'Weekly assignments and exercises',
@@ -66,7 +74,7 @@ const businessOrganization: Subject = {
     {
       title: 'Group project',
       summary: 'Aula Empresarial: a business model built from scratch, applying the theory of the subject.',
-      files: [{ path: 'assets/projects/business-organization/aula-empresarial.pdf' }],
+      files: [{ path: 'assets/projects/business-organization/aula-empresarial-business-plan.pdf' }],
     },
   ],
 };
@@ -81,7 +89,15 @@ const algorithmsAndDataStructure: Subject = {
     {
       title: 'Coursework, with Visual Studio Code',
       summary: 'C++ class design to model the data structures.',
-      directories: [{ path: 'assets/projects/algorithms-and-data-structure' }],
+      tools: ['C++', 'Make', 'Visual Studio Code'],
+      directories: [
+        { path: 'assets/projects/algorithms-and-data-structure/23-24-ayed-p01-rationals' },
+        { path: 'assets/projects/algorithms-and-data-structure/23-24-ayed-p02-vector-matrix' },
+        { path: 'assets/projects/algorithms-and-data-structure/23-24-ayed-p03-polynomial' },
+        { path: 'assets/projects/algorithms-and-data-structure/23-24-ayed-p04-sll-polynomial' },
+        { path: 'assets/projects/algorithms-and-data-structure/23-24-ayed-p05-stack-queue' },
+        { path: 'assets/projects/algorithms-and-data-structure/23-24-ayed-p06-maze' },
+      ],
     },
   ],
 };
@@ -94,7 +110,11 @@ const computerPrinciples: Subject = {
     {
       title: 'Coursework, with QtSpim in MIPS32 assembly',
       summary: 'MIPS32 programs and subroutines.',
-      directories: [{ path: 'assets/projects/computer-principles' }],
+      tools: ['MIPS32 assembly', 'QtSpim'],
+      directories: [
+        { path: 'assets/projects/computer-principles/23-24-pc-labs' },
+        { path: 'assets/projects/computer-principles/23-24-pc-tutored-exercises' },
+      ],
     },
   ],
 };
@@ -106,12 +126,15 @@ const optimization: Subject = {
   projects: [
     {
       title: 'Coursework: combinatorics with WolframAlpha and linear programming with OR-Tools',
-      summary: 'No content recorded.',
+      summary: 'Combinatorics with WolframAlpha: no content recorded. Linear programming: a Google Colab notebook that models problems in Python with OR-Tools and solves them with GLOP, among them bounded, unbounded and infeasible problems, an assignment problem and a transport problem.',
+      tools: ['WolframAlpha', 'Python', 'Google OR-Tools', 'Google Colab'],
+      files: [{ path: 'assets/projects/optimization/p02-linear-programming.ipynb' }],
     },
     {
       title: 'Coursework: digital representation of graphs, with C++',
       summary: 'Completion of C++ programs that solve graph problems: Kruskal and PDM.',
-      directories: [{ path: 'assets/projects/optimization/graphs-cpp' }],
+      tools: ['C++', 'Make'],
+      directories: [{ path: 'assets/projects/optimization/23-24-opt-graphs' }],
     },
   ],
 };
@@ -124,11 +147,16 @@ const electronicAndDigitalSystems: Subject = {
     {
       title: 'Coursework: programs with Vivado in VHDL, on a Nexys A7 board and with GTKWave',
       summary: 'Simulation of logic functions and of a random counter, also run on a development board based on a Xilinx Artix-7 FPGA.',
+      tools: ['VHDL', 'Vivado', 'GTKWave', 'Digilent Nexys A7'],
       files: [
-        { path: 'assets/projects/electronic-and-digital-systems/report-logic-functions.pdf' },
-        { path: 'assets/projects/electronic-and-digital-systems/report-random-counter.pdf' },
+        { path: 'assets/projects/electronic-and-digital-systems/23-24-sed-logic-functions/logic-functions-report.pdf' },
+        { path: 'assets/projects/electronic-and-digital-systems/23-24-sed-random-counter/random-counter-report.pdf' },
+        { path: 'assets/projects/electronic-and-digital-systems/23-24-sed-random-counter/random-counter-nexys-a7-demo.mp4' },
       ],
-      directories: [{ path: 'assets/projects/electronic-and-digital-systems/simulations-vhdl' }],
+      directories: [
+        { path: 'assets/projects/electronic-and-digital-systems/23-24-sed-logic-functions' },
+        { path: 'assets/projects/electronic-and-digital-systems/23-24-sed-random-counter' },
+      ],
     },
   ],
 };
@@ -139,18 +167,21 @@ const engineeringGraphics: Subject = {
   description: 'Technical drawing, standardization, orthographic views, sections, dimensioning and descriptive geometry (dihedral and dimensioned projection), covering project drawings, assemblies, part drawings, technical diagrams and CAD.',
   projects: [
     {
-      title: 'Coursework, with various applications: Autodesk, Blender, Polycam and Revit',
+      title: 'Coursework, with various applications: Autodesk, Blender, Polycam ...',
       summary: 'Introduction to 3D modelling, custom 3D design and graphics challenges.',
+      tools: ['Autodesk Fusion 360', 'Blender', 'Polycam', '...'],
       files: [
-        { path: 'assets/projects/engineering-graphics/report-point-clouds-3D-meshes.pdf' },
-        { path: 'assets/projects/engineering-graphics/report-custom-3d-design.pdf' },
-        { path: 'assets/projects/engineering-graphics/report-graphics-challenges.pdf' },
+        { path: 'assets/projects/engineering-graphics/point-clouds-and-3d-meshes-report.pdf' },
+        { path: 'assets/projects/engineering-graphics/custom-3d-design-report.pdf' },
+        { path: 'assets/projects/engineering-graphics/graphics-challenges-report.pdf' },
       ],
+      directories: [{ path: 'assets/projects/engineering-graphics/3d-models' }],
     },
     {
       title: 'Group project',
       summary: 'Virtual tour of an engineering project.',
-      files: [{ path: 'assets/projects/engineering-graphics/report-engineering-project-virtual-tour.pdf' }],
+      tools: ['Autodesk Revit', 'Blender'],
+      files: [{ path: 'assets/projects/engineering-graphics/engineering-project-virtual-tour-report.pdf' }],
     },
   ],
 };
@@ -161,7 +192,7 @@ const engineeringGraphics: Subject = {
 const statistics: Subject = {
   id: '211',
   name: 'Statistics',
-  description: 'Descriptive statistics in one and two variables. Random variables: probability, multidimensional variables, and discrete and continuous probability distributions. Statistical inference.',
+  description: 'Descriptive statistics in one and two variables. Random variables: multidimensional variables and discrete and continuous probability distributions. Statistical inference.',
   projects: [
     {
       title: 'Weekly assignments and exercises',
@@ -170,6 +201,7 @@ const statistics: Subject = {
     {
       title: 'Weekly practices in R',
       summary: 'No content recorded.',
+      tools: ['R'],
     },
   ],
 };
@@ -182,29 +214,32 @@ const computabilityAndAlgorithmics: Subject = {
     {
       title: 'Coursework with Regex101, Regexper and JFLAP: regular expressions, automata, grammars and Turing machines',
       summary: 'Regular expressions, design and simulation of deterministic and non-deterministic finite automata, design and simplification of grammars, and Turing machines.',
-      files: [{ path: 'assets/projects/computability-and-algorithmics/24-25-cya-p03-regular-expressions-CristhianCruzDelgado/p03-report.pdf' }],
+      tools: ['Regex101', 'Regexper', 'JFLAP'],
       directories: [
-        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p05-finite-automata-CristhianCruzDelgado' },
-        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p07-grammars-CristhianCruzDelgado' },
-        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p09-turing-machines-CristhianCruzDelgado' },
+        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p03-regular-expressions' },
+        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p05-finite-automata' },
+        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p07-grammars' },
+        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p09-turing-machines' },
       ],
     },
     {
       title: 'Coursework in C++: strings, regular expressions, automata and grammars',
       summary: 'Classes for alphabets, strings and languages, a C++ code analyser built on regular expressions, a finite automaton simulator and a grammar to Chomsky Normal Form converter.',
+      tools: ['C++', 'Make'],
       directories: [
-        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p02-strings-CristhianCruzDelgado' },
-        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p04-regex-CristhianCruzDelgado' },
-        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p06-finite-automaton-CristhianCruzDelgado' },
-        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p08-grammar-CristhianCruzDelgado' },
+        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p02-strings' },
+        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p04-regex' },
+        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p06-finite-automaton' },
+        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p08-grammar' },
       ],
     },
     {
       title: 'Coursework in C++: greedy and divide-and-conquer algorithms',
       summary: 'Euclidean minimum spanning tree of a set of points with a greedy algorithm, and convex hull with QuickHull by divide and conquer, both exported to Graphviz.',
+      tools: ['C++', 'Make', 'Graphviz'],
       directories: [
-        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p11-greedy-CristhianCruzDelgado' },
-        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p12-divide-and-conquer-CristhianCruzDelgado' },
+        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p11-greedy' },
+        { path: 'assets/projects/computability-and-algorithmics/24-25-cya-p12-divide-and-conquer' },
       ],
     },
   ],
@@ -213,18 +248,20 @@ const computabilityAndAlgorithmics: Subject = {
 const computerStructure: Subject = {
   id: '213',
   name: 'Computer Structure',
-  description: 'Internal structure of the computer and its functional units: memory and I/O, arithmetic logic unit and control unit.',
+  description: 'Internal structure of the computer and its functional units: memory and I/O, ALU and CU.',
   projects: [
     {
       title: '4-bit ALU in Verilog',
       summary: 'Arithmetic logic unit with eight operations and zero, carry and sign flags, built from adders, logic cells and multiplexers, and checked by an automatic testbench.',
-      directories: [{ path: 'assets/projects/computer-structure/ec-p01-alu-CristhianCruzDelgado' }],
+      tools: ['Verilog', 'Icarus Verilog'],
+      directories: [{ path: 'assets/projects/computer-structure/24-25-ec-p01-alu' }],
     },
     {
       title: 'Single-cycle microcontroller in Verilog',
       summary: 'Datapath with register file, ALU, program counter and program memory, simulated with Icarus Verilog and GTKWave.',
-      files: [{ path: 'assets/projects/computer-structure/ec-p02-cpu-CristhianCruzDelgado/microcontroller-simulation-gtkwave.png' }],
-      directories: [{ path: 'assets/projects/computer-structure/ec-p02-cpu-CristhianCruzDelgado' }],
+      tools: ['Verilog', 'Icarus Verilog', 'GTKWave'],
+      files: [{ path: 'assets/projects/computer-structure/24-25-ec-p02-cpu/microcontroller-simulation-gtkwave.png' }],
+      directories: [{ path: 'assets/projects/computer-structure/24-25-ec-p02-cpu' }],
     },
   ],
 };
@@ -237,12 +274,14 @@ const operatingSystems: Subject = {
     {
       title: 'Bash project: infosession',
       summary: 'Script that shows the sessions and processes of the system, with filters by user, directory and terminal, and sorting options. Four versions show its evolution.',
-      directories: [{ path: 'assets/projects/operating-systems/so-infosession-CristhianCruzDelgado' }],
+      tools: ['Bash', 'Linux'],
+      directories: [{ path: 'assets/projects/operating-systems/24-25-so-infosession' }],
     },
     {
       title: 'C++ project: docserver',
       summary: 'Document server in four versions: reading files with memory mapping, serving them over TCP sockets, a configurable port and base directory, and running programs with pipes and child processes.',
-      directories: [{ path: 'assets/projects/operating-systems/so-docserver-CristhianCruzDelgado' }],
+      tools: ['C++', 'Make', 'Linux system calls', 'TCP sockets'],
+      directories: [{ path: 'assets/projects/operating-systems/24-25-so-docserver' }],
     },
   ],
 };
@@ -276,20 +315,22 @@ const advancedAlgorithmsAndDataStructure: Subject = {
     },
     {
       title: 'Coursework in C++: big number arithmetic. Abstraction mechanisms: classes, operator overloading, derived classes, templates, exception handling and class hierarchies',
-      summary: 'Unsigned, integer and rational numbers of any size, first in base 10 and then as class templates for bases 2, 8, 10 and 16, ending in a calculator that evaluates expressions in reverse Polish notation.',
+      summary: 'Unsigned, integer and rational numbers of any size, for bases 2, 8, 10 and 16 as class templates, ending in a calculator that evaluates expressions in reverse Polish notation.',
+      tools: ['C++', 'Make'],
       directories: [
-        { path: 'assets/projects/advanced-algorithms-and-data-structure/24-25-ayeda-p01-big-numbers-CristhianCruzDelgado' },
-        { path: 'assets/projects/advanced-algorithms-and-data-structure/24-25-ayeda-p02-positional-notation-CristhianCruzDelgado' },
-        { path: 'assets/projects/advanced-algorithms-and-data-structure/24-25-ayeda-p03-number-calculator-CristhianCruzDelgado' },
+        { path: 'assets/projects/advanced-algorithms-and-data-structure/24-25-ayeda-p01-big-numbers' },
+        { path: 'assets/projects/advanced-algorithms-and-data-structure/24-25-ayeda-p02-positional-notation' },
+        { path: 'assets/projects/advanced-algorithms-and-data-structure/24-25-ayeda-p03-number-calculator' },
       ],
     },
     {
       title: 'Coursework in C++: hashing, sorting and trees',
-      summary: 'Hash table with open and closed hashing and several dispersion and exploration functions, a set of quadratic and logarithmic sorting algorithms with step-by-step traces, and binary search trees and AVL trees with rotations.',
+      summary: 'Hash table with open and closed hashing and several dispersion and exploration functions, a set of quadratic and logarithmic sorting algorithms, and binary search trees and AVL trees with rotations.',
+      tools: ['C++', 'Make'],
       directories: [
-        { path: 'assets/projects/advanced-algorithms-and-data-structure/24-25-ayeda-p04-hash-search-CristhianCruzDelgado' },
-        { path: 'assets/projects/advanced-algorithms-and-data-structure/24-25-ayeda-p05-sorting-CristhianCruzDelgado' },
-        { path: 'assets/projects/advanced-algorithms-and-data-structure/24-25-ayeda-p06-trees-CristhianCruzDelgado' },
+        { path: 'assets/projects/advanced-algorithms-and-data-structure/24-25-ayeda-p04-hash-search' },
+        { path: 'assets/projects/advanced-algorithms-and-data-structure/24-25-ayeda-p05-sorting' },
+        { path: 'assets/projects/advanced-algorithms-and-data-structure/24-25-ayeda-p06-trees' },
       ],
     },
   ],
@@ -303,18 +344,22 @@ const networksAndDistributedSystems: Subject = {
     {
       title: 'Lab in pairs: protocol analysis with Wireshark',
       summary: 'Traffic captures to study the Ethernet and ARP link-layer protocols and the IP and ICMP network-layer protocols.',
-      files: [{ path: 'assets/projects/networks-and-distributed-systems/report-protocol-analysis-wireshark.pdf' }],
+      tools: ['Wireshark'],
+      files: [{ path: 'assets/projects/networks-and-distributed-systems/25-26-rsd-protocol-analysis/protocol-analysis-wireshark-report.pdf' }],
+      directories: [{ path: 'assets/projects/networks-and-distributed-systems/25-26-rsd-protocol-analysis' }],
     },
     {
       title: 'Lab in pairs: network devices with GNS3',
       summary: 'Simulated networks with switches and VLANs, static routing and dynamic routing with RIP on FRR routers.',
-      files: [{ path: 'assets/projects/networks-and-distributed-systems/report-network-devices-gns3.pdf' }],
-      directories: [{ path: 'assets/projects/networks-and-distributed-systems/gns3-routing' }],
+      tools: ['GNS3', 'FRRouting', 'Wireshark'],
+      files: [{ path: 'assets/projects/networks-and-distributed-systems/25-26-rsd-network-devices/network-devices-gns3-report.pdf' }],
+      directories: [{ path: 'assets/projects/networks-and-distributed-systems/25-26-rsd-network-devices' }],
     },
     {
       title: 'Group project: Gopher and Gemini servers with sockets in C++',
       summary: 'TCP socket servers for the Gopher (RFC 1436) and Gemini protocols: directory menus, text and binary files, MIME types, path traversal protection and TLS for Gemini with OpenSSL.',
-      directories: [{ path: 'assets/projects/networks-and-distributed-systems/rsd-sockets-protocol-server-CristhianCruzDelgado' }],
+      tools: ['C++', 'Make', 'TCP sockets', 'OpenSSL'],
+      directories: [{ path: 'assets/projects/networks-and-distributed-systems/25-26-rsd-sockets-protocol-server' }],
     },
   ],
 };
@@ -327,14 +372,16 @@ const systemsAdministration: Subject = {
     {
       title: 'Lab in pairs: identity management in Linux and NFS',
       summary: 'Users and passwords, DNS, Kerberos, LDAP and the Dogtag certificate system, and access to shared resources over NFS.',
-      files: [{ path: 'assets/projects/systems-administration/report-linux-identity-management-nfs.pdf' }],
+      tools: ['Linux', 'Kerberos', 'LDAP', 'Dogtag', 'NFS'],
+      files: [{ path: 'assets/projects/systems-administration/linux-identity-management-nfs-report.pdf' }],
     },
     {
       title: 'Labs: users and protection in Windows Server, and a web server video',
       summary: 'Domains, users and shared folders, a file server, and group policies with delegation of control. Also the script of a video, made in pairs, on deploying an IIS web server with HTTPS and its own certificate authority.',
+      tools: ['Windows Server', 'IIS', 'PowerShell'],
       files: [
-        { path: 'assets/projects/systems-administration/report-windows-users-and-protection.pdf' },
-        { path: 'assets/projects/systems-administration/video-script-windows-web-server.pdf' },
+        { path: 'assets/projects/systems-administration/windows-users-and-protection-report.pdf' },
+        { path: 'assets/projects/systems-administration/windows-web-server-video-script.pdf' },
       ],
     },
   ],
@@ -348,17 +395,14 @@ const fundamentalsOfSoftwareEngineering: Subject = {
     {
       title: 'Weekly practices with UML diagramming tools: Lucidchart, Visual Paradigm, draw.io',
       summary: 'No content recorded.',
+      tools: ['UML', 'Lucidchart', 'Visual Paradigm', 'draw.io'],
     },
     {
       title: 'Group project: agile development of a collaborative platform',
       summary: 'Team of six. User stories with acceptance criteria and a C++ console application for project management: sign-up and login with SHA-256 password hashes, projects, documents, messages, reminders and notification preferences.',
-      files: [
-        { path: 'assets/projects/fundamentals-of-software-engineering/25-26-fis-p07-collaborative-platform-CristhianCruzDelgado/report-agile-development.pdf' },
-        { path: 'assets/projects/fundamentals-of-software-engineering/25-26-fis-p07-collaborative-platform-CristhianCruzDelgado/user-stories.pdf' },
-        { path: 'assets/projects/fundamentals-of-software-engineering/25-26-fis-p07-collaborative-platform-CristhianCruzDelgado/kanban-board-1-early.png' },
-        { path: 'assets/projects/fundamentals-of-software-engineering/25-26-fis-p07-collaborative-platform-CristhianCruzDelgado/kanban-board-2-later.png' },
-      ],
-      directories: [{ path: 'assets/projects/fundamentals-of-software-engineering/25-26-fis-p07-collaborative-platform-CristhianCruzDelgado' }],
+      tools: ['C++', 'CMake', 'CppUnit', 'JSON', 'Kanban'],
+      files: [{ path: 'assets/projects/fundamentals-of-software-engineering/25-26-fis-p07-collaborative-platform/docs/agile-development-report.pdf' }],
+      directories: [{ path: 'assets/projects/fundamentals-of-software-engineering/25-26-fis-p07-collaborative-platform' }],
     },
   ],
 };
@@ -372,13 +416,13 @@ const codeOfEthicsAndLegalAspects: Subject = {
       title: 'Weekly group assignments',
       summary: 'A selection of the weekly assignments, written in a group of three.',
       files: [
-        { path: 'assets/projects/code-of-ethics-and-legal-aspects/lab01-synthetic-data-and-data-protection.pdf' },
-        { path: 'assets/projects/code-of-ethics-and-legal-aspects/lab02-data-ethics-in-the-metaverse.pdf' },
-        { path: 'assets/projects/code-of-ethics-and-legal-aspects/lab03-initial-analysis-and-technical-specifications.pdf' },
-        { path: 'assets/projects/code-of-ethics-and-legal-aspects/lab04-contracts.pdf' },
-        { path: 'assets/projects/code-of-ethics-and-legal-aspects/lab04-contracting-concept-map.pdf' },
-        { path: 'assets/projects/code-of-ethics-and-legal-aspects/lab05-public-tenders.pdf' },
-        { path: 'assets/projects/code-of-ethics-and-legal-aspects/lab06-human-resources-quiz.pdf' },
+        { path: 'assets/projects/code-of-ethics-and-legal-aspects/p01-synthetic-data-and-data-protection-report.pdf' },
+        { path: 'assets/projects/code-of-ethics-and-legal-aspects/p02-data-ethics-in-the-metaverse-report.pdf' },
+        { path: 'assets/projects/code-of-ethics-and-legal-aspects/p03-initial-analysis-and-technical-specifications-report.pdf' },
+        { path: 'assets/projects/code-of-ethics-and-legal-aspects/p04-contracts-report.pdf' },
+        { path: 'assets/projects/code-of-ethics-and-legal-aspects/p04-contracting-concept-map.pdf' },
+        { path: 'assets/projects/code-of-ethics-and-legal-aspects/p05-public-tenders-report.pdf' },
+        { path: 'assets/projects/code-of-ethics-and-legal-aspects/p06-human-resources-quiz.pdf' },
       ],
     },
   ],
@@ -390,21 +434,23 @@ const codeOfEthicsAndLegalAspects: Subject = {
 const databases: Subject = {
   id: '311',
   name: 'Databases',
-  description: '[DESCRIPTION PENDING]',
+  description: 'Principles of database management systems, the data dictionary, the concept of a data model, and data models. Relational model. SQL: DML, DDL and DCL.',
   projects: [
     {
       title: 'Lab reports with Oracle: SQL queries, transactions and data definition',
       summary: 'The interactive query processor, analysis of a teaching management database, creating and loading a database, basic, multiple-table and advanced queries, transaction control and data definition.',
+      tools: ['Oracle Database', 'SQL', 'SQL*Plus'],
       files: [
-        { path: 'assets/projects/databases/lab01-interactive-query-processor-basics.pdf' },
-        { path: 'assets/projects/databases/lab02-teaching-management-database-analysis.pdf' },
-        { path: 'assets/projects/databases/lab03-database-creation-and-loading.pdf' },
-        { path: 'assets/projects/databases/lab04-basic-queries.pdf' },
-        { path: 'assets/projects/databases/lab05-multiple-table-queries.pdf' },
-        { path: 'assets/projects/databases/lab06-advanced-queries.pdf' },
-        { path: 'assets/projects/databases/lab07-transaction-control.pdf' },
-        { path: 'assets/projects/databases/lab08-data-definition.pdf' },
+        { path: 'assets/projects/databases/25-26-bd-p01-interactive-query-processor-basics/p01-report.pdf' },
+        { path: 'assets/projects/databases/25-26-bd-p02-teaching-management-database-analysis/p02-report.pdf' },
+        { path: 'assets/projects/databases/25-26-bd-p03-database-creation-and-loading/p03-report.pdf' },
+        { path: 'assets/projects/databases/25-26-bd-p04-basic-queries/p04-report.pdf' },
+        { path: 'assets/projects/databases/25-26-bd-p05-multiple-table-queries/p05-report.pdf' },
+        { path: 'assets/projects/databases/25-26-bd-p06-advanced-queries/p06-report.pdf' },
+        { path: 'assets/projects/databases/25-26-bd-p07-transaction-control/p07-report.pdf' },
+        { path: 'assets/projects/databases/25-26-bd-p08-data-definition/p08-report.pdf' },
       ],
+      directories: [{ path: 'assets/projects/databases' }],
     },
   ],
 };
@@ -412,26 +458,41 @@ const databases: Subject = {
 const artificialIntelligence: Subject = {
   id: '312',
   name: 'Artificial Intelligence',
-  description: '[DESCRIPTION PENDING]',
+  description: 'Foundations. Uninformed, informed (heuristic) and adversarial search. Knowledge-based formalization, representation and reasoning. Introduction to machine learning.',
   projects: [
     {
       title: 'Coursework in C++: uninformed and informed search',
       summary: 'Breadth-first and depth-first search on weighted graphs, and A* with Manhattan and Euclidean heuristics to cross a maze, also when the maze changes while the agent moves through it.',
-      files: [{ path: 'assets/projects/artificial-intelligence/25-26-ia-p02-informed-search-CristhianCruzDelgado/p02-report.pdf' }],
+      tools: ['C++', 'Make'],
+      files: [{ path: 'assets/projects/artificial-intelligence/25-26-ia-p02-informed-search/p02-report.pdf' }],
       directories: [
-        { path: 'assets/projects/artificial-intelligence/25-26-ia-p01-uninformed-search-CristhianCruzDelgado' },
-        { path: 'assets/projects/artificial-intelligence/25-26-ia-p02-informed-search-CristhianCruzDelgado' },
+        { path: 'assets/projects/artificial-intelligence/25-26-ia-p01-uninformed-search' },
+        { path: 'assets/projects/artificial-intelligence/25-26-ia-p02-informed-search' },
       ],
     },
     {
-      title: 'Lab report: k-means clustering',
-      summary: 'A k-means implementation written from scratch and compared with the scikit-learn one, with a study of its sensitivity to initialization and to local minima.',
-      files: [{ path: 'assets/projects/artificial-intelligence/lab04-1-k-means-clustering-report.pdf' }],
+      title: 'Coursework in Prolog: rule simulation',
+      summary: 'Programs in Prolog that simulate rules. No content recorded.',
+      tools: ['Prolog'],
+    },
+    {
+      title: 'Lab: classification and k-means clustering',
+      summary: 'Iris classified with k-nearest neighbors and decision trees, and clustered with k-means, in two notebooks, and a k-means implementation written from scratch and compared with the scikit-learn one, with a study of its sensitivity to initialization and to local minima.',
+      tools: ['Python', 'scikit-learn', 'pandas', 'Jupyter'],
+      files: [{ path: 'assets/projects/artificial-intelligence/25-26-ia-p04-1-k-means-clustering/docs/p04-1-report.pdf' }],
+      directories: [{ path: 'assets/projects/artificial-intelligence/25-26-ia-p04-1-k-means-clustering' }],
+    },
+    {
+      title: 'Notebook: pretrained neural networks',
+      summary: 'Pretrained Hugging Face models for sentiment analysis, translation, object detection, handwriting recognition and image captioning.',
+      tools: ['Python', 'Jupyter', 'Hugging Face Transformers'],
+      files: [{ path: 'assets/projects/artificial-intelligence/p04-2-pretrained-neural-networks.ipynb' }],
     },
     {
       title: 'Presentation: OpenAI Microscope and Sora',
       summary: 'Purpose, learning model and an example of use of two OpenAI tools: Microscope, which visualizes the neurons of vision models, and Sora, which generates video.',
-      files: [{ path: 'assets/projects/artificial-intelligence/lab04-3-openai-microscope-and-sora-presentation.pdf' }],
+      tools: ['OpenAI Microscope', 'Sora'],
+      files: [{ path: 'assets/projects/artificial-intelligence/p04-3-openai-microscope-and-sora-presentation.pdf' }],
     },
   ],
 };
@@ -439,43 +500,52 @@ const artificialIntelligence: Subject = {
 const humanComputerInteractionSystems: Subject = {
   id: '313',
   name: 'Human-Computer Interaction Systems',
-  description: '[DESCRIPTION PENDING]',
+  description: 'Human factors. User-centered design. UX methodologies. Interaction systems and design, and design of interactive interfaces.',
   projects: [
     {
       title: 'Group project: UX design of an accessible tourist guide for Tenerife',
       summary: 'Team of four. Kickoff and UX research with benchmarking, interviews and an empathy map, discovery with a Lean UX canvas and an opportunity map, definition with user journeys and flows, prototyping, and a final video and presentation.',
+      tools: ['Lean UX', 'User research', 'User journeys'],
       files: [
-        { path: 'assets/projects/human-computer-interaction-systems/sipc-ux-project-accessible-tenerife-guide-CristhianCruzDelgado/05-final-delivery/final-delivery.pdf' },
-        { path: 'assets/projects/human-computer-interaction-systems/sipc-ux-project-accessible-tenerife-guide-CristhianCruzDelgado/04-video/final-presentation.pdf' },
-        { path: 'assets/projects/human-computer-interaction-systems/sipc-ux-project-accessible-tenerife-guide-CristhianCruzDelgado/04-video/accessible-tenerife-guide-video.mp4' },
+        { path: 'assets/projects/human-computer-interaction-systems/25-26-sipc-ux-project-accessible-tenerife-guide/05-final-delivery/final-delivery.pdf' },
+        { path: 'assets/projects/human-computer-interaction-systems/25-26-sipc-ux-project-accessible-tenerife-guide/04-video/final-presentation.pdf' },
+        { path: 'assets/projects/human-computer-interaction-systems/25-26-sipc-ux-project-accessible-tenerife-guide/04-video/accessible-tenerife-guide-video.mp4' },
       ],
-      directories: [{ path: 'assets/projects/human-computer-interaction-systems/sipc-ux-project-accessible-tenerife-guide-CristhianCruzDelgado' }],
+      directories: [{ path: 'assets/projects/human-computer-interaction-systems/25-26-sipc-ux-project-accessible-tenerife-guide' }],
     },
     {
-      title: 'Group project: tangible interface prototype in Figma',
-      summary: 'Accessible prototype with a home screen, a form and more connected screens, presented in an explanatory video. Made in a group of three.',
+      title: 'Group lab 1: tangible interface prototyping',
+      summary: 'Accessible prototype in Figma with a home screen, a form and more connected screens, presented in an explanatory video. Made in a group of three.',
+      tools: ['Figma'],
       files: [
-        { path: 'assets/projects/human-computer-interaction-systems/tangible-interface-prototyping.pdf' },
-        { path: 'assets/projects/human-computer-interaction-systems/tangible-interface-prototype-video.mp4' },
+        { path: 'assets/projects/human-computer-interaction-systems/25-26-sipc-p01-tangible-interface-prototyping/p01-report.pdf' },
+        { path: 'assets/projects/human-computer-interaction-systems/25-26-sipc-p01-tangible-interface-prototyping/tangible-interface-prototype-video.mp4' },
       ],
+      directories: [{ path: 'assets/projects/human-computer-interaction-systems/25-26-sipc-p01-tangible-interface-prototyping' }],
     },
     {
-      title: 'Group project: hand tracking code walkthrough',
-      summary: 'Video that explains the code of lab 3, built with MediaPipe hand tracking, Pygame and Pymunk.',
-      files: [{ path: 'assets/projects/human-computer-interaction-systems/hand-tracking-code-walkthrough.mp4' }],
+      title: 'Group lab 2: intangible interface prototyping (voice)',
+      summary: 'Analysis of a voice assistant skill from the point of view of cognitive, visual, hearing, motor and emotional diversity, with an improved interaction flow.',
+      tools: ['Amazon Alexa'],
+      files: [{ path: 'assets/projects/human-computer-interaction-systems/p02-voice-interface-prototyping-report.pdf' }],
     },
     {
-      title: 'Group reports: voice interaction and web accessibility',
-      summary: 'Analysis of a voice assistant skill from the point of view of cognitive, visual, hearing, motor and emotional diversity, with an improved interaction flow, and a web accessibility report on ull.es. Made in a group of three.',
-      files: [
-        { path: 'assets/projects/human-computer-interaction-systems/voice-interaction-analysis.pdf' },
-        { path: 'assets/projects/human-computer-interaction-systems/web-accessibility-report-ull-es.pdf' },
-      ],
+      title: 'Group lab 3: gestural interaction devices',
+      summary: 'Video that explains the code of the lab, built with MediaPipe hand tracking, Pygame and Pymunk.',
+      tools: ['Python', 'MediaPipe', 'Pygame', 'Pymunk'],
+      files: [{ path: 'assets/projects/human-computer-interaction-systems/25-26-sipc-p03-gestural-interaction-devices/hand-tracking-code-walkthrough-video.mp4' }],
+      directories: [{ path: 'assets/projects/human-computer-interaction-systems/25-26-sipc-p03-gestural-interaction-devices' }],
+    },
+    {
+      title: 'Group report: web accessibility',
+      summary: 'A web accessibility report on ull.es.',
+      tools: ['WAVE', 'Lighthouse'],
+      files: [{ path: 'assets/projects/human-computer-interaction-systems/web-accessibility-ull-es-report.pdf' }],
     },
     {
       title: 'FuturUX: analysis of the film Elysium',
       summary: 'Users, needs and technologies of the film Elysium (2013), and how the design of its interfaces reflects inequality.',
-      files: [{ path: 'assets/projects/human-computer-interaction-systems/futurux-elysium-film-analysis.pdf' }],
+      files: [{ path: 'assets/projects/human-computer-interaction-systems/futurux-elysium-film-analysis-report.pdf' }],
     },
   ],
 };
@@ -483,22 +553,24 @@ const humanComputerInteractionSystems: Subject = {
 const programmingLanguagesAndParadigms: Subject = {
   id: '314',
   name: 'Programming Languages and Paradigms',
-  description: '[DESCRIPTION PENDING]',
+  description: 'Programming paradigms: imperative, concurrent and parallel, object-oriented, logic and functional programming.',
   projects: [
     {
       title: 'Coursework in Ruby, C++, Haskell and Prolog: tools, paradigms and methodologies',
       summary: 'Git branch reorganization and the Ruby toolchain, one statistics program written in imperative, functional and logic languages, unit testing and test-driven development, and a documented Ruby gem.',
+      tools: ['Ruby', 'C++', 'Haskell', 'Prolog', 'Git', 'Rake', 'Guard', 'YARD', 'RubyGems'],
       directories: [
-        { path: 'assets/projects/programming-languages-and-paradigms/25-26-lpp-p03-git-branch-reorganization-CristhianCruzDelgado' },
-        { path: 'assets/projects/programming-languages-and-paradigms/25-26-lpp-p04-programming-paradigms-CristhianCruzDelgado' },
-        { path: 'assets/projects/programming-languages-and-paradigms/25-26-lpp-p05-methodologies-CristhianCruzDelgado' },
-        { path: 'assets/projects/programming-languages-and-paradigms/25-26-lpp-p06-libraries-CristhianCruzDelgado' },
+        { path: 'assets/projects/programming-languages-and-paradigms/25-26-lpp-p03-git-branch-reorganization' },
+        { path: 'assets/projects/programming-languages-and-paradigms/25-26-lpp-p04-programming-paradigms' },
+        { path: 'assets/projects/programming-languages-and-paradigms/25-26-lpp-p05-methodologies' },
+        { path: 'assets/projects/programming-languages-and-paradigms/25-26-lpp-p06-libraries' },
       ],
     },
     {
       title: 'Coursework in Ruby: a domain-specific language for surgical services',
       summary: 'A Ruby gem in four versions: inheritance, polymorphism and comparison, functional programming with blocks and closures, and a metaprogrammed DSL that builds surgical services with their operating rooms, equipment and staff. Tested with RSpec.',
-      directories: [{ path: 'assets/projects/programming-languages-and-paradigms/25-26-lpp-p07-dsl-CristhianCruzDelgado' }],
+      tools: ['Ruby', 'RSpec', 'Rake', 'Guard', 'YARD', 'Bundler'],
+      directories: [{ path: 'assets/projects/programming-languages-and-paradigms/25-26-lpp-p07-dsl' }],
     },
   ],
 };
@@ -506,17 +578,19 @@ const programmingLanguagesAndParadigms: Subject = {
 const informaticProjectManagement: Subject = {
   id: '315',
   name: 'Informatic Project Management',
-  description: '[DESCRIPTION PENDING]',
+  description: 'Project life cycle, organization and management. Scope, time and cost management.',
   projects: [
     {
       title: 'Group project: PRADON, smart sensing for university spaces',
       summary: 'Team of five. Research on sensors and costs, project charter, project management plan and ProjectLibre schedule for a sensor network that monitors air quality, radon and energy use in the spaces of the Universidad de La Laguna.',
+      tools: ['ProjectLibre'],
       files: [
-        { path: 'assets/projects/informatic-project-management/lab03-sic-ull-project-research.pdf' },
-        { path: 'assets/projects/informatic-project-management/project-charter.pdf' },
-        { path: 'assets/projects/informatic-project-management/project-management-plan.pdf' },
-        { path: 'assets/projects/informatic-project-management/pradon-project-schedule.pod' },
+        { path: 'assets/projects/informatic-project-management/25-26-gpi-pradon-smart-sensing/ull-project-research-report.pdf' },
+        { path: 'assets/projects/informatic-project-management/25-26-gpi-pradon-smart-sensing/project-charter.pdf' },
+        { path: 'assets/projects/informatic-project-management/25-26-gpi-pradon-smart-sensing/project-management-plan.pdf' },
+        { path: 'assets/projects/informatic-project-management/25-26-gpi-pradon-smart-sensing/project-schedule.pod' },
       ],
+      directories: [{ path: 'assets/projects/informatic-project-management/25-26-gpi-pradon-smart-sensing' }],
     },
   ],
 };
@@ -526,11 +600,38 @@ const informaticProjectManagement: Subject = {
 const languageProcessors: Subject = {
   id: '321',
   name: 'Language Processors',
-  description: '',
+  description: 'Language definition and design. Lexical, syntax and semantic analysis. Code generation and optimization.',
   projects: [
     {
-      title: 'Weekly assignments and exercises',
-      summary: 'No content recorded.',
+      title: 'Lab reports: language processors, development methodology and environment',
+      summary: 'Reports in GitHub Flavored Markdown on languages, compilers, interpreters and transpilers, a GitHub Codespace with a Dockerfile to run Flex and Bison, and a Jison project on a virtual machine.',
+      tools: ['Markdown', 'GitHub Codespaces', 'Docker', 'Flex', 'Bison', 'Jison', 'Node.js'],
+      directories: [
+        { path: 'assets/projects/language-processors/25-26-pl-p01-report-writing' },
+        { path: 'assets/projects/language-processors/25-26-pl-p02-development-methodology' },
+        { path: 'assets/projects/language-processors/25-26-pl-p03-development-environment' },
+      ],
+    },
+    {
+      title: 'Coursework in JavaScript: syntax-directed translation with Jison',
+      summary: 'An expression calculator defined in Jison: single-line and multi-line comments, decimal and scientific numbers, parentheses, and operator associativity and precedence worked out with derivation trees. Tested with Jest.',
+      tools: ['JavaScript', 'Jison', 'Jest', 'Node.js'],
+      directories: [
+        { path: 'assets/projects/language-processors/25-26-pl-p04-syntax-directed-translation' },
+        { path: 'assets/projects/language-processors/25-26-pl-p05-associativity-and-precedence' },
+      ],
+    },
+    {
+      title: 'Coursework in JavaScript: a Dragon to JavaScript transpiler',
+      summary: 'A lexer and an LALR(1) parser in Jison for the Drago language of the Dragon Book, which build Babel-compatible ASTs and generate JavaScript with source maps, with control flow, arrays, console output and error location.',
+      tools: ['JavaScript', 'Jison', 'Babel', 'Jest', 'Node.js'],
+      directories: [{ path: 'assets/projects/language-processors/25-26-pl-p06-p08-dragon-to-javascript' }],
+    },
+    {
+      title: 'Coursework in JavaScript: a Dragon compiler to JavaScript and LLVM IR',
+      summary: 'The Drago compiler extended with code generation, error handling, scope analysis, a type system and LLVM IR output, tested with Jest and GitHub Actions.',
+      tools: ['JavaScript', 'Jison', 'Babel', 'LLVM IR', 'Jest', 'GitHub Actions'],
+      directories: [{ path: 'assets/projects/language-processors/25-26-pl-p09-p12-dragon-compiler' }],
     },
   ],
 };
@@ -538,11 +639,41 @@ const languageProcessors: Subject = {
 const algorithmDesignAndAnalysis: Subject = {
   id: '322',
   name: 'Algorithm Design and Analysis',
-  description: '',
+  description: 'Computational complexity and algorithmics. Divide and conquer. Dynamic programming. Approximate algorithms: metaheuristics. Branch and bound. Backtracking.',
   projects: [
     {
-      title: 'Weekly assignments and exercises',
-      summary: 'No content recorded.',
+      title: 'Coursework in pairs in C++: algorithm analysis and a RAM machine simulator',
+      summary: 'Matrix multiplication with interchangeable strategies and time measurements, and a Random Access Machine simulator built with the Strategy pattern that counts the instructions a program executes.',
+      tools: ['C++', 'CMake'],
+      files: [{ path: 'assets/projects/algorithm-design-and-analysis/25-26-daa-p01-algorithm-analysis/docs/p01-report.pdf' }],
+      directories: [
+        { path: 'assets/projects/algorithm-design-and-analysis/25-26-daa-p01-algorithm-analysis' },
+        { path: 'assets/projects/algorithm-design-and-analysis/25-26-daa-p02-ram-machine-simulator' },
+      ],
+    },
+    {
+      title: 'Coursework in pairs in C++: divide and conquer and dynamic programming',
+      summary: 'MergeSort and QuickSort on a Template Method framework, and employee shift scheduling solved by divide and conquer, dynamic programming and a greedy algorithm, with heatmaps of the schedules.',
+      tools: ['C++', 'CMake', 'Python', 'nlohmann/json'],
+      files: [{ path: 'assets/projects/algorithm-design-and-analysis/25-26-daa-p03-divide-and-conquer/docs/p03-report.pdf' }],
+      directories: [
+        { path: 'assets/projects/algorithm-design-and-analysis/25-26-daa-p03-divide-and-conquer' },
+        { path: 'assets/projects/algorithm-design-and-analysis/25-26-daa-p04-dynamic-programming' },
+      ],
+    },
+    {
+      title: 'Coursework in C++: metaheuristics for facility location',
+      summary: 'The multi-source capacitated facility location problem with customer incompatibilities, solved with greedy, GRASP and GVNS algorithms and local searches such as VND and RVND.',
+      tools: ['C++', 'CMake'],
+      files: [{ path: 'assets/projects/algorithm-design-and-analysis/25-26-daa-p05-ms-cflp-ci-metaheuristics/docs/p05-report.pdf' }],
+      directories: [{ path: 'assets/projects/algorithm-design-and-analysis/25-26-daa-p05-ms-cflp-ci-metaheuristics' }],
+    },
+    {
+      title: 'Coursework in C++: branch and bound for the maximum diversity problem',
+      summary: 'The maximum diversity problem solved by brute force, a greedy algorithm and branch and bound with upper bounds.',
+      tools: ['C++', 'CMake'],
+      files: [{ path: 'assets/projects/algorithm-design-and-analysis/25-26-daa-p06-maximum-diversity-branch-and-bound/docs/p06-report.md' }],
+      directories: [{ path: 'assets/projects/algorithm-design-and-analysis/25-26-daa-p06-maximum-diversity-branch-and-bound' }],
     },
   ],
 };
@@ -562,11 +693,55 @@ const interactiveApplicationProgramming: Subject = {
 const advancedArtificialIntelligence: Subject = {
   id: '324',
   name: 'Advanced Artificial Intelligence',
-  description: '',
+  description: 'Advanced knowledge-based systems: Bayesian, decision and dynamic Bayesian networks. Natural language processing: language models, word embeddings and text classification. Planning.',
   projects: [
     {
-      title: 'Weekly assignments and exercises',
-      summary: 'No content recorded.',
+      title: 'Labs in pairs: exercises from the problem sheets',
+      summary: 'Labs 1 to 5 solve exercises of the problem sheets: conditional inference over a joint distribution of binary variables in C++, and decision networks under uncertainty, learning and dynamic Bayesian networks modeled in GeNIe.',
+      tools: ['C++', 'Make', 'GeNIe'],
+      files: [
+        { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p03-decision-under-uncertainty/docs/p03-report.pdf' },
+        { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p04-decision-networks-and-learning/docs/p04-report.pdf' },
+        { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p05-dynamic-bayesian-networks/docs/p05-report.pdf' },
+      ],
+      directories: [
+        { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p01-p02-conditional-inference' },
+        { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p03-decision-under-uncertainty' },
+        { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p04-decision-networks-and-learning' },
+        { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p05-dynamic-bayesian-networks' },
+      ],
+    },
+    {
+      title: 'Lab: Markov language models',
+      summary: 'N-gram language models with Laplace smoothing on a corpus of song lyrics: text generation, log-likelihood, perplexity and word clouds.',
+      tools: ['Python', 'NLTK', 'WordCloud', 'Google Colab'],
+      files: [{ path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p06-markov-language-models/docs/p06-report.pdf' }],
+      directories: [{ path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p06-markov-language-models' }],
+    },
+    {
+      title: 'Lab: word embeddings with Word2Vec',
+      summary: 'Word2Vec embeddings trained on song lyrics: search for similar words, PCA and t-SNE plots, and an export to the TensorFlow Embedding Projector.',
+      tools: ['Python', 'gensim', 'PyTorch', 'scikit-learn', 'TensorFlow Embedding Projector', 'Google Colab'],
+      files: [{ path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p07-word-embeddings/docs/embedding-projector-screenshot.png' }],
+      directories: [{ path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p07-word-embeddings' }],
+    },
+    {
+      title: 'Lab report in pairs: classification with PAD and RNN networks',
+      summary: 'Song lyrics classified by the gender of their authors with PAD and recurrent neural networks, and how the size of the corpus, the context or sequence length and the number of epochs change the results.',
+      files: [{ path: 'assets/projects/advanced-artificial-intelligence/p08-pad-and-rnn-classification-report.pdf' }],
+    },
+    {
+      title: 'Lab: planning with PDDL',
+      summary: 'A Tower of Hanoi problem with five disks written in PDDL.',
+      tools: ['PDDL'],
+      files: [{ path: 'assets/projects/advanced-artificial-intelligence/p10-hanoi-problem.pddl' }],
+    },
+    {
+      title: 'Project: classification of poetry and rap texts',
+      summary: 'Classifiers that label texts as poetry or rap, built with PAD networks, recurrent networks and transformers: preprocessing and tokenization, vocabulary, training and evaluation, and a notebook that classifies a new corpus.',
+      tools: ['Python', 'PyTorch', 'spaCy', 'Google Colab'],
+      files: [{ path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-nlp-poetry-or-rap-classification/data/classification-results.csv' }],
+      directories: [{ path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-nlp-poetry-or-rap-classification' }],
     },
   ],
 };
@@ -574,11 +749,37 @@ const advancedArtificialIntelligence: Subject = {
 const intelligentDataProcessing: Subject = {
   id: '325',
   name: 'Intelligent Data Processing',
-  description: '',
+  description: 'Data preprocessing. Supervised and unsupervised learning. Neural networks: perceptron, multilayer perceptron and self-organizing maps. Quantum machine learning.',
   projects: [
     {
-      title: 'Weekly assignments and exercises',
-      summary: 'No content recorded.',
+      title: 'Lab: web text clustering',
+      summary: 'A corpus of web pages downloaded from a Google advanced search, turned into TF-IDF vectors with stemming and stop-word removal, and grouped with k-means.',
+      tools: ['Bash', 'wget', 'Python', 'NLTK', 'Beautiful Soup', 'scikit-learn', 'Google Colab'],
+      files: [{ path: 'assets/projects/intelligent-data-processing/web-text-clustering-tf-idf-k-means.ipynb' }],
+    },
+    {
+      title: 'Lab: classification trees in R',
+      summary: 'Decision trees that predict home loan approval, tuned with 10-fold cross-validation and the ROC metric, and evaluated with confusion matrices and variable importance.',
+      tools: ['R', 'caret', 'rpart', 'Google Colab'],
+      files: [{ path: 'assets/projects/intelligent-data-processing/classification-trees-home-loan-approval.ipynb' }],
+    },
+    {
+      title: 'Lab: neural networks for handwritten digits',
+      summary: 'A perceptron and a multilayer perceptron that recognize handwritten digits, with early stopping, a search for the learning rate and the number of hidden units, and ROC curves.',
+      tools: ['Python', 'scikit-learn', 'Google Colab'],
+      files: [{ path: 'assets/projects/intelligent-data-processing/neural-networks-perceptron-and-mlp.ipynb' }],
+    },
+    {
+      title: 'Lab: self-organizing map',
+      summary: 'A counterpropagation network, a self-organizing map followed by a perceptron, for the same handwritten digits, built on the lecturer\'s example code.',
+      tools: ['Python', 'NeuPy', 'scikit-learn', 'Google Colab'],
+      files: [{ path: 'assets/projects/intelligent-data-processing/self-organizing-map-counterpropagation.ipynb' }],
+    },
+    {
+      title: 'Lab: quantum machine learning with Qiskit',
+      summary: 'Quantum circuits with superposition and entanglement, simulated with Qiskit, and the first steps of a variational quantum classifier for the Iris dataset, compared with a classical SVC.',
+      tools: ['Python', 'Qiskit', 'Qiskit Machine Learning', 'scikit-learn', 'Google Colab'],
+      files: [{ path: 'assets/projects/intelligent-data-processing/quantum-machine-learning-qiskit.ipynb' }],
     },
   ],
 };
