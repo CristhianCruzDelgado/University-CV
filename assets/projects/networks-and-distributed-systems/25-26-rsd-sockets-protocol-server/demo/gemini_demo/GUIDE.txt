@@ -1,0 +1,171 @@
+Gemini Demo Server Guide
+========================
+
+SERVER CONTENTS:
+----------------
+This demo server contains:
+
+/README.gmi              - Welcome and introduction (Gemtext format)
+/docs/history.gmi        - History of the Gemini protocol
+/docs/protocol.gmi       - Technical specification of the protocol
+/docs/clients.gmi        - Information about Gemini clients
+/docs/client_example.txt - Example code in Python
+/index.html              - HTML demo page
+/gemini_spec.pdf         - Specification in PDF (binary file)
+/images/gemini_logo.png  - Gemini logo (image)
+
+HOW TO START THE SERVER:
+------------------------
+1. Make sure the server is built:
+   make            (from the project root)
+
+2. Run the Gemini server:
+   cd demo/gemini_demo
+   ../../protocol_server gemini 1965
+
+   Note: the default Gemini port is 1965
+
+HOW TO TEST WITH GEMINI CLIENTS:
+--------------------------------
+Several Gemini clients are available:
+
+1. Lagrange (GUI, cross-platform):
+   - Download: https://gmi.skyjake.fi/lagrange/
+   - Usage: lagrange gemini://localhost:1965
+
+2. Amfora (terminal):
+   - Install: go install github.com/makeworld-the-better-one/amfora@latest
+   - Usage: amfora gemini://localhost:1965
+
+3. Bombadillo (terminal):
+   - Install: go install tildegit.org/sloum/bombadillo@latest
+   - Usage: bombadillo gemini://localhost:1965
+
+4. Kristall (GUI):
+   - Download: https://github.com/MasterQ32/kristall
+   - Usage: kristall gemini://localhost:1965
+
+MANUAL TESTS WITH NETCAT:
+-------------------------
+You can also test with command-line tools:
+
+1. View the main page:
+   echo -e "gemini://localhost/\r" | nc localhost 1965
+
+2. View a specific file:
+   echo -e "gemini://localhost/README.gmi\r" | nc localhost 1965
+
+3. View the documentation:
+   echo -e "gemini://localhost/docs/history.gmi\r" | nc localhost 1965
+
+4. Download a binary file (PDF):
+   echo -e "gemini://localhost/gemini_spec.pdf\r" | nc localhost 1965 > /tmp/gemini_spec.pdf
+
+5. Download an image:
+   echo -e "gemini://localhost/images/gemini_logo.png\r" | nc localhost 1965 > /tmp/gemini_logo.png
+
+GEMINI REQUEST FORMAT:
+----------------------
+Gemini requests are complete URLs followed by CR+LF:
+
+gemini://hostname:port/path/to/resource\r\n
+
+Examples:
+- gemini://localhost/\r\n
+- gemini://localhost/README.gmi\r\n
+- gemini://localhost:1965/docs/history.gmi\r\n
+
+GEMINI RESPONSE FORMAT:
+-----------------------
+Gemini responses start with a two-digit status code, followed by a meta
+string (usually the MIME type), then CR+LF:
+
+<code> <meta>\r\n
+<content>
+
+Common status codes:
+20 = Success (followed by the MIME type)
+40 = Temporary failure
+41 = Server unavailable
+42 = CGI error
+43 = Proxy error
+44 = Slow down
+50 = Permanent failure
+51 = Not found
+52 = Gone
+53 = Proxy request refused
+59 = Bad request
+60 = Client certificate required
+61 = Certificate not authorised
+62 = Certificate not valid
+
+Example of a successful response:
+20 text/gemini\r\n
+# Welcome to Gemini\n
+This is content in Gemtext format.\n
+
+SUPPORTED MIME TYPES:
+---------------------
+- text/gemini     - Gemtext files (.gmi)
+- text/plain      - Text files (.txt)
+- text/html       - HTML pages (.html)
+- image/png       - PNG images (.png)
+- image/jpeg      - JPEG images (.jpg, .jpeg)
+- image/gif       - GIF images (.gif)
+- application/pdf - PDF documents (.pdf)
+
+GEMTEXT FORMAT:
+---------------
+Gemtext is the native hypertext format of Gemini. It is line-oriented:
+
+# Level 1 heading
+## Level 2 heading
+### Level 3 heading
+
+=> URL Link text
+=> /local/path Local link
+=> gemini://example.com External link
+
+* List item
+* Another item
+
+> Quote line
+
+``` Preformatted code block
+code here
+```
+
+Normal text is just text.
+
+TROUBLESHOOTING:
+----------------
+If the server does not start:
+- Check that port 1965 is not in use
+- Check that the executable exists
+- Check the directory permissions
+
+If the client does not connect:
+- Check that the server is running
+- Try: nc localhost 1965 (it should connect)
+- Check the firewall
+
+If you get error 51 (Not found):
+- Check that the file path is correct
+- Make sure the file exists in the server directory
+- Remember that paths are relative to the server directory
+
+FURTHER RESOURCES:
+------------------
+- Gemini specification: gemini://gemini.circumlunar.space/docs/specification.gmi
+- Gemini on Wikipedia: https://en.wikipedia.org/wiki/Gemini_(protocol)
+- Project Gemini: https://gemini.circumlunar.space/
+- List of clients: https://gemini.circumlunar.space/clients.html
+- List of servers: https://gemini.circumlunar.space/servers.html
+
+DIFFERENCES FROM GOPHER:
+------------------------
+- Gemini uses complete URLs in requests (Gopher uses paths only)
+- Gemini includes status codes in responses (Gopher does not)
+- Gemini states MIME types explicitly (Gopher uses one-character types)
+- Gemini is designed for TLS (Gopher is not)
+- Gemtext is more structured than Gopher's plain text

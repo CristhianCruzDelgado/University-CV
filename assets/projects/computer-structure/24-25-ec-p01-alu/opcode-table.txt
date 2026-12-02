@@ -1,0 +1,13 @@
+Op   Operation       Result
+000  A               R = A + c_in
+001  Negate A        R = -A + c_in   (two's complement of A)
+010  Add             R = A + B + c_in
+011  Increment A     R = A + 1 + c_in
+100  AND             R = A & B
+101  OR              R = A | B
+110  XOR             R = A ^ B
+111  NOT A           R = ~A
+
+Flags: zero when R is 0000, sign is R[3], and carry is the carry out of the
+adder. The testbench checks the carry only for the arithmetic operations
+(Op[2] = 0).

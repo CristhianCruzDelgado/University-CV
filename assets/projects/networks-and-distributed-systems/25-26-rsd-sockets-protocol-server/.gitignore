@@ -1,0 +1,6 @@
+# Build output
+build/
+protocol_server
+
+# Private tests (cloned during CI)
+tests/
