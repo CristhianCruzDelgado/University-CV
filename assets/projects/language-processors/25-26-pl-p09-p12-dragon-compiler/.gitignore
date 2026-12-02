@@ -1,0 +1,10 @@
+coverage/
+dist/
+node_modules/
+package-lock.json
+src/parser.cjs
+*.log
+*.output
+.DS_Store
+__tests__/fixtures/*.js
+__tests__/fixtures/*.js.map

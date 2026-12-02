@@ -1,0 +1,419 @@
+<ref *2> {
+  type: 'Program',
+  body: [
+    <ref *1> {
+      type: 'BlockStatement',
+      body: [
+        {
+          type: 'VariableDeclaration',
+          kind: 'let',
+          declarations: [
+            {
+              type: 'VariableDeclarator',
+              id: {
+                type: 'Identifier',
+                name: '$x',
+                typeAnnotation: null,
+                optional: false,
+                loc: {
+                  start: { line: 2, column: 4 },
+                  end: { line: 2, column: 11 }
+                },
+                _scope: Scope {
+                  block: [Circular *1],
+                  parent: Scope {
+                    block: [Circular *2],
+                    parent: null,
+                    symbols: Map(0) {}
+                  },
+                  symbols: Map(2) {
+                    '$x' => SymbolEntry {
+                      name: '$x',
+                      type: { baseType: 'unknown', dimensions: [] },
+                      declaredAt: { line: 2, column: 4 },
+                      block: [Circular *1]
+                    },
+                    '$i' => SymbolEntry {
+                      name: '$i',
+                      type: { baseType: 'unknown', dimensions: [] },
+                      declaredAt: { line: 3, column: 4 },
+                      block: [Circular *1]
+                    }
+                  }
+                },
+                _symbolEntry: SymbolEntry {
+                  name: '$x',
+                  type: { baseType: 'unknown', dimensions: [] },
+                  declaredAt: { line: 2, column: 4 },
+                  block: [Circular *1]
+                }
+              },
+              init: { type: 'BooleanLiteral', value: false, loc: undefined },
+              loc: {
+                start: { line: 2, column: 4 },
+                end: { line: 2, column: 11 }
+              }
+            }
+          ],
+          declare: false,
+          loc: {
+            start: { line: 2, column: 4 },
+            end: { line: 2, column: 11 }
+          }
+        },
+        {
+          type: 'VariableDeclaration',
+          kind: 'let',
+          declarations: [
+            {
+              type: 'VariableDeclarator',
+              id: {
+                type: 'Identifier',
+                name: '$i',
+                typeAnnotation: null,
+                optional: false,
+                loc: {
+                  start: { line: 3, column: 4 },
+                  end: { line: 3, column: 11 }
+                },
+                _scope: Scope {
+                  block: [Circular *1],
+                  parent: Scope {
+                    block: [Circular *2],
+                    parent: null,
+                    symbols: Map(0) {}
+                  },
+                  symbols: Map(2) {
+                    '$x' => SymbolEntry {
+                      name: '$x',
+                      type: { baseType: 'unknown', dimensions: [] },
+                      declaredAt: { line: 2, column: 4 },
+                      block: [Circular *1]
+                    },
+                    '$i' => SymbolEntry {
+                      name: '$i',
+                      type: { baseType: 'unknown', dimensions: [] },
+                      declaredAt: { line: 3, column: 4 },
+                      block: [Circular *1]
+                    }
+                  }
+                },
+                _symbolEntry: SymbolEntry {
+                  name: '$i',
+                  type: { baseType: 'unknown', dimensions: [] },
+                  declaredAt: { line: 3, column: 4 },
+                  block: [Circular *1]
+                }
+              },
+              init: { type: 'BooleanLiteral', value: false, loc: undefined },
+              loc: {
+                start: { line: 3, column: 4 },
+                end: { line: 3, column: 11 }
+              }
+            }
+          ],
+          declare: false,
+          loc: {
+            start: { line: 3, column: 4 },
+            end: { line: 3, column: 11 }
+          }
+        },
+        {
+          type: 'ExpressionStatement',
+          expression: {
+            type: 'AssignmentExpression',
+            operator: '=',
+            left: {
+              type: 'Identifier',
+              name: '$i',
+              typeAnnotation: null,
+              optional: false,
+              loc: {
+                start: { line: 5, column: 4 },
+                end: { line: 5, column: 5 }
+              },
+              _scope: Scope {
+                block: [Circular *1],
+                parent: Scope {
+                  block: [Circular *2],
+                  parent: null,
+                  symbols: Map(0) {}
+                },
+                symbols: Map(2) {
+                  '$x' => SymbolEntry {
+                    name: '$x',
+                    type: { baseType: 'unknown', dimensions: [] },
+                    declaredAt: { line: 2, column: 4 },
+                    block: [Circular *1]
+                  },
+                  '$i' => SymbolEntry {
+                    name: '$i',
+                    type: { baseType: 'unknown', dimensions: [] },
+                    declaredAt: { line: 3, column: 4 },
+                    block: [Circular *1]
+                  }
+                }
+              },
+              _symbolEntry: SymbolEntry {
+                name: '$i',
+                type: { baseType: 'unknown', dimensions: [] },
+                declaredAt: { line: 3, column: 4 },
+                block: [Circular *1]
+              }
+            },
+            right: {
+              type: 'BooleanLiteral',
+              value: true,
+              loc: {
+                start: { line: 5, column: 8 },
+                end: { line: 5, column: 12 }
+              }
+            },
+            loc: {
+              start: { line: 5, column: 8 },
+              end: { line: 5, column: 12 }
+            }
+          },
+          loc: {
+            start: { line: 5, column: 4 },
+            end: { line: 5, column: 13 }
+          }
+        },
+        {
+          type: 'ExpressionStatement',
+          expression: {
+            type: 'AssignmentExpression',
+            operator: '=',
+            left: {
+              type: 'Identifier',
+              name: '$x',
+              typeAnnotation: null,
+              optional: false,
+              loc: {
+                start: { line: 6, column: 4 },
+                end: { line: 6, column: 5 }
+              },
+              _scope: Scope {
+                block: [Circular *1],
+                parent: Scope {
+                  block: [Circular *2],
+                  parent: null,
+                  symbols: Map(0) {}
+                },
+                symbols: Map(2) {
+                  '$x' => SymbolEntry {
+                    name: '$x',
+                    type: { baseType: 'unknown', dimensions: [] },
+                    declaredAt: { line: 2, column: 4 },
+                    block: [Circular *1]
+                  },
+                  '$i' => SymbolEntry {
+                    name: '$i',
+                    type: { baseType: 'unknown', dimensions: [] },
+                    declaredAt: { line: 3, column: 4 },
+                    block: [Circular *1]
+                  }
+                }
+              },
+              _symbolEntry: SymbolEntry {
+                name: '$x',
+                type: { baseType: 'unknown', dimensions: [] },
+                declaredAt: { line: 2, column: 4 },
+                block: [Circular *1]
+              }
+            },
+            right: {
+              type: 'LogicalExpression',
+              left: {
+                type: 'Identifier',
+                name: '$i',
+                typeAnnotation: null,
+                optional: false,
+                loc: {
+                  start: { line: 6, column: 8 },
+                  end: { line: 6, column: 9 }
+                },
+                _scope: Scope {
+                  block: [Circular *1],
+                  parent: Scope {
+                    block: [Circular *2],
+                    parent: null,
+                    symbols: Map(0) {}
+                  },
+                  symbols: Map(2) {
+                    '$x' => SymbolEntry {
+                      name: '$x',
+                      type: { baseType: 'unknown', dimensions: [] },
+                      declaredAt: { line: 2, column: 4 },
+                      block: [Circular *1]
+                    },
+                    '$i' => SymbolEntry {
+                      name: '$i',
+                      type: { baseType: 'unknown', dimensions: [] },
+                      declaredAt: { line: 3, column: 4 },
+                      block: [Circular *1]
+                    }
+                  }
+                },
+                _symbolEntry: SymbolEntry {
+                  name: '$i',
+                  type: { baseType: 'unknown', dimensions: [] },
+                  declaredAt: { line: 3, column: 4 },
+                  block: [Circular *1]
+                }
+              },
+              operator: '&&',
+              right: {
+                type: 'BinaryExpression',
+                left: {
+                  type: 'NumericLiteral',
+                  value: 1,
+                  loc: {
+                    start: { line: 6, column: 13 },
+                    end: { line: 6, column: 16 }
+                  }
+                },
+                operator: '<',
+                right: {
+                  type: 'NumericLiteral',
+                  value: 3,
+                  loc: {
+                    start: { line: 6, column: 19 },
+                    end: { line: 6, column: 20 }
+                  }
+                },
+                loc: {
+                  start: { line: 6, column: 13 },
+                  end: { line: 6, column: 20 }
+                }
+              },
+              loc: {
+                start: { line: 6, column: 8 },
+                end: { line: 6, column: 20 }
+              }
+            },
+            loc: {
+              start: { line: 6, column: 8 },
+              end: { line: 6, column: 20 }
+            }
+          },
+          loc: {
+            start: { line: 6, column: 4 },
+            end: { line: 6, column: 21 }
+          }
+        },
+        {
+          type: 'ExpressionStatement',
+          expression: {
+            type: 'CallExpression',
+            callee: {
+              type: 'MemberExpression',
+              object: {
+                type: 'Identifier',
+                name: 'console',
+                typeAnnotation: null,
+                optional: false,
+                loc: {
+                  start: { line: 7, column: 4 },
+                  end: { line: 7, column: 13 }
+                }
+              },
+              computed: false,
+              property: {
+                type: 'Identifier',
+                name: 'log',
+                typeAnnotation: null,
+                optional: false,
+                loc: {
+                  start: { line: 7, column: 4 },
+                  end: { line: 7, column: 13 }
+                }
+              },
+              optional: false,
+              loc: {
+                start: { line: 7, column: 4 },
+                end: { line: 7, column: 13 }
+              }
+            },
+            arguments: [
+              {
+                type: 'Identifier',
+                name: '$x',
+                typeAnnotation: null,
+                optional: false,
+                loc: {
+                  start: { line: 7, column: 10 },
+                  end: { line: 7, column: 11 }
+                },
+                _scope: Scope {
+                  block: [Circular *1],
+                  parent: Scope {
+                    block: [Circular *2],
+                    parent: null,
+                    symbols: Map(0) {}
+                  },
+                  symbols: Map(2) {
+                    '$x' => SymbolEntry {
+                      name: '$x',
+                      type: { baseType: 'unknown', dimensions: [] },
+                      declaredAt: { line: 2, column: 4 },
+                      block: [Circular *1]
+                    },
+                    '$i' => SymbolEntry {
+                      name: '$i',
+                      type: { baseType: 'unknown', dimensions: [] },
+                      declaredAt: { line: 3, column: 4 },
+                      block: [Circular *1]
+                    }
+                  }
+                },
+                _symbolEntry: SymbolEntry {
+                  name: '$x',
+                  type: { baseType: 'unknown', dimensions: [] },
+                  declaredAt: { line: 2, column: 4 },
+                  block: [Circular *1]
+                }
+              }
+            ],
+            optional: false,
+            typeParameters: null
+          },
+          loc: {
+            start: { line: 7, column: 4 },
+            end: { line: 7, column: 13 }
+          }
+        }
+      ],
+      directives: [],
+      loc: { start: { line: 1, column: 0 }, end: { line: 8, column: 1 } },
+      _scope: Scope {
+        block: [Circular *1],
+        parent: Scope {
+          block: [Circular *2],
+          parent: null,
+          symbols: Map(0) {}
+        },
+        symbols: Map(2) {
+          '$x' => SymbolEntry {
+            name: '$x',
+            type: { baseType: 'unknown', dimensions: [] },
+            declaredAt: { line: 2, column: 4 },
+            block: [Circular *1]
+          },
+          '$i' => SymbolEntry {
+            name: '$i',
+            type: { baseType: 'unknown', dimensions: [] },
+            declaredAt: { line: 3, column: 4 },
+            block: [Circular *1]
+          }
+        }
+      }
+    }
+  ],
+  directives: [],
+  sourceType: 'module',
+  interpreter: null,
+  loc: { start: { line: 1, column: 0 }, end: { line: 8, column: 1 } },
+  _scope: Scope { block: [Circular *2], parent: null, symbols: Map(0) {} },
+  _scopeErrors: []
+}

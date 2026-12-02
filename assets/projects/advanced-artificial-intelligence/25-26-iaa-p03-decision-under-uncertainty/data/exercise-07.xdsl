@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This network was created in GeNIe Academic, which can be used for academic teaching and research purposes only -->
+<smile version="1.0" id="Network4" numsamples="10000" discsamples="10000">
+	<nodes>
+		<cpt id="Pruebas">
+			<state id="Fuertes" />
+			<state id="Debiles" />
+			<probabilities>0.4 0.6</probabilities>
+		</cpt>
+		<cpt id="InformeGanar">
+			<state id="Si" />
+			<state id="No" />
+			<parents>Pruebas</parents>
+			<probabilities>0.9 0.09999999999999998 0.2 0.8</probabilities>
+		</cpt>
+		<decision id="Juicio">
+			<state id="Si" />
+			<state id="No" />
+			<parents>InformeGanar</parents>
+		</decision>
+		<cpt id="GanarJuicio">
+			<state id="Si" />
+			<state id="No" />
+			<parents>Pruebas</parents>
+			<probabilities>0.8 0.2 0.3 0.7</probabilities>
+		</cpt>
+		<utility id="Utilidad">
+			<parents>Juicio GanarJuicio</parents>
+			<utilities>-10000 -210000 -50000 -50000</utilities>
+		</utility>
+	</nodes>
+	<extensions>
+		<genie version="1.0" app="GeNIe 4.1.3724.0 ACADEMIC" name="Network4">
+			<node id="Pruebas">
+				<name>Pruebas</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>261 256 379 312</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="Juicio">
+				<name>Juicio</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>238 54 332 103</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="Utilidad">
+				<name>Utilidad</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>455 164 528 207</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="InformeGanar">
+				<name>InformeGanar</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>89 157 167 205</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="GanarJuicio">
+				<name>GanarJuicio</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>265 161 334 204</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<textbox>
+				<caption>7.b) Utilidade decision optima (PagarMulta) = -50000</caption>
+				<font color="000000" name="Arial" size="8" />
+				<position>52 262 191 290</position>
+			</textbox>
+			<textbox>
+				<caption>7.d) Valor de Informacion  = 0\n</caption>
+				<font color="000000" name="Arial" size="8" />
+				<position>56 328 198 342</position>
+			</textbox>
+			<textbox>
+				<caption>7.c) Valor de la politica optima = -50000</caption>
+				<font color="000000" name="Arial" size="8" />
+				<position>53 303 243 317</position>
+			</textbox>
+		</genie>
+	</extensions>
+</smile>

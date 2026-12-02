@@ -1,0 +1,11 @@
+# Program with an illegal instruction (WRITE 0)
+# It must produce a runtime error
+
+	LOAD =3
+	STORE 1
+	ADD =2
+	STORE 2
+	WRITE 0
+	WRITE 1
+	WRITE 2
+	HALT

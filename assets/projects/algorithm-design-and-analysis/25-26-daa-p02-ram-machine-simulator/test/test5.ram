@@ -1,0 +1,16 @@
+# Program that reads the elements of the input tape until
+# it finds a 0, and writes the sum of all the elements
+# read to the output tape
+
+				READ 1
+				LOAD =0
+				STORE 2
+bucle:	LOAD 1
+				JZERO fin
+				LOAD 2
+				ADD 1
+				STORE 2
+				READ 1
+				JUMP bucle
+fin:		WRITE 2
+				HALT

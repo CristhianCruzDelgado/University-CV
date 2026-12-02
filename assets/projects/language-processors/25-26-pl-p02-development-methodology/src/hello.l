@@ -1,0 +1,14 @@
+/* See the "Ejemplo Simple" (simple example) section of the OCW course of the Universidad de La Laguna: https://campusvirtual.ull.es/ocw/mod/resource/view.php?id=1823 */
+%option main
+%{
+#include <unistd.h>
+%}
+%%
+hello    printf(" world !");
+world    printf("Hello !");
+.+       printf("You wrote this: (%s)",  yytext);
+%%
+/*
+➜  expresiones-regulares-en-flex git:(main) ✗ flex -o subst.c  subst.l
+➜  expresiones-regulares-en-flex git:(main) ✗ gcc -o subst subst.c
+*/

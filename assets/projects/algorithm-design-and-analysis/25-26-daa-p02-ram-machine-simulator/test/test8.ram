@@ -1,0 +1,13 @@
+# Program that reads the elements of the input tape until
+# it finds a 0, and writes the square of the value read to the 
+# output tape (the value 0 is not copied)
+
+bucle:	READ 1
+				LOAD 1
+				JZERO fin
+				LOAD 1
+				EXP =2
+				STORE 1
+				WRITE 1
+				JUMP bucle
+fin:		HALT

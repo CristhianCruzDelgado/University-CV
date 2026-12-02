@@ -1,0 +1,10 @@
+# Program that reads the elements of the input tape until
+# it finds a 0, and copies the values read to the output 
+# tape (the value 0 is not copied)
+
+lee:		read 1
+			load 1
+			jzero fin
+			write 1
+			jump lee
+fin:		halt

@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "names": [
+    "$x",
+    "$i"
+  ],
+  "sources": [
+    "examples/type01.drg"
+  ],
+  "sourcesContent": [
+    "{\n    float x;\n    int i;\n    x = i + 1.0 - 3;\n}"
+  ],
+  "mappings": "AAAA;EACI,IAAAA,EAAQ;EACR,IAAAC,EAAM;EACND,EAAC,GAAGC,EAAC,GAAG,CAAG,GAAG,CAAC;AACnB",
+  "ignoreList": []
+}

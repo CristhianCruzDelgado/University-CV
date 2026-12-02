@@ -1,0 +1,40 @@
+# Program that reads the elements of the input tape until
+# it finds a 0, and stores the values in successive registers
+# starting at register R3. Then it multiplies
+# all those values by 3 and writes them to the output tape
+
+# Indirect addressing is used through register R2
+
+				load =3
+				store 2
+			
+lee:		read 1
+				load 1
+				jzero fin
+
+				store *2
+				load 2
+				add =1
+				store 2
+
+				jump lee
+
+fin:		load =0
+				store *2
+				load =3
+				store 2
+
+carga:	load *2
+				jzero fin2
+
+				mul =3
+				store *2
+				write *2
+
+				load 2
+				add =1
+				store 2
+			
+				jump carga
+
+fin2: 	halt

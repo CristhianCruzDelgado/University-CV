@@ -1,0 +1,10 @@
+
+                      Día 1        Día 2        Día 3        Día 4        Día 5        Día 6        Día 7
+----------------------------------------------------------------------------------------------------------------
+    Empleado 0            T0          REST          REST            T1            T0          REST            T0
+    Empleado 1            T1            T0            T0          REST          REST            T0            T1
+    Empleado 2            T2            T1            T1          REST            T1            T1          REST
+    Empleado 3          REST          REST          REST            T2            T2          REST            T2
+    Empleado 4          REST            T2            T2          REST          REST            T2          REST
+----------------------------------------------------------------------------------------------------------------
+

@@ -1,0 +1,15 @@
+
+                      Día 1        Día 2        Día 3        Día 4        Día 5        Día 6        Día 7        Día 8        Día 9       Día 10       Día 11       Día 12       Día 13       Día 14
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    Empleado 0          REST            T3            T5          REST            T1          REST            T2          REST          REST            T2          REST          REST          REST            T4
+    Empleado 1            T2          REST            T3          REST            T5          REST          REST          REST            T4            T0            T4            T3          REST          REST
+    Empleado 2            T0            T5          REST            T1          REST            T0            T1            T2          REST            T4          REST          REST          REST          REST
+    Empleado 3          REST            T4          REST            T0          REST          REST            T5            T5            T3          REST            T1            T5            T4            T2
+    Empleado 4          REST            T2            T1            T5          REST            T4          REST            T3          REST          REST          REST            T2            T1            T0
+    Empleado 5            T5            T1          REST            T2          REST            T2            T0          REST            T5            T5            T5            T0            T5          REST
+    Empleado 6            T4          REST            T0            T4            T3            T1            T3            T0            T2            T1          REST          REST            T2            T1
+    Empleado 7            T1          REST            T4          REST            T0            T3          REST            T1            T1          REST            T3            T4            T3            T5
+    Empleado 8            T3          REST          REST          REST            T2          REST          REST            T4          REST            T3            T2            T1            T0            T3
+    Empleado 9          REST            T0            T2            T3            T4            T5            T4          REST            T0          REST            T0          REST          REST          REST
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+

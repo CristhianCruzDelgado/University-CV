@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This network was created in GeNIe Academic, which can be used for academic teaching and research purposes only -->
+<smile version="1.0" id="Network5" numsamples="10000" discsamples="10000">
+	<nodes>
+		<cpt id="BugsCriticos">
+			<state id="Si" />
+			<state id="No" />
+			<probabilities>0.4 0.6</probabilities>
+		</cpt>
+		<cpt id="BateriaTestBugs">
+			<state id="Si" />
+			<state id="No" />
+			<parents>BugsCriticos</parents>
+			<probabilities>0.8 0.2 0.09999999999999998 0.9</probabilities>
+		</cpt>
+		<decision id="LanzamientoGlobal">
+			<state id="Si" />
+			<state id="No" />
+			<parents>BateriaTestBugs</parents>
+		</decision>
+		<utility id="UReputacion">
+			<parents>LanzamientoGlobal BugsCriticos</parents>
+			<utilities>10 100 70 90</utilities>
+		</utility>
+	</nodes>
+	<extensions>
+		<genie version="1.0" app="GeNIe 4.1.3724.0 ACADEMIC" name="Network5">
+			<node id="LanzamientoGlobal">
+				<name>LanzamientoGlobal</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>198 129 301 155</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="BugsCriticos">
+				<name>BugsCriticos</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>256 229 329 274</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="UReputacion">
+				<name>UReputacion</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>383 139 465 187</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="BateriaTestBugs">
+				<name>BateriaTest</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>78 206 146 248</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<textbox>
+				<caption>9.b) Utilidad de decision optima (LGlobal) = 64</caption>
+				<font color="000000" name="Arial" size="8" />
+				<position>25 315 244 329</position>
+			</textbox>
+			<textbox>
+				<caption>9.d) El Valor de la informacion = 0.6</caption>
+				<font color="000000" name="Arial" size="8" />
+				<position>17 368 188 382</position>
+			</textbox>
+			<textbox>
+				<caption>9. c) Valor de la política óptima  = 64.6</caption>
+				<font color="000000" name="Arial" size="8" />
+				<position>21 342 204 356</position>
+			</textbox>
+		</genie>
+	</extensions>
+</smile>

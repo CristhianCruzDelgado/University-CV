@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "names": [
+    "$i",
+    "$j",
+    "$a",
+    "Array",
+    "from",
+    "length",
+    "console",
+    "log"
+  ],
+  "sources": [
+    "examples/prac-comp.drg"
+  ],
+  "sourcesContent": [
+    "{\n  int i; int j; float[10][10] a; // Declaration nodes\n  i = -1;                        // UnaryOp node \n  while ( i < 9) {               // While node\n    i = i + 1;                   // Assignment and BinaryOp nodes\n    j = 0;\n    while ( j < 10 ) {                          // While node\n      if (j < 5) a[i][j] = 0; else a[i][j] = 1; // IfElse and ArrayAccess nodes\n      print(a[i][j]); // Print node\n      j = j + 1;\n    }\n    print(''); // Print \\n node          \n  }\n  i = 0;                 // Assignment node\n  do {                   // DoWhile node\n      if (i == 5) break; // Break node\n      i = i + 1;\n  } while (i < 10);\n}"
+  ],
+  "mappings": "AAAA;EACE,IAAAA,EAAM;EAAC,IAAAC,EAAM;EAAC,IAAAC,EAAgB,GAAAC,KAAA,CAAAC,IAAA;IAAAC,MAAA;EAAA,SAAAF,KAAA,CAAAC,IAAA;IAAAC,MAAA;EAAA;EAC9BL,EAAC,GAAG,CAAC,CAAC;EACN,OAAQA,EAAC,GAAG,CAAC,EAAE;IACbA,EAAC,GAAGA,EAAC,GAAG,CAAC;IACTC,EAAC,GAAG,CAAC;IACL,OAAQA,EAAC,GAAG,EAAE,EAAG;MACf,IAAIA,EAAC,GAAG,CAAC,EAAEC,EAAC,CAACF,EAAC,CAAC,CAACC,EAAC,CAAC,GAAG,CAAC,CAAC,KAAMC,EAAC,CAACF,EAAC,CAAC,CAACC,EAAC,CAAC,GAAG,CAAC;MACxCK,OAAe,CAAfC,GAAe,CAATL,EAAC,CAACF,EAAC,CAAC,CAACC,EAAC,CAAC;MACbA,EAAC,GAAGA,EAAC,GAAG,CAAC;IACX;IACAK,OAAU,CAAVC,GAAU,CAAJ,EAAE;EACV;EACAP,EAAC,GAAG,CAAC;EACL,GAAG;IACC,IAAIA,EAAC,KAAI,CAAC,EAAE;IACZA,EAAC,GAAGA,EAAC,GAAG,CAAC;EACb,CAAC,QAAQA,EAAC,GAAG,EAAE;AACjB",
+  "ignoreList": []
+}

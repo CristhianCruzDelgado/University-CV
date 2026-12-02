@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "sources": [
+    "examples/bool01.drg"
+  ],
+  "sourcesContent": [
+    "{\n    bool x;\n    bool i;\n\n    i = true;\n    x = i && 1.0 < 3; \n    print(x);\n}"
+  ],
+  "names": [
+    "$x",
+    "$i",
+    "console",
+    "log"
+  ],
+  "mappings": "AAAA;AACI;;AACA;;AAEA;;AACA,AAAI;;AACJ,AAAM"
+}

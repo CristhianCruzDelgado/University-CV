@@ -1,0 +1,78 @@
+{
+  "name": "dragon2js",
+  "version": "1.1.0",
+  "description": "Dragon language to JavaScript translator - A simple compiler lab",
+  "type": "commonjs",
+  "main": "bin/drg2js.cjs",
+  "bin": {
+    "drg2js": "bin/drg2js.cjs"
+  },
+  "scripts": {
+    "build": "jison src/grammar.jison src/grammar.l -o src/parser.cjs",
+
+    "ast:console": "bin/drg2js.cjs examples/prac-comp.drg --analysis -a -v",
+    "ast:file": "bin/drg2js.cjs examples/type01.drg --analysis -a -o tmp/type01.js",
+
+    "debug:scope": "bin/drg2js.cjs examples/scope-err01.drg --analysis",
+    "debug:types": "bin/drg2js.cjs examples/type-err01.drg --analysis",
+
+    "transpile:babel:console": "bin/drg2js.cjs examples/prac-comp.drg --analysis -c babel -v",
+    "transpile:babel:file": "bin/drg2js.cjs examples/prac-comp.drg --analysis -c babel -o tmp/prac-comp.js",
+    "sandbox:babel": "bin/drg2js.cjs examples/bool01.drg --analysis -c babel -s",
+    "debug:runtime:babel": "bin/drg2js.cjs examples/runtime-err01-loop.drg -c babel -s",
+
+    "transpile:manual:console": "bin/drg2js.cjs examples/prac-comp.drg --analysis -c manual -p -v",
+    "transpile:manual:file": "bin/drg2js.cjs examples/prac-comp.drg --analysis -c manual -p -o tmp/prac-comp.js",
+    "sandbox:manual": "bin/drg2js.cjs examples/bool01.drg --analysis -c manual -s",
+    "debug:runtime:manual": "bin/drg2js.cjs examples/runtime-err01-loop.drg -c manual -s",
+
+    "transpile:llvm:console": "bin/drg2js.cjs examples/???.drg --analysis -c manual -p -v",
+    "transpile:llvm:file": "bin/drg2js.cjs examples/???.drg --analysis -c manual -p -o tmp/???.js",
+
+    "git:commit": "git add . ; git commit -m 'Code fixed'",
+    "git:push:all": "git push origin --all",
+    "git:graph": "git log --graph --all --oneline",
+
+    "test": "npm run test:frontend && npm run test:llvm",
+    "test:frontend": "npm run build && clear && NODE_NO_WARNINGS=1 jest --verbose --testPathIgnorePatterns=__tests__/test-helpers.js",
+    "test:llvm": "npm run test:llvm:simple && npm run test:llvm:array && npm run test:llvm:control",
+    "test:llvm:array": "npm run build && clear && NODE_NO_WARNINGS=1 FIXTURES_DIR=__tests__/llvm-fixtures-array jest --verbose __tests__/llvm.test.cjs --testPathIgnorePatterns=__tests__/test-helpers.js",
+    "test:llvm:simple": "npm run build && clear && NODE_NO_WARNINGS=1 FIXTURES_DIR=__tests__/llvm-fixtures-simple jest --verbose __tests__/llvm.test.cjs --testPathIgnorePatterns=__tests__/test-helpers.js",
+    "test:llvm:control": "npm run build && clear && NODE_NO_WARNINGS=1 FIXTURES_DIR=__tests__/llvm-fixtures-control jest --verbose --runInBand --detectOpenHandles __tests__/llvm.test.cjs --testPathIgnorePatterns=__tests__/test-helpers.js",
+
+    "coverage": "npm run build; clear; jest --coverage",
+    "coverage:predeploy": "npm run coverage -- --runInBand",
+    "coverage:deploy": "gh-pages -d coverage/lcov-report",
+    
+    "clean:examples": "rm -rf examples/*.{js,ll} examples/**/*.{js,ll} examples/*.map examples/**/*.map examples/*.ast.json examples/**/*.ast.json",
+    "clean:fixtures": "rm -rf __tests__/fixtures/*.{js,ll} __tests__/fixtures/*.ast.json __tests__/fixtures/*.map"
+  },
+  "keywords": [
+    "dragon",
+    "compiler",
+    "transpiler",
+    "lexer",
+    "parser",
+    "recast",
+    "babel",
+    "source-maps"
+  ],
+  "author": "Cristhian Adoney Cruz Delgado",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/generator": "^7.29.1",
+    "@babel/parser": "^7.29.0",
+    "@babel/traverse": "^7.29.0",
+    "@babel/types": "^7.29.0",
+    "babel": "^5.8.38",
+    "commander": "^11.1.0",
+    "jison": "^0.4.18",
+    "source-map-support": "^0.5.21"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "jest": "^30.2.0",
+    "prettier": "^3.8.1",
+    "typescript": "^5.9.3"
+  }
+}
