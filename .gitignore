@@ -12,3 +12,6 @@ package-lock.json
 # Operating system and logs
 .DS_Store
 *.log
+
+# Archives. Coursework is committed extracted, never compressed.
+*.zip
