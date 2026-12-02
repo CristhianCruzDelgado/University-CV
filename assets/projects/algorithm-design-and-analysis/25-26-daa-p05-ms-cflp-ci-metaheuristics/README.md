@@ -18,7 +18,7 @@ See `docs/instance-MS-CFPL-CI.md`
 
 ## Available instances
 
-See `./Instances_MS-CFLP-CI`. **Check if its need to unzip some instance**. Probably wlp[16..20].dzn are compressed.
+See `instances/`. The small instances, `wlp01.dzn` to `wlp05.dzn`, are plain text. The large ones, `wlp06` to `wlp20`, are compressed with gzip: decompress one before using it, for example `gunzip -k instances/wlp10.dzn.gz`.
 
 ## Available algortihms
 
