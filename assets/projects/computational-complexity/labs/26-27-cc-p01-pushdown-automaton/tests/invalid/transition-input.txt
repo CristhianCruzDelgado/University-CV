@@ -1,0 +1,13 @@
+# Invalid: a transition reads a symbol that is not in the input alphabet
+# Epsilon is written as .
+p q
+A B C
+X y
+p
+X
+p A X p yX
+p A y p yy
+p B y q y
+q X y q .
+q C X q X
+q . X q .

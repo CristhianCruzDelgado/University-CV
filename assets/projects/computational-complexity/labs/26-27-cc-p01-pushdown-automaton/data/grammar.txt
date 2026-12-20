@@ -1,0 +1,14 @@
+# Accepts by empty stack the language of the grammar
+# S -> aSB | aB | epsilon, B -> b
+# Epsilon is written as .
+q0
+a b
+a b S B
+q0
+S
+q0 a a q0 .
+q0 b b q0 .
+q0 . S q0 aSB
+q0 . S q0 aB
+q0 . S q0 .
+q0 . B q0 b

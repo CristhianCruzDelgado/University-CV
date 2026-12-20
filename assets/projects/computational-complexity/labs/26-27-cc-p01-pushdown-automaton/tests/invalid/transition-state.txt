@@ -1,0 +1,13 @@
+# Invalid: a transition leaves from a state that is not in Q
+# Epsilon is written as .
+p q
+A B C
+X y
+p
+X
+p A X p yX
+p A y p yy
+p B y q y
+s C y q .
+q C X q X
+q . X q .

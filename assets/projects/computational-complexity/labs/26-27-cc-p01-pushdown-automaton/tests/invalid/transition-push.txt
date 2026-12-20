@@ -1,0 +1,13 @@
+# Invalid: a transition pushes a symbol that is not in the stack alphabet
+# Epsilon is written as .
+p q
+A B C
+X y
+p
+X
+p A X p zX
+p A y p yy
+p B y q y
+q C y q .
+q C X q X
+q . X q .

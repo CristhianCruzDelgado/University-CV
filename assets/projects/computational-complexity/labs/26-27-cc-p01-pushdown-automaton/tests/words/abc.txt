@@ -1,0 +1,4 @@
+ABC
+AABCC
+AABC
+B

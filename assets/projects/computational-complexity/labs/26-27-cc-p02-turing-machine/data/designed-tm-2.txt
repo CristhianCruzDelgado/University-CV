@@ -1,0 +1,23 @@
+# Designed machine 2: replaces a word over {a, b} with the number of b and the
+# number of a, separated by a blank. A number n is written as 1^n, and 0 as 0.
+# Tape 2 stores the a and tape 3 stores the b.
+q0 q1 q2 q3 q4 q5 q6
+a b
+a b 0 1 _
+q0
+_
+q6
+3
+# state, 3 read symbols, next state, and a pair written-movement for each tape
+q0 a _ _ q0 _ R a R _ S
+q0 b _ _ q0 _ R _ S b R
+q0 _ _ _ q1 _ S _ L _ S
+q1 _ a _ q2 1 L _ L _ S
+q1 _ _ _ q3 0 L _ R _ S
+q2 _ a _ q2 1 L _ L _ S
+q2 _ _ _ q3 _ S _ R _ S
+q3 _ _ _ q4 _ L _ S _ L
+q4 _ _ b q5 1 L _ S _ L
+q4 _ _ _ q6 0 S _ S _ R
+q5 _ _ b q5 1 L _ S _ L
+q5 _ _ _ q6 _ R _ S _ R

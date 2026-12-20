@@ -1,0 +1,32 @@
+{
+  "class_names": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "sklearn_version": "1.9.1",
+  "model_type": "RandomForestClassifier",
+  "training_date": "2026-11-24T12:19:16.004838",
+  "test_accuracy": 0.8778,
+  "test_f1_macro": 0.8764194652814163,
+  "test_f1_weighted": 0.8764194652814163,
+  "image_size": [
+    28,
+    28
+  ],
+  "n_features": 784,
+  "random_state": 42,
+  "hyperparameters": {
+    "max_depth": null,
+    "min_samples_split": 2,
+    "n_estimators": 300
+  },
+  "best_cv_score": 0.8478
+}

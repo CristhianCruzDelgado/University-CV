@@ -1,0 +1,9 @@
+# Invalid: all the symbols written come before all the movements
+q0 q1
+a
+a _
+q0
+_
+q1
+2
+q0 a _ q1 a a R R

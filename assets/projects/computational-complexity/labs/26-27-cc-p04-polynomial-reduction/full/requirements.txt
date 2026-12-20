@@ -1,0 +1,4 @@
+jsonschema
+python-sat
+networkx
+matplotlib

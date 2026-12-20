@@ -1,0 +1,13 @@
+# Invalid: the initial state is not in Q
+# Epsilon is written as .
+p q
+A B C
+X y
+A
+X
+p A X p yX
+p A y p yy
+p B y q y
+q C y q .
+q C X q X
+q . X q .

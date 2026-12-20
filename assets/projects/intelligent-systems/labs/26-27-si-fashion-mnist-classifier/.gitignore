@@ -1,0 +1,8 @@
+# Trained model. The notebook creates it.
+models/*.joblib
+
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
