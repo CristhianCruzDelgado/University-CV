@@ -1,0 +1,122 @@
+/**
+ * Universidad de La Laguna
+ * Escuela Superior de Ingeniería y Tecnología
+ * Grado en Ingeniería Informática
+ * Programación de Aplicaciones Interactivas 2025-2026
+ *
+ * @author Sara Darias Sánchez
+ * @author Sergio de la Barrera García
+ * @author Candela García Cruz
+ * @since May 5 2026
+ * @desc CSS code for the App.tsx.
+ */
+
+@import url("https://fonts.cdnfonts.com/css/argentum-sans");
+
+:root {
+  font-family: "Argentum Sans", system-ui, sans-serif;
+  color: #2f3028;
+  background: #eff0eb;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  border: none;
+  border-radius: 12px;
+  padding: 14px 22px;
+  background: #5c068c;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4a0571;
+}
+
+.back-button {
+  margin: 0 auto 16px;
+  padding: 10px 20px;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 16px 24px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background:
+    radial-gradient(circle at top left, rgba(92, 6, 140, 0.12), transparent 30%),
+    linear-gradient(135deg, #eff0eb 0%, #ffffff 100%);
+}
+
+.hero {
+  max-width: 900px;
+  margin: 0 auto 24px;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0;
+  color: #5c068c;
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 900;
+}
+
+.hero p {
+  margin: 10px auto 0;
+  max-width: 500px;
+  color: #757763;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.cards {
+  display: grid;
+  width: 100%;
+  max-width: 900px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  padding: 20px 16px;
+  border: 2px solid rgba(92, 6, 140, 0.15);
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(92, 6, 140, 0.08);
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+
+  transition: transform 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card h2 {
+  margin: 0;
+  color: #5c068c;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.card-actions button {
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 10px;
+}

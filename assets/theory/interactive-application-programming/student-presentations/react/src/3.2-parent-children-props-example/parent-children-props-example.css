@@ -1,0 +1,15 @@
+.parent-container {
+  margin-bottom: 20px;
+}
+
+.child-component {
+  background-color: lightyellow;
+  padding: 16px;
+  border-radius: 12px;
+  border: 2px solid orange;
+}
+
+.child-component h2 {
+  margin-top: 0;
+  color: black;
+}
