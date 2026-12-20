@@ -4,7 +4,6 @@ node_modules/
 public/
 package-lock.json
 .claude/
-CLAUDE.md
 PRODUCT.md
 skills-lock.json
 content/years.ts

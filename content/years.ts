@@ -684,8 +684,13 @@ const interactiveApplicationProgramming: Subject = {
   description: '',
   projects: [
     {
-      title: 'Weekly assignments and exercises',
-      summary: 'No content recorded.',
+      title: 'Group presentation: static code analysis with SonarQube',
+      summary: 'Presentation made in a group of 3 on static code analysis and SonarQube, with a guide to install it locally.',
+      tools: ['SonarQube', 'Docker'],
+      files: [
+        { path: 'assets/projects/interactive-application-programming/presentations/sonarqube-static-code-analysis-slides.pdf' },
+        { path: 'assets/projects/interactive-application-programming/presentations/sonarqube-local-installation-slides.pdf' },
+      ],
     },
   ],
 };
@@ -696,16 +701,19 @@ const advancedArtificialIntelligence: Subject = {
   description: 'Advanced knowledge-based systems: Bayesian, decision and dynamic Bayesian networks. Natural language processing: language models, word embeddings and text classification. Planning.',
   projects: [
     {
-      title: 'Labs in pairs: exercises from the problem sheets',
-      summary: 'Labs 1 to 5 solve exercises of the problem sheets: conditional inference over a joint distribution of binary variables in C++, and decision networks under uncertainty, learning and dynamic Bayesian networks modeled in GeNIe.',
+      title: 'Labs in pairs and in a group of 3: exercises from the problem sheets',
+      summary: 'Labs 1 to 5 solve exercises of the problem sheets: conditional inference over a joint distribution of binary variables in C++, and Bayesian networks, decision networks under uncertainty, learning and dynamic Bayesian networks modeled in GeNIe.',
       tools: ['C++', 'Make', 'GeNIe'],
       files: [
+        { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p01-conditional-inference/docs/p01-report.pdf' },
+        { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p02-bayesian-networks/docs/p02-report.pdf' },
         { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p03-decision-under-uncertainty/docs/p03-report.pdf' },
         { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p04-decision-networks-and-learning/docs/p04-report.pdf' },
         { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p05-dynamic-bayesian-networks/docs/p05-report.pdf' },
       ],
       directories: [
-        { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p01-p02-conditional-inference' },
+        { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p01-conditional-inference' },
+        { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p02-bayesian-networks' },
         { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p03-decision-under-uncertainty' },
         { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p04-decision-networks-and-learning' },
         { path: 'assets/projects/advanced-artificial-intelligence/25-26-iaa-p05-dynamic-bayesian-networks' },
@@ -776,6 +784,12 @@ const intelligentDataProcessing: Subject = {
       files: [{ path: 'assets/projects/intelligent-data-processing/self-organizing-map-counterpropagation.ipynb' }],
     },
     {
+      title: 'Demo: competitive learning with DemoGNG',
+      summary: 'Interactive simulator by Bernd Fritzke that shows how self-organizing maps, neural gas and growing neural gas adapt to a distribution of data.',
+      tools: ['DemoGNG'],
+      link: 'https://www.demogng.de/',
+    },
+    {
       title: 'Lab: quantum machine learning with Qiskit',
       summary: 'Quantum circuits with superposition and entanglement, simulated with Qiskit, and the first steps of a variational quantum classifier for the Iris dataset, compared with a classical SVC.',
       tools: ['Python', 'Qiskit', 'Qiskit Machine Learning', 'scikit-learn', 'Google Colab'],
@@ -790,11 +804,28 @@ const intelligentDataProcessing: Subject = {
 const computerVision: Subject = {
   id: '411',
   name: 'Computer Vision',
-  description: '',
+  description: 'Color spaces and noise. Spatial filters and edges. Discrete cosine, Haar wavelet and Fourier transforms. Image pyramids.',
   projects: [
     {
-      title: 'Weekly assignments and exercises',
-      summary: 'No content recorded.',
+      title: 'Labs in pairs: image filters',
+      summary: 'Labs 3 and 4 in MATLAB: gamma correction in the L*a*b* color space, denoising with Gaussian kernels, interpolation, separable and sliding filters, and edges with derivative and difference of Gaussians filters.',
+      tools: ['MATLAB'],
+      files: [{ path: 'assets/projects/computer-vision/labs/p03-p04-image-filters-report.pdf' }],
+    },
+    {
+      title: 'Labs in pairs: image transforms',
+      summary: 'Labs 5 to 7 in MATLAB: the discrete cosine transform and compression by energy, image rotation with interpolation, a recursive Haar wavelet, the Fourier transform with disk filters, and Laplacian pyramids that blend two images.',
+      tools: ['MATLAB'],
+      files: [{ path: 'assets/projects/computer-vision/labs/p05-p06-p07-transforms-report.pdf' }],
+      directories: [
+        { path: 'assets/projects/computer-vision/labs/26-27-vpc-p05-discrete-cosine-transform' },
+        { path: 'assets/projects/computer-vision/labs/26-27-vpc-p06-rotation-and-haar-wavelet' },
+        { path: 'assets/projects/computer-vision/labs/26-27-vpc-p07-fourier-and-image-pyramids' },
+      ],
+    },
+    {
+      title: 'Lab: pending',
+      summary: 'One more lab of the subject. No content recorded.',
     },
   ],
 };
@@ -802,11 +833,29 @@ const computerVision: Subject = {
 const computationalRobotics: Subject = {
   id: '412',
   name: 'Computational Robotics',
-  description: '',
+  description: 'Forward and inverse kinematics of manipulators. Mobile robots: localization and particle filters.',
   projects: [
     {
-      title: 'Weekly assignments and exercises',
-      summary: 'No content recorded.',
+      title: 'Labs: forward and inverse kinematics',
+      summary: 'Labs 1 and 2: the pose of several manipulators computed with Denavit–Hartenberg parameters, and the cyclic coordinate descent (CCD) algorithm for arms with revolute and prismatic joints with limits.',
+      tools: ['Python', 'NumPy', 'Matplotlib', 'Google Colab'],
+      files: [
+        { path: 'assets/projects/computational-robotics/labs/p01-p02-forward-and-inverse-kinematics.ipynb' },
+        { path: 'assets/projects/computational-robotics/labs/p01-p04-kinematics-localization-and-particle-filter-report.pdf' },
+      ],
+    },
+    {
+      title: 'Labs: localization and particle filter',
+      summary: 'Labs 3 and 4: a mobile robot with noise that locates itself from its distances to beacons, first with a coarse and a fine grid search and then with a particle filter, and how the parameters change the result.',
+      tools: ['Python', 'NumPy', 'Matplotlib', 'Google Colab'],
+      files: [
+        { path: 'assets/projects/computational-robotics/labs/p03-p04-localization-and-particle-filter.ipynb' },
+        { path: 'assets/projects/computational-robotics/labs/p01-p04-kinematics-localization-and-particle-filter-report.pdf' },
+      ],
+    },
+    {
+      title: 'Project: particle filter for a quadcopter',
+      summary: 'Final project in progress: a video that explains the particle filter applied to a quadcopter. No content recorded.',
     },
   ],
 };
@@ -814,11 +863,69 @@ const computationalRobotics: Subject = {
 const intelligentInterfaces: Subject = {
   id: '413',
   name: 'Intelligent Interfaces',
-  description: '',
+  description: 'Interactive 3D scenes in Unity. Virtual and augmented reality. Microphone, camera and motion sensors. Emotional communication and affective computing.',
   projects: [
     {
-      title: 'Weekly assignments and exercises',
-      summary: 'No content recorded.',
+      title: 'Labs: Unity and C# scripts',
+      summary: 'Labs 1 to 3: scripts with vectors, input and transforms, the physics engine with static, dynamic and kinematic bodies, and groups of objects coordinated by delegates and events.',
+      tools: ['Unity', 'C#'],
+      directories: [
+        { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p01-introduction-to-csharp-scripts' },
+        { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p02-movement-and-physics' },
+        { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p03-delegates-and-events' },
+      ],
+    },
+    {
+      title: 'Labs: virtual reality',
+      summary: 'Labs 4 and 5: an Android scene with the Google Cardboard XR Plugin, where the player collects objects by looking at them, and a scene with locomotion and objects to grab with the XR Interaction Toolkit.',
+      tools: ['Unity', 'C#', 'Google Cardboard XR Plugin', 'XR Interaction Toolkit', 'OpenXR', 'Android'],
+      directories: [
+        { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p04-google-cardboard' },
+        { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p05-xr-interaction-toolkit' },
+      ],
+    },
+    {
+      title: 'Labs: augmented reality',
+      summary: 'Labs 6 and 7: 3D models over two image targets with Vuforia, and an Android car game that starts from the Google AR Foundation codelab and adds a score.',
+      tools: ['Unity', 'C#', 'Vuforia Engine', 'AR Foundation', 'Google ARCore XR Plugin', 'Android'],
+      directories: [
+        { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p06-vuforia-augmented-reality' },
+        { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p07-ar-foundation' },
+      ],
+    },
+    {
+      title: 'Labs: microphone, camera and sensors',
+      summary: 'Labs 8 and 9: sound recorded with the microphone and the webcam shown inside the scene, and an Android application that reads the sensors of the phone and moves a character with them.',
+      tools: ['Unity', 'C#', 'Unity Input System', 'Android'],
+      files: [
+        { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p08-microphone-and-camera/docs/shield-sound-demo.mp4' },
+        { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p09-sensors/docs/figures/video-1.gif' },
+      ],
+      directories: [
+        { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p08-microphone-and-camera' },
+        { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p09-sensors' },
+      ],
+    },
+    {
+      title: 'Group seminars',
+      summary: 'Five seminars in a group of 3: the future of intelligent interfaces, a comparison of virtual reality devices, the review of an article on virtual reality interfaces, augmented reality applications, and transformations, cameras and matrices in Unity.',
+      tools: ['Unity', 'C#'],
+      files: [
+        { path: 'assets/projects/intelligent-interfaces/seminars/seminar-01-future-of-intelligent-interfaces-report.pdf' },
+        { path: 'assets/projects/intelligent-interfaces/seminars/seminar-02-virtual-reality-devices-report.pdf' },
+        { path: 'assets/projects/intelligent-interfaces/seminars/seminar-03-virtual-reality-interface-article-review.pdf' },
+        { path: 'assets/projects/intelligent-interfaces/seminars/seminar-04-augmented-reality-applications-report.pdf' },
+      ],
+      directories: [{ path: 'assets/projects/intelligent-interfaces/seminars/seminar-05-virtual-worlds' }],
+    },
+    {
+      title: 'Group presentation: emotional communication and affective computing',
+      summary: 'Presentation made in a group of 3 on emotional communication and affective computing.',
+      files: [{ path: 'assets/projects/intelligent-interfaces/presentations/emotional-communication-and-affective-computing-slides.pdf' }],
+    },
+    {
+      title: 'Project: final project',
+      summary: 'Final project in progress, which applies what was learned in the subject. No content recorded.',
     },
   ],
 };
@@ -826,11 +933,29 @@ const intelligentInterfaces: Subject = {
 const intelligentSystems: Subject = {
   id: '414',
   name: 'Intelligent Systems',
-  description: '',
+  description: 'Coding agents. Architecture of agents, rule-based agents and multi-agent systems. Automated planning.',
   projects: [
     {
-      title: 'Weekly assignments and exercises',
-      summary: 'No content recorded.',
+      title: 'Lab: an image classifier built with the coding agent Kilo Code',
+      summary: 'A desktop application that recognizes garments with a random forest trained on Fashion-MNIST, made with Kilo Code: preprocessing of any image, comparison of four models, training and a graphical interface.',
+      tools: ['Kilo Code', 'Python', 'scikit-learn', 'OpenCV', 'Tkinter', 'Jupyter'],
+      directories: [{ path: 'assets/projects/intelligent-systems/labs/26-27-si-fashion-mnist-classifier' }],
+    },
+    {
+      title: 'Group presentations: coding agents and agent architecture',
+      summary: 'Two presentations made in a group of 3: what coding agents are and the tools that offer them, and the architecture of agents based on large language models.',
+      files: [
+        { path: 'assets/projects/intelligent-systems/presentations/coding-agents-slides.pdf' },
+        { path: 'assets/projects/intelligent-systems/presentations/llm-based-agent-architecture-slides.pdf' },
+      ],
+    },
+    {
+      title: 'Weekly labs on theory',
+      summary: 'Rule-based agents, architecture and components of multi-agent systems, and automated planning. No content recorded.',
+    },
+    {
+      title: 'Project: an intelligent system',
+      summary: 'Course project in progress, developed in every second weekly lab. No content recorded.',
     },
   ],
 };
@@ -838,11 +963,32 @@ const intelligentSystems: Subject = {
 const computationalComplexity: Subject = {
   id: '415',
   name: 'Computational Complexity',
-  description: '',
+  description: 'Models of computation: pushdown automata, Turing machines and primitive recursive functions. NP-completeness and polynomial reductions. Formal verification of algorithms.',
   projects: [
     {
-      title: 'Weekly assignments and exercises',
-      summary: 'No content recorded.',
+      title: 'Labs in C++: models of computation',
+      summary: 'Labs 1 to 3: a simulator of nondeterministic pushdown automata that accept by empty stack, a simulator of multitape Turing machines with two machines designed for it, and the power function built only with primitive recursive functions.',
+      tools: ['C++', 'CMake'],
+      directories: [
+        { path: 'assets/projects/computational-complexity/labs/26-27-cc-p01-pushdown-automaton' },
+        { path: 'assets/projects/computational-complexity/labs/26-27-cc-p02-turing-machine' },
+        { path: 'assets/projects/computational-complexity/labs/26-27-cc-p03-primitive-recursive-functions' },
+      ],
+    },
+    {
+      title: 'Lab: polynomial reduction from SAT to 3-SAT',
+      summary: 'Lab 4: a command-line tool that turns a SAT instance into a 3-SAT one in polynomial time. The full version also checks that both are equivalent with a SAT solver and draws them as graphs, and the light version keeps only the reduction. Both share the data, the report and the slides.',
+      tools: ['Python', 'jsonschema', 'PySAT', 'NetworkX', 'Matplotlib'],
+      files: [{ path: 'assets/projects/computational-complexity/labs/26-27-cc-p04-polynomial-reduction/docs/p04-report.pdf' }],
+      directories: [{ path: 'assets/projects/computational-complexity/labs/26-27-cc-p04-polynomial-reduction' }],
+    },
+    {
+      title: 'Group work: formal verification of algorithms',
+      summary: 'Report and presentation made in a group of 4 on why and how to prove that an algorithm is correct.',
+      files: [
+        { path: 'assets/projects/computational-complexity/presentations/formal-verification-of-algorithms-report.pdf' },
+        { path: 'assets/projects/computational-complexity/presentations/formal-verification-of-algorithms-slides.pdf' },
+      ],
     },
   ],
 };

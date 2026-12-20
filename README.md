@@ -48,6 +48,7 @@ public/.nojekyll      Copied to docs/ on every build
 assets/
   projects/           Files and folders linked from projects, such as PDFs
                       and subject code
+  theory/             Notes and slides, not linked from the website
 docs/                 Built site, committed and served by GitHub Pages
 ```
 
@@ -121,6 +122,9 @@ in the example below. A single element stays on the line of its key.
   `<topic>-assignment.pdf`, `<topic>-report.pdf`, `<topic>-video.mp4`.
 - A lab with a single document has no folder of its own; the document sits in
   the subject folder, for example `p01-synthetic-data-and-data-protection-report.pdf`.
+- A subject with several kinds of work groups them in `labs/`, `seminars/`,
+  `presentations/` and `project/`. Only the labs use the
+  `<years>-<code>-p<NN>-<topic>` name; a seminar is `seminar-<NN>-<topic>`.
 - Do not commit compiled binaries, archives (`.zip`, `.tar.gz`) or generated
   output such as Doxygen HTML; commit the sources instead.
 
