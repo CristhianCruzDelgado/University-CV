@@ -1,0 +1,85 @@
+using UnityEngine;
+
+public class HumanoidObserver2 : MonoBehaviour
+{
+    private Rigidbody targetShieldRigidbody;
+    private Rigidbody orientationTargetRigidbody;
+    private Rigidbody body;
+
+    void Awake()
+    {
+        body = GetComponent<Rigidbody>();
+    }
+
+    void OnEnable()
+    {
+        CylinderProximityNotifier.OnCubeApproachedReference +=
+            HandleProximityEvent;
+    }
+
+    void OnDisable()
+    {
+        CylinderProximityNotifier.OnCubeApproachedReference -=
+            HandleProximityEvent;
+    }
+
+    private void HandleProximityEvent()
+    {
+        if (IsRedHumanoid())
+        {
+            TeleportToShield();
+        }
+        else if (IsGreenHumanoid())
+        {
+            OrientTowardsTarget();
+        }
+    }
+
+    private bool IsRedHumanoid()
+    {
+        return gameObject.CompareTag("red-humanoid");
+    }
+
+    private bool IsGreenHumanoid()
+    {
+        return gameObject.CompareTag("green-humanoid");
+    }
+
+    private void TeleportToShield()
+    {
+        GameObject targetShield =
+            GameObject.FindGameObjectWithTag("target-shield");
+        if (targetShield != null)
+        {
+            targetShieldRigidbody = targetShield.GetComponent<Rigidbody>();
+            if (targetShieldRigidbody != null)
+            {
+                body.position = targetShieldRigidbody.position;
+            }
+        }
+    }
+
+    private void OrientTowardsTarget()
+    {
+        GameObject orientationTarget =
+            GameObject.FindGameObjectWithTag("target-shield");
+        if (orientationTarget != null)
+        {
+            orientationTargetRigidbody =
+                orientationTarget.GetComponent<Rigidbody>();
+            if (orientationTargetRigidbody != null)
+            {
+                Vector3 direction = orientationTargetRigidbody.position -
+                                    body.position;
+                direction.y = 0f;
+
+                if (direction != Vector3.zero)
+                {
+                    Quaternion targetRotation =
+                        Quaternion.LookRotation(direction);
+                    body.MoveRotation(targetRotation);
+                }
+            }
+        }
+    }
+}
