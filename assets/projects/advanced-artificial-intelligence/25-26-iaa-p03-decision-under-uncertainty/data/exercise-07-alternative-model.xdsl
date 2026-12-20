@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This network was created in GeNIe Academic, which can be used for academic teaching and research purposes only -->
+<smile version="1.0" id="Network5" numsamples="10000" discsamples="10000">
+	<nodes>
+		<cpt id="pruebas">
+			<state id="debiles" />
+			<state id="fuertes" />
+			<probabilities>0.6 0.4</probabilities>
+		</cpt>
+		<cpt id="consultor_legal">
+			<state id="si" />
+			<state id="no" />
+			<parents>pruebas</parents>
+			<probabilities>0.2 0.8 0.9 0.1</probabilities>
+		</cpt>
+		<decision id="demanda">
+			<state id="pagar" />
+			<state id="juicio" />
+			<parents>consultor_legal</parents>
+		</decision>
+		<cpt id="ganar">
+			<state id="si" />
+			<state id="no" />
+			<parents>pruebas</parents>
+			<probabilities>0.3 0.7 0.8 0.2</probabilities>
+		</cpt>
+		<utility id="utilidad">
+			<parents>demanda ganar</parents>
+			<utilities>-50000 0 -10000 -210000</utilities>
+		</utility>
+	</nodes>
+	<extensions>
+		<genie version="1.0" app="GeNIe 4.1.3724.0 ACADEMIC" name="Network5">
+			<node id="utilidad">
+				<name>utilidad</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>538 330 591 362</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="demanda">
+				<name>demanda</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>316 165 356 191</position>
+				<barchart active="true" />
+			</node>
+			<node id="consultor_legal">
+				<name>consultor legal</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>52 303 134 354</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="pruebas">
+				<name>pruebas</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>282 453 383 516</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="ganar">
+				<name>ganar</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>308 330 354 358</position>
+			</node>
+		</genie>
+	</extensions>
+</smile>

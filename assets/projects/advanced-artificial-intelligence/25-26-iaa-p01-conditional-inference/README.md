@@ -1,4 +1,4 @@
-# Labs 1 and 2: conditional inference
+# Lab 1: conditional inference
 
 Advanced Artificial Intelligence, Universidad de La Laguna, 2025–2026.
 
@@ -11,6 +11,7 @@ A program that loads a joint probability distribution over N binary variables, f
 - `Makefile`: build rules.
 - `src/conditional-inference.cc`: first version.
 - `src/conditional-inference-modified.cc`: modified version, which also asks for the values of the variables of interest.
+- `docs/p01-report.pdf`: lab report, in Spanish, with the execution times for different numbers of variables.
 - `data/input.csv`: a joint distribution of three variables, one row per combination.
 
 ## Build

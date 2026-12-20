@@ -8,4 +8,7 @@ Exercises 6 and 7 of a problem sheet, modeled as dynamic Bayesian networks: the 
 
 ## Layout
 
+- `data/exercise-06.xdsl`, `data/exercise-07.xdsl`: the networks.
 - `docs/p05-report.pdf`: lab report, in Spanish.
+
+The `.xdsl` files are GeNIe networks. Open them with [GeNIe](https://www.bayesfusion.com/genie/).

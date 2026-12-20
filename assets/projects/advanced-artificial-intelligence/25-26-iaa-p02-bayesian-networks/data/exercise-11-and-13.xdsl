@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This network was created in GeNIe Academic, which can be used for academic teaching and research purposes only -->
+<smile version="1.0" id="Network2" numsamples="10000" discsamples="10000">
+	<nodes>
+		<cpt id="Esta_en_despacho">
+			<state id="Si" />
+			<state id="No" />
+			<probabilities>0.6 0.4</probabilities>
+		</cpt>
+		<cpt id="Luces_encendidas">
+			<state id="Si" />
+			<state id="No" />
+			<parents>Esta_en_despacho</parents>
+			<probabilities>0.5 0.5 0.05 0.95</probabilities>
+		</cpt>
+		<cpt id="Conectado_al_servidor">
+			<state id="Si" />
+			<state id="No" />
+			<parents>Esta_en_despacho</parents>
+			<probabilities>0.8 0.2 0.1 0.9</probabilities>
+		</cpt>
+	</nodes>
+	<extensions>
+		<genie version="1.0" app="GeNIe 4.1.3724.0 ACADEMIC" name="Problema 13">
+			<node id="Esta_en_despacho">
+				<name>Esta en despacho</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>549 168 611 206</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="Luces_encendidas">
+				<name>Luces encendidas</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>668 319 716 349</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="Conectado_al_servidor">
+				<name>Conectado al servidor</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>426 313 482 348</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+		</genie>
+	</extensions>
+</smile>

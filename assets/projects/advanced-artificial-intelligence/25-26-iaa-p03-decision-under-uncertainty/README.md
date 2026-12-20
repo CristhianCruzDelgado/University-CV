@@ -9,6 +9,7 @@ Exercises 7, 8 and 9 of a problem sheet, modeled as decision networks with state
 ## Layout
 
 - `data/exercise-07.xdsl`, `data/exercise-08.xdsl`, `data/exercise-09.xdsl`: the networks.
+- `data/exercise-07-alternative-model.xdsl`: another model of exercise 7.
 - `docs/p03-report.pdf`: lab report, in Spanish.
 
 The `.xdsl` files are GeNIe networks. Open them with [GeNIe](https://www.bayesfusion.com/genie/).

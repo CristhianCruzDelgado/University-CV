@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This network was created in GeNIe Academic, which can be used for academic teaching and research purposes only -->
+<smile version="1.0" id="Network5" numsamples="10000" discsamples="10000">
+	<nodes>
+		<cpt id="Calidad">
+			<state id="Alta" />
+			<state id="Media" />
+			<probabilities>0.8 0.2</probabilities>
+		</cpt>
+		<cpt id="Defectos">
+			<state id="Altos" />
+			<state id="Bajos" />
+			<parents>Calidad</parents>
+			<probabilities>0.05000000000000004 0.95 0.4 0.6</probabilities>
+		</cpt>
+		<cpt id="Calidad2">
+			<state id="Alta" />
+			<state id="Media" />
+			<probabilities>0.8 0.2</probabilities>
+		</cpt>
+		<cpt id="Deteccion">
+			<state id="Alto" />
+			<state id="Bajo" />
+			<parents>Calidad2 Defectos</parents>
+			<probabilities>0.99 0.01000000000000001 0.01 0.99 0.6899999999999999 0.3100000000000001 0.31 0.6899999999999999</probabilities>
+		</cpt>
+		<cpt id="Residuales">
+			<state id="Alto" />
+			<state id="Bajo" />
+			<parents>Defectos Deteccion</parents>
+			<probabilities>0.11 0.89 0.89 0.11 0.89 0.11 0.11 0.89</probabilities>
+		</cpt>
+	</nodes>
+	<extensions>
+		<genie version="1.0" app="GeNIe 5.0.5310.0 ACADEMIC" name="Network5">
+			<node id="Calidad">
+				<name>Calidad</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>97 55 148 86</position>
+				<barchart active="true" />
+			</node>
+			<node id="Defectos">
+				<name>Defectos</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>90 173 149 209</position>
+				<barchart active="true" />
+			</node>
+			<node id="Calidad2">
+				<name>Calidad2</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>275 59 326 90</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="Deteccion">
+				<name>Deteccion</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>272 174 334 212</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="Residuales">
+				<name>Residuales</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>194 328 260 369</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<textbox>
+				<caption>C) Calcular la probabilidad de los defectos residuales sean altos si tanto el equipo de desarrollo como el de testeo tienen calidad alta: 0.12</caption>
+				<font color="000000" name="Arial" size="8" />
+				<position>54 399 252 455</position>
+			</textbox>
+			<textbox>
+				<caption>D) Calcular la probabilidad de la calidad del equipo de testeo sea alta si la calidad del equipo de desarrollo es media y el número de defectos residuales es bajo:</caption>
+				<font color="000000" name="Arial" size="8" />
+				<position>51 471 248 527</position>
+			</textbox>
+		</genie>
+	</extensions>
+</smile>

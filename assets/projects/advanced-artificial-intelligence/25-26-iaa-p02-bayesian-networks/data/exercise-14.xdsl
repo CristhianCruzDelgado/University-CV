@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This network was created in GeNIe Academic, which can be used for academic teaching and research purposes only -->
+<smile version="1.0" id="Network1" numsamples="10000" discsamples="10000">
+	<nodes>
+		<cpt id="Node1">
+			<state id="Está" />
+			<state id="No_Está" />
+			<probabilities>0.8 0.2</probabilities>
+		</cpt>
+		<cpt id="Copy_of_Node1">
+			<state id="Encendida" />
+			<state id="NoEncendida" />
+			<parents>Node1</parents>
+			<probabilities>0.1 0.9 0.9 0.09999999999999998</probabilities>
+		</cpt>
+		<cpt id="Copy_3_of_Node1">
+			<state id="Enfermo" />
+			<state id="NoEnfermo" />
+			<probabilities>0.05 0.95</probabilities>
+		</cpt>
+		<cpt id="Copy_2_of_Node1">
+			<state id="EnJardin" />
+			<state id="NoJardin" />
+			<parents>Node1 Copy_3_of_Node1</parents>
+			<probabilities>1 0 0.2 0.8 1 0 1 0</probabilities>
+		</cpt>
+	</nodes>
+	<extensions>
+		<genie version="1.0" app="GeNIe 4.1.3724.0 ACADEMIC" name="Network1">
+			<node id="Node1">
+				<name>EstáFamilia</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>580 133 718 232</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="Copy_of_Node1">
+				<name>LuzEncendida</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>442 317 580 416</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="Copy_2_of_Node1">
+				<name>PerroEnJardín</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>773 324 911 423</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+			<node id="Copy_3_of_Node1">
+				<name>PerroProblemaDigestivo</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>908 127 1046 226</position>
+				<barchart active="true" width="128" height="64" />
+			</node>
+		</genie>
+	</extensions>
+</smile>
