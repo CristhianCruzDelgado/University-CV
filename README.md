@@ -72,12 +72,16 @@ All content lives in `content/years.ts`. Each subject is a constant with an
 - `files`: files of this repository.
 - `directories`: folders of this repository.
 
-The highlights view, opened from the home header, shows the projects listed in
+The home header has two buttons. Highlights shows the projects listed in
 `content/highlights.ts`, in that order. Each one names its subject and its
 exact title, and `npm run check` fails if a title no longer matches a project.
 A `pending` entry keeps a place for work that is not finished, such as the
-Bachelor's Thesis. Under them, the view lists every tool of `content/years.ts`
-with the projects that used it, so new tools appear there on their own.
+Bachelor's Thesis. Skills lists every tool of `content/years.ts`, the most used
+first, and shows the projects of the one chosen, so new tools appear there on
+their own. Each lab or exercise counts once: an entry that groups several sets
+`parts` to how many it groups, and `partialTools` to the tools that only some
+of them used, with how many. `npm run check` fails if a count does not add up. Both views fit the window: the highlights share its height, and the
+two columns of the skills scroll on their own.
 
 Group work gives its size in the title, right after the kind of work, with
 `in pairs` or `in a group of <N>`: `Lab in pairs: protocol analysis with

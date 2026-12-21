@@ -14,6 +14,8 @@ const fundamentalsOfComputerScience: Subject = {
       title: 'Coursework on virtual machines, with GitHub, C++, CMake and Doxygen',
       summary: 'Bash commands and C++ exercises on Jutge, Exercism and other platforms. Google style guide.',
       tools: ['C++', 'Bash', 'Make', 'CMake', 'Doxygen', 'Catch2', 'Git', 'GitHub Classroom', 'Visual Studio Code', 'Jutge.org', 'Exercism'],
+      partialTools: { 'Bash': 1, 'Make': 4, 'CMake': 4, 'Doxygen': 2, 'Catch2': 1, 'Git': 2, 'GitHub Classroom': 3, 'Visual Studio Code': 4 },
+      parts: 6,
       directories: [
         { path: 'assets/projects/fundamentals-of-computer-science/labs/23-24-ib-p07-iterations' },
         { path: 'assets/projects/fundamentals-of-computer-science/labs/23-24-ib-p08-functions' },
@@ -91,6 +93,7 @@ const algorithmsAndDataStructure: Subject = {
       title: 'Coursework, with Visual Studio Code',
       summary: 'C++ class design to model the data structures.',
       tools: ['C++', 'Make', 'Visual Studio Code'],
+      parts: 6,
       directories: [
         { path: 'assets/projects/algorithms-and-data-structure/labs/23-24-ayed-p01-rationals' },
         { path: 'assets/projects/algorithms-and-data-structure/labs/23-24-ayed-p02-vector-matrix' },
@@ -112,6 +115,7 @@ const computerPrinciples: Subject = {
       title: 'Coursework, with QtSpim in MIPS32 assembly',
       summary: 'MIPS32 programs and subroutines.',
       tools: ['MIPS32 assembly', 'QtSpim'],
+      parts: 8,
       directories: [
         { path: 'assets/projects/computer-principles/labs/23-24-pc-lab-sessions' },
         { path: 'assets/projects/computer-principles/labs/23-24-pc-tutored-exercises' },
@@ -129,6 +133,8 @@ const optimization: Subject = {
       title: 'Coursework: combinatorics with WolframAlpha and linear programming with OR-Tools',
       summary: 'Combinatorics with WolframAlpha: no content recorded. Linear programming: a Google Colab notebook that models problems in Python with OR-Tools and solves them with GLOP, among them bounded, unbounded and infeasible problems, an assignment problem and a transport problem.',
       tools: ['WolframAlpha', 'Python', 'Google OR-Tools', 'Google Colab'],
+      partialTools: { 'WolframAlpha': 1, 'Python': 1, 'Google OR-Tools': 1, 'Google Colab': 1 },
+      parts: 2,
       files: [{ path: 'assets/projects/optimization/labs/p02-linear-programming.ipynb' }],
     },
     {
@@ -149,6 +155,8 @@ const electronicAndDigitalSystems: Subject = {
       title: 'Coursework: programs with Vivado in VHDL, on a Nexys A7 board and with GTKWave',
       summary: 'Simulation of logic functions and of a random counter, also run on a development board based on a Xilinx Artix-7 FPGA.',
       tools: ['VHDL', 'Vivado', 'GTKWave', 'Digilent Nexys A7'],
+      partialTools: { 'GTKWave': 1, 'Digilent Nexys A7': 1 },
+      parts: 2,
       files: [
         { path: 'assets/projects/electronic-and-digital-systems/labs/23-24-sed-logic-functions/logic-functions-report.pdf' },
         { path: 'assets/projects/electronic-and-digital-systems/labs/23-24-sed-random-counter/random-counter-report.pdf' },
@@ -171,6 +179,8 @@ const engineeringGraphics: Subject = {
       title: 'Coursework, with various applications: Autodesk, Blender, Polycam ...',
       summary: 'Introduction to 3D modelling, custom 3D design and graphics challenges.',
       tools: ['Autodesk Fusion 360', 'Blender', 'Polycam'],
+      partialTools: { 'Blender': 2, 'Polycam': 1 },
+      parts: 3,
       files: [
         { path: 'assets/projects/engineering-graphics/labs/point-clouds-and-3d-meshes-report.pdf' },
         { path: 'assets/projects/engineering-graphics/labs/custom-3d-design-report.pdf' },
@@ -219,6 +229,8 @@ const computabilityAndAlgorithmics: Subject = {
       title: 'Coursework with Regex101, Regexper and JFLAP: regular expressions, automata, grammars and Turing machines',
       summary: 'Regular expressions, design and simulation of deterministic and non-deterministic finite automata, design and simplification of grammars, and Turing machines.',
       tools: ['Regex101', 'Regexper', 'JFLAP'],
+      partialTools: { 'Regex101': 1, 'Regexper': 1, 'JFLAP': 3 },
+      parts: 4,
       directories: [
         { path: 'assets/projects/computability-and-algorithmics/labs/24-25-cya-p03-regular-expressions' },
         { path: 'assets/projects/computability-and-algorithmics/labs/24-25-cya-p05-finite-automata' },
@@ -230,6 +242,7 @@ const computabilityAndAlgorithmics: Subject = {
       title: 'Coursework in C++: strings, regular expressions, automata and grammars',
       summary: 'Classes for alphabets, strings and languages, a C++ code analyser built on regular expressions, a finite automaton simulator and a grammar to Chomsky Normal Form converter.',
       tools: ['C++', 'Make'],
+      parts: 4,
       directories: [
         { path: 'assets/projects/computability-and-algorithmics/labs/24-25-cya-p02-strings' },
         { path: 'assets/projects/computability-and-algorithmics/labs/24-25-cya-p04-regex' },
@@ -241,6 +254,7 @@ const computabilityAndAlgorithmics: Subject = {
       title: 'Coursework in C++: greedy and divide-and-conquer algorithms',
       summary: 'Euclidean minimum spanning tree of a set of points with a greedy algorithm, and convex hull with QuickHull by divide and conquer, both exported to Graphviz.',
       tools: ['C++', 'Make', 'Graphviz'],
+      parts: 2,
       directories: [
         { path: 'assets/projects/computability-and-algorithmics/labs/24-25-cya-p11-greedy' },
         { path: 'assets/projects/computability-and-algorithmics/labs/24-25-cya-p12-divide-and-conquer' },
@@ -321,6 +335,7 @@ const advancedAlgorithmsAndDataStructure: Subject = {
       title: 'Coursework in C++: big number arithmetic. Abstraction mechanisms: classes, operator overloading, derived classes, templates, exception handling and class hierarchies',
       summary: 'Unsigned, integer and rational numbers of any size, for bases 2, 8, 10 and 16 as class templates, ending in a calculator that evaluates expressions in reverse Polish notation.',
       tools: ['C++', 'Make'],
+      parts: 3,
       directories: [
         { path: 'assets/projects/advanced-algorithms-and-data-structure/labs/24-25-ayeda-p01-big-numbers' },
         { path: 'assets/projects/advanced-algorithms-and-data-structure/labs/24-25-ayeda-p02-positional-notation' },
@@ -331,6 +346,7 @@ const advancedAlgorithmsAndDataStructure: Subject = {
       title: 'Coursework in C++: hashing, sorting and trees',
       summary: 'Hash table with open and closed hashing and several dispersion and exploration functions, a set of quadratic and logarithmic sorting algorithms, and binary search trees and AVL trees with rotations.',
       tools: ['C++', 'Make'],
+      parts: 3,
       directories: [
         { path: 'assets/projects/advanced-algorithms-and-data-structure/labs/24-25-ayeda-p04-hash-search' },
         { path: 'assets/projects/advanced-algorithms-and-data-structure/labs/24-25-ayeda-p05-sorting' },
@@ -447,6 +463,7 @@ const databases: Subject = {
       title: 'Lab reports with Oracle: SQL queries, transactions and data definition',
       summary: 'The interactive query processor, analysis of a teaching management database, creating and loading a database, basic, multiple-table and advanced queries, transaction control and data definition.',
       tools: ['Oracle Database', 'SQL', 'SQL*Plus'],
+      parts: 8,
       files: [
         { path: 'assets/projects/databases/labs/25-26-bd-p01-interactive-query-processor-basics/p01-report.pdf' },
         { path: 'assets/projects/databases/labs/25-26-bd-p02-teaching-management-database-analysis/p02-report.pdf' },
@@ -471,6 +488,7 @@ const artificialIntelligence: Subject = {
       title: 'Coursework in C++: uninformed and informed search',
       summary: 'Breadth-first and depth-first search on weighted graphs, and A* with Manhattan and Euclidean heuristics to cross a maze, also when the maze changes while the agent moves through it.',
       tools: ['C++', 'Make'],
+      parts: 2,
       files: [{ path: 'assets/projects/artificial-intelligence/labs/25-26-ia-p02-informed-search/p02-report.pdf' }],
       directories: [
         { path: 'assets/projects/artificial-intelligence/labs/25-26-ia-p01-uninformed-search' },
@@ -566,6 +584,8 @@ const programmingLanguagesAndParadigms: Subject = {
       title: 'Coursework in Ruby, C++, Haskell and Prolog: tools, paradigms and methodologies',
       summary: 'Git branch reorganization and the Ruby toolchain, one statistics program written in imperative, functional and logic languages, unit testing and test-driven development, and a documented Ruby gem.',
       tools: ['Ruby', 'C++', 'Haskell', 'Prolog', 'Git', 'Rake', 'Guard', 'YARD', 'RubyGems'],
+      partialTools: { 'Ruby': 5, 'C++': 1, 'Haskell': 1, 'Prolog': 1, 'Git': 3, 'Rake': 4, 'Guard': 2, 'YARD': 2, 'RubyGems': 2 },
+      parts: 6,
       directories: [
         { path: 'assets/projects/programming-languages-and-paradigms/labs/25-26-lpp-p03-git-branch-reorganization' },
         { path: 'assets/projects/programming-languages-and-paradigms/labs/25-26-lpp-p04-programming-paradigms' },
@@ -577,6 +597,7 @@ const programmingLanguagesAndParadigms: Subject = {
       title: 'Coursework in Ruby: a domain-specific language for surgical services',
       summary: 'A Ruby gem in four versions: inheritance, polymorphism and comparison, functional programming with blocks and closures, and a metaprogrammed DSL that builds surgical services with their operating rooms, equipment and staff. Tested with RSpec.',
       tools: ['Ruby', 'RSpec', 'Rake', 'Guard', 'YARD', 'Bundler'],
+      parts: 4,
       directories: [{ path: 'assets/projects/programming-languages-and-paradigms/labs/25-26-lpp-p09-p12-dsl' }],
     },
   ],
@@ -613,6 +634,8 @@ const languageProcessors: Subject = {
       title: 'Lab reports: language processors, development methodology and environment',
       summary: 'Reports in GitHub Flavored Markdown on languages, compilers, interpreters and transpilers, a GitHub Codespace with a Dockerfile to run Flex and Bison, and a Jison project on a virtual machine.',
       tools: ['Markdown', 'GitHub Codespaces', 'Docker', 'Flex', 'Bison', 'Jison', 'Node.js'],
+      partialTools: { 'GitHub Codespaces': 1, 'Docker': 1, 'Flex': 1, 'Bison': 1, 'Jison': 1, 'Node.js': 1 },
+      parts: 3,
       directories: [
         { path: 'assets/projects/language-processors/labs/25-26-pl-p01-report-writing' },
         { path: 'assets/projects/language-processors/labs/25-26-pl-p02-development-methodology' },
@@ -623,6 +646,7 @@ const languageProcessors: Subject = {
       title: 'Coursework in JavaScript: syntax-directed translation with Jison',
       summary: 'An expression calculator defined in Jison: single-line and multi-line comments, decimal and scientific numbers, parentheses, and operator associativity and precedence worked out with derivation trees. Tested with Jest.',
       tools: ['JavaScript', 'Jison', 'Jest', 'Node.js'],
+      parts: 2,
       directories: [
         { path: 'assets/projects/language-processors/labs/25-26-pl-p04-syntax-directed-translation' },
         { path: 'assets/projects/language-processors/labs/25-26-pl-p05-associativity-and-precedence' },
@@ -632,12 +656,14 @@ const languageProcessors: Subject = {
       title: 'Coursework in JavaScript: a Dragon to JavaScript transpiler',
       summary: 'A lexer and an LALR(1) parser in Jison for the Drago language of the Dragon Book, which build Babel-compatible ASTs and generate JavaScript with source maps, with control flow, arrays, console output and error location.',
       tools: ['JavaScript', 'Jison', 'Babel', 'Jest', 'Node.js', 'GitHub Pages'],
+      parts: 3,
       directories: [{ path: 'assets/projects/language-processors/labs/25-26-pl-p06-p08-dragon-to-javascript' }],
     },
     {
       title: 'Coursework in JavaScript: a Dragon compiler to JavaScript and LLVM IR',
       summary: 'The Drago compiler extended with code generation, error handling, scope analysis, a type system and LLVM IR output, tested with Jest and GitHub Actions.',
       tools: ['JavaScript', 'Jison', 'Babel', 'LLVM IR', 'Jest', 'GitHub Actions', 'GitHub Pages'],
+      parts: 4,
       directories: [{ path: 'assets/projects/language-processors/labs/25-26-pl-p09-p12-dragon-compiler' }],
     },
   ],
@@ -652,6 +678,7 @@ const algorithmDesignAndAnalysis: Subject = {
       title: 'Coursework in pairs in C++: algorithm analysis and a RAM machine simulator',
       summary: 'Matrix multiplication with interchangeable strategies and time measurements, and a Random Access Machine simulator built with the Strategy pattern that counts the instructions a program executes.',
       tools: ['C++', 'CMake'],
+      parts: 2,
       files: [{ path: 'assets/projects/algorithm-design-and-analysis/labs/25-26-daa-p01-algorithm-analysis/docs/p01-report.pdf' }],
       directories: [
         { path: 'assets/projects/algorithm-design-and-analysis/labs/25-26-daa-p01-algorithm-analysis' },
@@ -662,6 +689,8 @@ const algorithmDesignAndAnalysis: Subject = {
       title: 'Coursework in pairs in C++: divide and conquer and dynamic programming',
       summary: 'MergeSort and QuickSort on a Template Method framework, and employee shift scheduling solved by divide and conquer, dynamic programming and a greedy algorithm, with heatmaps of the schedules.',
       tools: ['C++', 'CMake', 'nlohmann/json', 'Python', 'NumPy', 'Matplotlib'],
+      partialTools: { 'Python': 1, 'NumPy': 1, 'Matplotlib': 1 },
+      parts: 2,
       files: [{ path: 'assets/projects/algorithm-design-and-analysis/labs/25-26-daa-p03-divide-and-conquer/docs/p03-report.pdf' }],
       directories: [
         { path: 'assets/projects/algorithm-design-and-analysis/labs/25-26-daa-p03-divide-and-conquer' },
@@ -688,7 +717,7 @@ const algorithmDesignAndAnalysis: Subject = {
 const interactiveApplicationProgramming: Subject = {
   id: '323',
   name: 'Interactive Application Programming',
-  description: '',
+  description: 'Introduction to JavaScript, TypeScript, HTML and CSS. Basic 2D and 3D programming techniques, and data visualization. User interface design and programming. Event-driven programming and interactive web applications.',
   projects: [
     {
       title: 'Presentation in a group of 3: static code analysis with SonarQube',
@@ -711,6 +740,8 @@ const advancedArtificialIntelligence: Subject = {
       title: 'Labs in pairs and in a group of 3: exercises from the problem sheets',
       summary: 'Labs 1 to 5 solve exercises of the problem sheets: conditional inference over a joint distribution of binary variables in C++, and Bayesian networks, decision networks under uncertainty, learning and dynamic Bayesian networks modeled in GeNIe.',
       tools: ['C++', 'Make', 'GeNIe'],
+      partialTools: { 'C++': 1, 'Make': 1, 'GeNIe': 4 },
+      parts: 5,
       files: [
         { path: 'assets/projects/advanced-artificial-intelligence/labs/25-26-iaa-p01-conditional-inference/docs/p01-report.pdf' },
         { path: 'assets/projects/advanced-artificial-intelligence/labs/25-26-iaa-p02-bayesian-networks/docs/p02-report.pdf' },
@@ -812,18 +843,20 @@ const intelligentDataProcessing: Subject = {
 const computerVision: Subject = {
   id: '411',
   name: 'Computer Vision',
-  description: '',
+  description: 'Image formation, light and color. Image processing: basic and geometric operations. Edge detection.',
   projects: [
     {
       title: 'Labs in pairs: image filters',
       summary: 'Labs 3 and 4 in MATLAB: gamma correction in the L*a*b* color space, denoising with Gaussian kernels, interpolation, separable and sliding filters, and edges with derivative and difference of Gaussians filters.',
       tools: ['MATLAB', 'Image Processing Toolbox'],
+      parts: 2,
       files: [{ path: 'assets/projects/computer-vision/labs/p03-p04-image-filters-report.pdf' }],
     },
     {
       title: 'Labs in pairs: image transforms',
       summary: 'Labs 5 to 7 in MATLAB: the discrete cosine transform and compression by energy, image rotation with interpolation, a recursive Haar wavelet, the Fourier transform with disk filters, and Laplacian pyramids that blend two images.',
       tools: ['MATLAB', 'Image Processing Toolbox'],
+      parts: 3,
       files: [{ path: 'assets/projects/computer-vision/labs/p05-p06-p07-transforms-report.pdf' }],
       directories: [
         { path: 'assets/projects/computer-vision/labs/26-27-vpc-p05-discrete-cosine-transform' },
@@ -841,12 +874,13 @@ const computerVision: Subject = {
 const computationalRobotics: Subject = {
   id: '412',
   name: 'Computational Robotics',
-  description: '',
+  description: 'Manipulation robotics and mobile robotics. Handling uncertainty, sensors, actuators and SLAM techniques.',
   projects: [
     {
       title: 'Labs: forward and inverse kinematics',
       summary: 'Labs 1 and 2: the pose of several manipulators computed with Denavit–Hartenberg parameters, and the cyclic coordinate descent (CCD) algorithm for arms with revolute and prismatic joints with limits.',
       tools: ['Python', 'NumPy', 'Matplotlib', 'Google Colab'],
+      parts: 2,
       files: [
         { path: 'assets/projects/computational-robotics/labs/p01-p02-forward-and-inverse-kinematics.ipynb' },
         { path: 'assets/projects/computational-robotics/labs/p01-p04-kinematics-localization-and-particle-filter-report.pdf' },
@@ -856,6 +890,7 @@ const computationalRobotics: Subject = {
       title: 'Labs: localization and particle filter',
       summary: 'Labs 3 and 4: a mobile robot with noise that locates itself from its distances to beacons, first with a coarse and a fine grid search and then with a particle filter, and how the parameters change the result.',
       tools: ['Python', 'NumPy', 'Matplotlib', 'Google Colab'],
+      parts: 2,
       files: [
         { path: 'assets/projects/computational-robotics/labs/p03-p04-localization-and-particle-filter.ipynb' },
         { path: 'assets/projects/computational-robotics/labs/p01-p04-kinematics-localization-and-particle-filter-report.pdf' },
@@ -871,12 +906,13 @@ const computationalRobotics: Subject = {
 const intelligentInterfaces: Subject = {
   id: '413',
   name: 'Intelligent Interfaces',
-  description: '',
+  description: 'Natural and multimodal interfaces. Virtual reality and augmented reality.',
   projects: [
     {
       title: 'Labs: Unity and C# scripts',
       summary: 'Labs 1 to 3: scripts with vectors, input and transforms, the physics engine with static, dynamic and kinematic bodies, and groups of objects coordinated by delegates and events.',
       tools: ['Unity', 'C#'],
+      parts: 3,
       directories: [
         { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p01-introduction-to-csharp-scripts' },
         { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p02-movement-and-physics' },
@@ -887,6 +923,7 @@ const intelligentInterfaces: Subject = {
       title: 'Labs: virtual reality',
       summary: 'Labs 4 and 5: an Android scene with the Google Cardboard XR Plugin, where the player collects objects by looking at them, and a scene with locomotion and objects to grab with the XR Interaction Toolkit.',
       tools: ['Unity', 'C#', 'Google Cardboard XR Plugin', 'XR Interaction Toolkit', 'OpenXR', 'Android'],
+      parts: 2,
       directories: [
         { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p04-google-cardboard' },
         { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p05-xr-interaction-toolkit' },
@@ -896,6 +933,7 @@ const intelligentInterfaces: Subject = {
       title: 'Labs: augmented reality',
       summary: 'Labs 6 and 7: 3D models over two image targets with Vuforia, and an Android car game that starts from the Google AR Foundation codelab and adds a score.',
       tools: ['Unity', 'C#', 'Vuforia Engine', 'AR Foundation', 'Google ARCore XR Plugin', 'Android'],
+      parts: 2,
       directories: [
         { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p06-vuforia-augmented-reality' },
         { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p07-ar-foundation' },
@@ -905,6 +943,7 @@ const intelligentInterfaces: Subject = {
       title: 'Labs: microphone, camera and sensors',
       summary: 'Labs 8 and 9: sound recorded with the microphone and the webcam shown inside the scene, and an Android application that reads the sensors of the phone and moves a character with them.',
       tools: ['Unity', 'C#', 'Unity Input System', 'Android'],
+      parts: 2,
       files: [
         { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p08-microphone-and-camera/docs/shield-sound-demo.mp4' },
         { path: 'assets/projects/intelligent-interfaces/labs/26-27-ii-p09-sensors/docs/figures/video-1.gif' },
@@ -918,6 +957,8 @@ const intelligentInterfaces: Subject = {
       title: 'Seminars in a group of 3',
       summary: 'Five seminars: the future of intelligent interfaces, a comparison of virtual reality devices, the review of an article on virtual reality interfaces, augmented reality applications, and transformations, cameras and matrices in Unity.',
       tools: ['Unity', 'C#'],
+      partialTools: { 'Unity': 1, 'C#': 1 },
+      parts: 5,
       files: [
         { path: 'assets/projects/intelligent-interfaces/seminars/seminar-01-future-of-intelligent-interfaces-report.pdf' },
         { path: 'assets/projects/intelligent-interfaces/seminars/seminar-02-virtual-reality-devices-report.pdf' },
@@ -941,7 +982,7 @@ const intelligentInterfaces: Subject = {
 const intelligentSystems: Subject = {
   id: '414',
   name: 'Intelligent Systems',
-  description: '',
+  description: 'Agent-based systems. Coding agents. Decision making. Perception systems and effector systems.',
   projects: [
     {
       title: 'Lab: an image classifier built with the coding agent Kilo Code',
@@ -953,6 +994,8 @@ const intelligentSystems: Subject = {
       title: 'Presentations in a group of 3: coding agents and agent architecture',
       summary: 'Two presentations: what coding agents are and the tools that offer them, and the architecture of agents based on large language models.',
       tools: ['Cursor', 'GitHub Copilot', 'Claude Code'],
+      partialTools: { 'Cursor': 1, 'GitHub Copilot': 1, 'Claude Code': 1 },
+      parts: 2,
       files: [
         { path: 'assets/projects/intelligent-systems/presentations/coding-agents-slides.pdf' },
         { path: 'assets/projects/intelligent-systems/presentations/llm-based-agent-architecture-slides.pdf' },
@@ -972,12 +1015,14 @@ const intelligentSystems: Subject = {
 const computationalComplexity: Subject = {
   id: '415',
   name: 'Computational Complexity',
-  description: '',
+  description: 'Models of computation: Turing machines and primitive recursive functions. Decidability and reducibility. Complexity: P, NP and NP-complete.',
   projects: [
     {
       title: 'Labs in C++: models of computation',
       summary: 'Labs 1 to 3: a simulator of nondeterministic pushdown automata that accept by empty stack, a simulator of multitape Turing machines with two machines designed for it, and the power function built only with primitive recursive functions.',
       tools: ['C++', 'CMake', 'CTest', 'JFLAP'],
+      partialTools: { 'JFLAP': 1 },
+      parts: 3,
       directories: [
         { path: 'assets/projects/computational-complexity/labs/26-27-cc-p01-pushdown-automaton' },
         { path: 'assets/projects/computational-complexity/labs/26-27-cc-p02-turing-machine' },

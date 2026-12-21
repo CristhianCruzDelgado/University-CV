@@ -3,6 +3,7 @@ import type { AcademicYear } from '../../content/types';
 import { ACADEMIC_YEARS } from '../../content/years';
 import { UI_TEXT } from '../text';
 import { createElement, createExternalLink } from './dom';
+import type { Route } from '../routing/route';
 import type { OpenRoute } from './view-types';
 
 /** Splits a label such as "1st Year (2023–2024)" into name and period. */
@@ -34,27 +35,37 @@ function buildHomeHeader(openRoute: OpenRoute): HTMLElement {
 }
 
 /**
- * Builds the line under the name: the degree and its years, and next to them
- * the button that opens the highlights.
- * @param openRoute Opens the highlights when the button is pressed.
+ * Builds the line under the name: the degree and its years on the left, and
+ * on the right the buttons that open the highlights and the skills.
+ * @param openRoute Opens the view of the pressed button.
  * @returns The row element.
  */
 function buildMetaRow(openRoute: OpenRoute): HTMLElement {
   const row = createElement('div', { className: 'home-meta-row' });
   const meta = `${PROFILE.degree}${UI_TEXT.metaSeparator}${PROFILE.period}`;
-  const button = createElement('button', {
-    className: 'home-highlights',
-    text: UI_TEXT.highlights,
-  });
-  button.type = 'button';
-  button.addEventListener('click', () => {
-    openRoute({ kind: 'highlights' }, button);
-  });
+  const actions = createElement('div', { className: 'home-actions' });
+  actions.append(
+    buildActionButton(UI_TEXT.highlights, { kind: 'highlights' }, openRoute),
+    buildActionButton(UI_TEXT.skills, { kind: 'skills' }, openRoute),
+  );
   row.append(
     createElement('p', { className: 'home-meta', text: meta }),
-    button,
+    actions,
   );
   return row;
+}
+
+function buildActionButton(
+  text: string,
+  route: Route,
+  openRoute: OpenRoute,
+): HTMLButtonElement {
+  const button = createElement('button', { className: 'home-action', text });
+  button.type = 'button';
+  button.addEventListener('click', () => {
+    openRoute(route, button);
+  });
+  return button;
 }
 
 function buildYearNav(openRoute: OpenRoute): HTMLElement {

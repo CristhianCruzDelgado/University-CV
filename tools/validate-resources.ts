@@ -103,6 +103,55 @@ export function findBrokenHighlights(): string[] {
  * @param repositoryRoot Absolute path of the repository root.
  * @returns The Vite plugin.
  */
+/**
+ * Checks the counts of the projects that group several pieces of work.
+ * @returns One message per project with a count that does not add up.
+ */
+export function findBrokenPartCounts(): string[] {
+  const problems: string[] = [];
+  for (const year of ACADEMIC_YEARS) {
+    for (const semester of year.semesters) {
+      for (const subject of semester.subjects) {
+        for (const project of subject.projects) {
+          problems.push(...describePartProblems(project));
+        }
+      }
+    }
+  }
+  return problems;
+}
+
+function describePartProblems(project: Project): string[] {
+  const { title, parts, partialTools = {} } = project;
+  const problems =
+    parts === undefined || isCount(parts, 2)
+      ? []
+      : [`parts must be a whole number above 1: ${title}`];
+  for (const [tool, count] of Object.entries(partialTools)) {
+    problems.push(...describePartialTool(project, tool, count));
+  }
+  return problems;
+}
+
+function describePartialTool(
+  { title, parts = 1, tools = [] }: Project,
+  tool: string,
+  count: number,
+): string[] {
+  const problems: string[] = [];
+  if (!tools.includes(tool)) {
+    problems.push(`partialTools names "${tool}", missing in tools: ${title}`);
+  }
+  if (!isCount(count, 1) || count >= parts) {
+    problems.push(`partialTools "${tool}" must be below parts: ${title}`);
+  }
+  return problems;
+}
+
+function isCount(value: number, minimum: number): boolean {
+  return Number.isInteger(value) && value >= minimum;
+}
+
 export function validateProjectResources(repositoryRoot: string): Plugin {
   return {
     name: 'validate-project-resources',
@@ -110,6 +159,7 @@ export function validateProjectResources(repositoryRoot: string): Plugin {
       const problems = [
         ...findBrokenResources(repositoryRoot),
         ...findBrokenHighlights(),
+        ...findBrokenPartCounts(),
       ];
       if (problems.length > 0) {
         this.error(

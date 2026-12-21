@@ -12,6 +12,16 @@ export interface Project {
   readonly summary: string;
   /** Languages, frameworks and applications used, most important first. */
   readonly tools?: readonly string[];
+  /**
+   * Separate pieces of work the entry groups, such as six labs. Leave it out
+   * when the entry is a single piece of work.
+   */
+  readonly parts?: number;
+  /**
+   * Tools used in only some of the parts, with the number of parts that use
+   * each one. The other tools count every part.
+   */
+  readonly partialTools?: Readonly<Record<string, number>>;
   /** External link, for example a GitHub repository. */
   readonly link?: string;
   /** Files of this repository, opened on GitHub. */

@@ -79,31 +79,42 @@ export function locateProject(
 
 /** A tool and every project that used it. */
 export interface Skill {
-  /** Tool name, as written in the projects. */
   readonly name: string;
-  /** Projects that list the tool, in the order of the degree. */
-  readonly projects: readonly ProjectLocation[];
+  /** Pieces of work that used the skill, over all its projects. */
+  readonly works: number;
+  readonly projects: readonly SkillUse[];
+}
+
+/** A project that used a skill, and in how many of its parts. */
+export interface SkillUse extends ProjectLocation {
+  readonly works: number;
 }
 
 /**
  * Lists every tool of the content with the projects that used it, the most
- * used first. Tools used the same number of times keep alphabetical order.
+ * used first. A project that groups several labs counts each lab that used
+ * the tool. Tools used the same number of times keep alphabetical order.
  * @returns One entry per tool.
  */
 export function listSkills(): Skill[] {
-  const byName = new Map<string, ProjectLocation[]>();
+  const byName = new Map<string, SkillUse[]>();
   for (const location of listProjects()) {
-    for (const tool of location.project.tools ?? []) {
-      const projects = byName.get(tool) ?? [];
-      projects.push(location);
-      byName.set(tool, projects);
+    const { tools = [], parts = 1, partialTools = {} } = location.project;
+    for (const tool of tools) {
+      const uses = byName.get(tool) ?? [];
+      uses.push({ ...location, works: partialTools[tool] ?? parts });
+      byName.set(tool, uses);
     }
   }
   return [...byName]
-    .map(([name, projects]) => ({ name, projects }))
+    .map(([name, projects]) => ({
+      name,
+      works: projects.reduce((total, use) => total + use.works, 0),
+      projects,
+    }))
     .sort(
       (first, second) =>
-        second.projects.length - first.projects.length ||
+        second.works - first.works ||
         first.name.localeCompare(second.name, 'en'),
     );
 }

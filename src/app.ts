@@ -23,6 +23,7 @@ import {
 import { createElement } from './views/dom';
 import { buildHighlightsContent } from './views/highlights-view';
 import { buildHomeView } from './views/home-view';
+import { buildSkillsContent } from './views/skills-view';
 import { buildLayerFrame, type LayerFrame } from './views/layer-frame';
 import { buildSubjectContent } from './views/subject-view';
 import type { LayerContent, OpenRoute } from './views/view-types';
@@ -139,6 +140,7 @@ class App {
 
   private contentFor(route: LayeredRoute): LayerContent {
     if (route.kind === 'highlights') return buildHighlightsContent();
+    if (route.kind === 'skills') return buildSkillsContent();
     if (route.kind === 'year') {
       const year = findYear(route.yearId);
       if (year === undefined) {

@@ -4,6 +4,7 @@ import './styles/layer.css';
 import './styles/year.css';
 import './styles/subject.css';
 import './styles/highlights.css';
+import './styles/skills.css';
 import { startApp } from './app';
 
 const APP_ROOT_ID = 'app';

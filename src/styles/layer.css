@@ -12,7 +12,8 @@
 }
 
 .layer-year,
-.layer-highlights {
+.layer-highlights,
+.layer-skills {
   --bg: var(--ull-white);
   --fg: var(--ull-purple);
   scrollbar-color: var(--ull-purple) var(--ull-white);

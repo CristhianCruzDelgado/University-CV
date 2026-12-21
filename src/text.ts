@@ -5,16 +5,17 @@ export const UI_TEXT = {
   breadcrumb: 'Breadcrumb',
   academicYears: 'Academic years',
   projects: 'Projects',
-  highlights: 'Highlights and skills',
-  highlightsTitle: 'Highlights',
-  featuredProjects: 'Featured projects',
+  highlights: 'Highlights',
   skills: 'Skills',
+  featuredProjects: 'Featured projects',
   skillsIntro:
-    'Every language, framework and application used in the projects, the most used first. Open one to see its projects.',
+    'Every language, framework and application used in the projects, the most used first. Each lab or exercise counts as one piece of work. Choose one to see where it was used.',
+  skillProjects: 'Projects that used the skill',
   highlightPending: '[PENDING]',
-  openSubject: 'Open subject',
+  workCount: (count: number): string =>
+    count === 1 ? '1 piece of work' : `${String(count)} pieces of work`,
   projectCount: (count: number): string =>
-    count === 1 ? '1 project' : `${String(count)} projects`,
+    count === 1 ? 'in 1 entry' : `in ${String(count)} entries`,
   subjectsPending: '[SUBJECTS PENDING]',
   projectsPending: '[PROJECTS PENDING]',
   openLink: 'Open link',
