@@ -1,8 +1,14 @@
-# Practice 03: primitive recursive functions
+# Lab 3: primitive recursive functions
 
 Computational Complexity, Universidad de La Laguna, 2026–2027.
 
 The power function $pow(x, y) = x^y$ built only with the basic functions and the operations of combination, composition and primitive recursion. The program shows the result and the number of function calls it needed.
+
+## Layout
+
+- `include/`, `src/`: the code.
+- `tests/`: tests used by CTest.
+- `docs/p03-assignment.pdf`: statement, in Spanish.
 
 ## Problem description
 
@@ -53,27 +59,18 @@ Therefore, a function is recursive if and only if it can be obtained from the pr
 
 A result that does not fit in a natural number of the machine is reported as an error, and so is a recursion of more than 5000 levels, which could exhaust the stack.
 
-## Layout
-
-- `include/`, `src/`: the code.
-- `tests/`: tests used by CTest.
-- `docs/p03-assignment.pdf`: statement, in Spanish.
-
-## Run code
+## Build
 
 Requires CMake and a C++17 compiler. From this folder:
 
 ```shell
 cmake -S . -B build
 cmake --build build
+```
+
+## Run
+
+```shell
 ctest --test-dir build   # runs the tests
 ./build/primitive-recursive-functions -x 2 -y 3
 ```
-
-## Other information
-
-This code was developed by:
-
-- [Cristhian Adoney Cruz Delgado](https://github.com/CristhianCruzDelgado)
-
-_17 October 2026_

@@ -2,6 +2,8 @@ import { existsSync, statSync } from 'node:fs';
 import { isAbsolute, normalize, resolve, sep } from 'node:path';
 import type { Plugin } from 'vite';
 import type { AcademicYear, Project, ProjectResource } from '../content/types';
+import { HIGHLIGHTS } from '../content/highlights.ts';
+import { locateProject } from '../content/lookup.ts';
 import { ACADEMIC_YEARS } from '../content/years.ts';
 
 /** Parent-folder segment, which would let a path escape the repository. */
@@ -83,6 +85,19 @@ export function findBrokenResources(repositoryRoot: string): string[] {
 }
 
 /**
+ * Lists every highlight that points to a project that does not exist, for
+ * example after the project was renamed.
+ * @returns One message per broken highlight. Empty when all of them exist.
+ */
+export function findBrokenHighlights(): string[] {
+  return HIGHLIGHTS.flatMap((highlight) =>
+    highlight.kind === 'project' && locateProject(highlight) === undefined
+      ? [`content/highlights.ts: project "${highlight.title}" not found`]
+      : [],
+  );
+}
+
+/**
  * Fails the build when a project points to a file or folder that is not in
  * the repository, because GitHub would show a 404 page for its link.
  * @param repositoryRoot Absolute path of the repository root.
@@ -92,7 +107,10 @@ export function validateProjectResources(repositoryRoot: string): Plugin {
   return {
     name: 'validate-project-resources',
     buildStart(): void {
-      const problems = findBrokenResources(repositoryRoot);
+      const problems = [
+        ...findBrokenResources(repositoryRoot),
+        ...findBrokenHighlights(),
+      ];
       if (problems.length > 0) {
         this.error(
           `Broken project resources in content/:\n  ${problems.join('\n  ')}`,

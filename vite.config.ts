@@ -1,4 +1,5 @@
 import { defineConfig } from 'vite';
+import { validateMarkdownLinks } from './tools/validate-links.ts';
 import { validateProjectResources } from './tools/validate-resources.ts';
 
 /** Build output folder. GitHub Pages serves it from the main branch. */
@@ -16,7 +17,10 @@ const PUBLIC_DIRECTORY = 'public';
 export default defineConfig({
   base: './',
   publicDir: PUBLIC_DIRECTORY,
-  plugins: [validateProjectResources(import.meta.dirname)],
+  plugins: [
+    validateProjectResources(import.meta.dirname),
+    validateMarkdownLinks(import.meta.dirname),
+  ],
   build: {
     outDir: OUTPUT_DIRECTORY,
     emptyOutDir: true,

@@ -11,6 +11,11 @@ interface YearRoute {
   readonly yearId: string;
 }
 
+/** The highlights: featured projects and the skills of the whole degree. */
+interface HighlightsRoute {
+  readonly kind: 'highlights';
+}
+
 /** A subject, shown with its projects. */
 interface SubjectRoute {
   readonly kind: 'subject';
@@ -20,7 +25,7 @@ interface SubjectRoute {
 }
 
 /** A route that opens as an expanded layer over the home screen. */
-export type LayeredRoute = YearRoute | SubjectRoute;
+export type LayeredRoute = HighlightsRoute | YearRoute | SubjectRoute;
 
 /** Any screen the site can show. */
 export type Route = HomeRoute | LayeredRoute;
@@ -28,6 +33,7 @@ export type Route = HomeRoute | LayeredRoute;
 /** Screen shown for unknown hashes and for identifiers that match no content. */
 export const HOME_ROUTE: HomeRoute = { kind: 'home' };
 
+const HIGHLIGHTS_HASH = '#/highlights';
 const YEAR_PATTERN = /^#\/year\/([^/]+)$/u;
 const SUBJECT_PATTERN =
   /^#\/year\/([^/]+)\/semester\/([^/]+)\/subject\/([^/]+)$/u;
@@ -41,7 +47,10 @@ const TRAILING_SLASHES_PATTERN = /\/+$/u;
 export function parseHash(hash: string): Route {
   const normalised = hash.replace(TRAILING_SLASHES_PATTERN, '');
   const route =
-    parseSubjectHash(normalised) ?? parseYearHash(normalised) ?? HOME_ROUTE;
+    parseSubjectHash(normalised) ??
+    parseYearHash(normalised) ??
+    parseHighlightsHash(normalised) ??
+    HOME_ROUTE;
   return resolveRoute(route);
 }
 
@@ -63,6 +72,8 @@ export function routeToHash(route: Route): string {
   switch (route.kind) {
     case 'home':
       return '#/';
+    case 'highlights':
+      return HIGHLIGHTS_HASH;
     case 'year':
       return `#/year/${route.yearId}`;
     case 'subject':
@@ -79,6 +90,7 @@ export function parentRoute(route: Route): Route | undefined {
   switch (route.kind) {
     case 'home':
       return undefined;
+    case 'highlights':
     case 'year':
       return HOME_ROUTE;
     case 'subject':
@@ -114,6 +126,10 @@ function isLayeredRoute(route: Route): route is LayeredRoute {
   return route.kind !== 'home';
 }
 
+function parseHighlightsHash(hash: string): HighlightsRoute | undefined {
+  return hash === HIGHLIGHTS_HASH ? { kind: 'highlights' } : undefined;
+}
+
 function parseYearHash(hash: string): YearRoute | undefined {
   const match = YEAR_PATTERN.exec(hash);
   if (match === null) return undefined;
@@ -131,6 +147,7 @@ function parseSubjectHash(hash: string): SubjectRoute | undefined {
 function isAvailable(route: Route): boolean {
   switch (route.kind) {
     case 'home':
+    case 'highlights':
       return true;
     case 'year':
       return findYear(route.yearId) !== undefined;

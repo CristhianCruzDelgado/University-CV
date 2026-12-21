@@ -65,3 +65,26 @@ export interface Profile {
   /** Years covered by the degree, for example "2023–2027". */
   readonly period: string;
 }
+
+/** A project of `content/years.ts` shown among the highlights. */
+export interface FeaturedProject {
+  readonly kind: 'project';
+  /** Identifier of the academic year that holds the subject. */
+  readonly yearId: string;
+  /** Identifier of the semester that holds the subject. */
+  readonly semesterId: string;
+  /** Identifier of the subject that holds the project. */
+  readonly subjectId: string;
+  /** Exact title of the project in the subject. */
+  readonly title: string;
+}
+
+/** A highlight kept for work that is not finished yet. */
+export interface PendingHighlight {
+  readonly kind: 'pending';
+  /** What the highlight will show, for example the subject name. */
+  readonly label: string;
+}
+
+/** One card of the highlights view. */
+export type Highlight = FeaturedProject | PendingHighlight;

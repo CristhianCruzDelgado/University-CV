@@ -31,6 +31,7 @@ Viewed on a desktop browser window, usually 1280×720 to 2560×1440. Content is 
 - Four academic years, each with two semesters. Subjects are 6 credits each and carry no credit field.
 - Subject descriptions are two lines at most and are written by the author.
 - Projects have a title, a short summary, and a link to GitHub or a file in `assets/projects/`.
+- A highlights view, opened from the home header, shows the featured projects of `content/highlights.ts` and every tool of the content with the projects that used it.
 - Routing is hash-based so deep links and the browser back button work on GitHub Pages.
 
 ## Brand Commitments

@@ -9,12 +9,6 @@ An augmented reality application with the Vuforia Engine: the camera detects two
 - `src/`: Unity project. The scene is `src/Assets/VuforiaScene.unity`.
 - `docs/figures/`: the target database and a GIF of the result.
 
-## Open the project
-
-Open `src/` with Unity 6000.5.11f1. Unity downloads the packages of `Packages/manifest.json`, except Vuforia Engine 11.4.4: download it from [developer.vuforia.com](https://developer.vuforia.com/) into `src/Packages/`. Then write a license key of your own in the Vuforia configuration.
-
-Third-party packs are not included. Import them from the Asset Store to see the scene complete, since the references to their models stay in it: LowPoly Soldiers Demo.
-
 ## Objective
 
 The practice requires demonstrating a working AR application in which **two tracking targets** are registered, each of them associated with a **different 3D object**. When the tracking algorithm detects a target in the camera feed, the corresponding 3D model is rendered anchored to it. When the target is lost, the model is hidden.
@@ -33,7 +27,7 @@ The specific goals are:
 - A generated **License Key**.
 - Vuforia Engine support enabled in the Unity installation or imported as a package.
 
-## Project Setup
+## Project setup
 
 ### 1. Project creation and Vuforia integration
 
@@ -62,7 +56,7 @@ The tracking targets were created in the Vuforia [Target Manager](https://develo
 
 *Figure 1: Target Manager showing the database with the two registered image targets.*
 
-## System Architecture and Component Configuration
+## System architecture and component configuration
 
 ### Scene Hierarchy Overview
 
@@ -93,7 +87,7 @@ Each `ImageTarget` instance contains an `Image Target Behaviour` component confi
 - **Database:** `Unity-p06`.
 - **Image Target:** the specific target of the database assigned to that instance.
 
-## System Testing
+## System testing
 
 The application was tested in Play Mode using a webcam. The two target images were displayed on a mobile phone screen and shown to the camera. The following behaviors were verified:
 
@@ -109,10 +103,8 @@ Only one target is tracked at a time, since `maxSimultaneousImageTargets` is 1 i
 
 ![Demo](docs/figures/demo.gif)
 
-## Other information
+## Run
 
-This code was developed by:
+Open `src/` with Unity 6000.5.11f1. Unity downloads the packages of `Packages/manifest.json`, except Vuforia Engine 11.4.4: download it from [developer.vuforia.com](https://developer.vuforia.com/) into `src/Packages/`. Then write a license key of your own in the Vuforia configuration.
 
-- [Cristhian Adoney Cruz Delgado](https://github.com/CristhianCruzDelgado)
-
-_13 November 2026_
+Third-party packs are not included. Import them from the Asset Store to see the scene complete, since the references to their models stay in it: LowPoly Soldiers Demo.

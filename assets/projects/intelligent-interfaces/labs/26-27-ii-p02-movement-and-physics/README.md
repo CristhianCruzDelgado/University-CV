@@ -103,11 +103,3 @@ The main purpose of this exercise is to move an object toward a target and detec
 Three aligned objects with Colliders (sphere, cube obstacle marked with is trigger and target cylinder) are placed in the scene without physical bodies. The sphere moves continuously toward the cylinder, periodically checking if its collider bounding box intersects with the cube's bounding box. Upon detecting contact, the cube's material changes immediately before the sphere completes its trajectory to the target.
 
 As a result, the sphere travels toward the cylinder and updates the cube's visual appearance the moment their colliders touch.
-
-## Other information
-
-This code was developed by:
-
-- [Cristhian Adoney Cruz Delgado](https://github.com/CristhianCruzDelgado)
-
-_16 October 2026_

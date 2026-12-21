@@ -1,4 +1,4 @@
-# Fashion-MNIST classifier built with Kilo Code
+# Lab: Fashion-MNIST classifier built with Kilo Code
 
 Intelligent Systems, Universidad de La Laguna, 2026–2027.
 

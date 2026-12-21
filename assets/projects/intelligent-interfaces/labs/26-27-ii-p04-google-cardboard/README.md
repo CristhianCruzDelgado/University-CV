@@ -21,7 +21,7 @@ A Software Development Kit (SDK) is a set of tools, libraries, and documentation
 
 An Android Package (APK) is the standard file format for distributing, installing, and running applications on the Android operating system. It functions as an archive containing compiled code binaries, native libraries, scene geometry, textures, audio, and metadata.
 
-## Application Build Process and Versioning Strategy
+## Application build process and versioning strategy
 
 ### Google Cardboard Integration and Initial Sample Build
 
@@ -57,11 +57,3 @@ The specifications required creating an interactive mobile VR scene with look-di
 The implementation and runtime behaviors were tested and verified. A gif demonstration accompanies this report to record the execution and interactions within the scene:
 
 ![Custom scene](docs/figures/demo.gif)
-
-## Other information
-
-This code was developed by:
-
-- [Cristhian Adoney Cruz Delgado](https://github.com/CristhianCruzDelgado)
-
-_5 November 2026_

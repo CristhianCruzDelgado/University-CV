@@ -21,6 +21,7 @@ import {
   type Route,
 } from './routing/route';
 import { createElement } from './views/dom';
+import { buildHighlightsContent } from './views/highlights-view';
 import { buildHomeView } from './views/home-view';
 import { buildLayerFrame, type LayerFrame } from './views/layer-frame';
 import { buildSubjectContent } from './views/subject-view';
@@ -137,6 +138,7 @@ class App {
   }
 
   private contentFor(route: LayeredRoute): LayerContent {
+    if (route.kind === 'highlights') return buildHighlightsContent();
     if (route.kind === 'year') {
       const year = findYear(route.yearId);
       if (year === undefined) {

@@ -9,15 +9,7 @@ A virtual reality scene with the Universal Render Pipeline, OpenXR and the XR In
 - `src/`: Unity project. The scripts are in `src/Assets/`.
 - `docs/figures/`: screenshots.
 
-## Open the project
-
-Open `src/` with Unity 6000.5.11f1. Unity downloads the packages of `Packages/manifest.json`.
-
-Import the TextMesh Pro essentials when Unity asks for them.
-
-Third-party packs are not included. Import them from the Asset Store to see the scene complete, since the references to their models stay in it: LowPoly Soldiers Demo.
-
-## System Architecture and Component Configuration
+## System architecture and component configuration
 
 ### Scene Hierarchy Overview
 
@@ -69,10 +61,10 @@ The implementation and runtime behaviors were tested and verified in Play Mode u
 
 Figure 3: Play Mode view demonstrating active controllers, ray interactors, and simulated VR hands projecting toward target objects.
 
-## Other information
+## Run
 
-This code was developed by:
+Open `src/` with Unity 6000.5.11f1. Unity downloads the packages of `Packages/manifest.json`.
 
-- [Cristhian Adoney Cruz Delgado](https://github.com/CristhianCruzDelgado)
+Import the TextMesh Pro essentials when Unity asks for them.
 
-_5 November 2026_
+Third-party packs are not included. Import them from the Asset Store to see the scene complete, since the references to their models stay in it: LowPoly Soldiers Demo.

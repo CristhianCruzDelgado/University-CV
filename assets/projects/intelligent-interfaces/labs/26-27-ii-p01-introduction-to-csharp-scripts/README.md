@@ -168,11 +168,3 @@ Additionally, `Debug.DrawRay()` visualizes the object's `transform.forward` vect
 As a result, steering with the left/right arrow keys smoothly turns the object as it continuously travels forward, with the red ray indicating its facing direction, as shown in the GIF below.
 
 ![Exercise 13](docs/figures/exercise-13.gif)
-
-## Other information
-
-This code was developed by:
-
-- [Cristhian Adoney Cruz Delgado](https://github.com/CristhianCruzDelgado)
-
-_9 October 2026_

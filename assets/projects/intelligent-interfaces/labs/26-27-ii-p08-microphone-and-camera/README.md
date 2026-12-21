@@ -10,12 +10,6 @@ The microphone and the camera of the computer as input: the warriors scene of th
 - `docs/shield-sound-demo.mp4`: video of the sound effects.
 - `docs/figures/`: screenshots and a GIF of the camera.
 
-## Open the project
-
-Open `src/` with Unity 6000.5.11f1. Unity downloads the packages of `Packages/manifest.json`.
-
-Third-party packs are not included. Import them from the Asset Store to see the scene complete, since the references to their models stay in it: Mini Legion Footman and Mini Legion Lich PBR HP Polyart, the speakers pack the TV LED pack and the painted shields
-
 ## Objective
 
 The practice requires working with the input components offered by the `UnityEngine` namespace:
@@ -28,7 +22,7 @@ The practice requires working with the input components offered by the `UnityEng
 
 As recommended in the assignment, both scripts first retrieve the list of available devices (`Microphone.devices` and `WebCamTexture.devices`) to handle the case in which there is no device and to select the one that is used.
 
-## System Architecture and Component Configuration
+## System architecture and component configuration
 
 ### Scene Hierarchy Overview
 
@@ -80,7 +74,7 @@ Recording while the key is held and playing back when it is released avoids hear
 
 Keys are read with `GetKeyDown` instead of `GetKey`, so that each press triggers the action only once instead of on every frame the key is held (otherwise holding **X** would save dozens of identical frames).
 
-## System Testing
+## System testing
 
 The application was tested in Play Mode on a computer with a microphone and a webcam. The following behaviors were verified:
 
@@ -96,10 +90,8 @@ Camera image shown on the central screen and frame capture:
 
 ![Camera on the central screen](docs/figures/camera-demo.gif)
 
-## Other information
+## Run
 
-This code was developed by:
+Open `src/` with Unity 6000.5.11f1. Unity downloads the packages of `Packages/manifest.json`.
 
-- [Cristhian Adoney Cruz Delgado](https://github.com/CristhianCruzDelgado)
-
-_4 December 2026_
+Third-party packs are not included. Import them from the Asset Store to see the scene complete, since the references to their models stay in it: Mini Legion Footman and Mini Legion Lich PBR HP Polyart, the speakers pack the TV LED pack and the painted shields

@@ -91,12 +91,17 @@ function buildProjectsSection(projects: readonly Project[]): HTMLElement {
   }
 
   const list = createElement('ul', { className: 'projects-list' });
-  list.append(...projects.map(buildProjectItem));
+  list.append(...projects.map(buildProjectCard));
   section.append(list);
   return section;
 }
 
-function buildProjectItem(project: Project): HTMLLIElement {
+/**
+ * Builds the card of a project: title, summary, tools, link and resources.
+ * @param project Project to show.
+ * @returns The list item that holds the card.
+ */
+export function buildProjectCard(project: Project): HTMLLIElement {
   const item = createElement('li', { className: 'project', reveal: true });
   item.append(
     createElement('h4', { className: 'project-title', text: project.title }),

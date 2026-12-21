@@ -1,6 +1,8 @@
 # Seminar 5: virtual worlds
 
-Intelligent Interfaces, Universidad de La Laguna, 2026–2027. Group seminar on transformations, cameras and matrices in Unity.
+Intelligent Interfaces, Universidad de La Laguna, 2026–2027. Made in a group of 3.
+
+Transformations, cameras and matrices in Unity.
 
 - The theory questions (1, 2–3, 4 and 16) are answered with their justification.
 - The practical ones were solved in Unity with the scripts of [`src/Assets/Scripts/`](src/Assets/Scripts/). Each exercise names its scene and shows the **values obtained when it ran**, checked against the theory.

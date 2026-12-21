@@ -72,6 +72,18 @@ All content lives in `content/years.ts`. Each subject is a constant with an
 - `files`: files of this repository.
 - `directories`: folders of this repository.
 
+The highlights view, opened from the home header, shows the projects listed in
+`content/highlights.ts`, in that order. Each one names its subject and its
+exact title, and `npm run check` fails if a title no longer matches a project.
+A `pending` entry keeps a place for work that is not finished, such as the
+Bachelor's Thesis. Under them, the view lists every tool of `content/years.ts`
+with the projects that used it, so new tools appear there on their own.
+
+Group work gives its size in the title, right after the kind of work, with
+`in pairs` or `in a group of <N>`: `Lab in pairs: protocol analysis with
+Wireshark`, `Project in a group of 6: agile development of a collaborative
+platform`. Individual work does not mention its size.
+
 Format `content/years.ts` by hand; Prettier skips it (see `.prettierignore`).
 Keep every key and its value on the same line, for example
 `summary: 'Short summary.'`, however long the value is. When `files` or
@@ -110,10 +122,15 @@ in the example below. A single element stays on the line of its key.
 
 ### Naming project files
 
-- A project folder is named `<years>-<code>-p<NN>-<topic>`, for example
-  `24-25-cya-p02-strings`: the academic years, the subject code, the lab
-  number and the topic. Leave the number out when the lab has none, for
-  example `25-26-rsd-network-devices`.
+- Each subject groups its work by kind in `labs/`, `project/`,
+  `presentations/`, `seminars/` and `assignments/`, for example
+  `assets/projects/databases/labs/`.
+- A folder in `labs/` or `project/` is named `<years>-<code>-p<NN>-<topic>`,
+  for example `24-25-cya-p02-strings`: the academic years, the subject code,
+  the lab number and the topic. A folder that holds several labs names the
+  first and the last, for example `25-26-pl-p06-p08-dragon-to-javascript`.
+  Leave the number out when the lab has none, for example
+  `25-26-rsd-network-devices`. A seminar is `seminar-<NN>-<topic>`.
 - Inside a project folder, `README.md` and the build files (`Makefile`,
   `CMakeLists.txt`, `package.json`) stay at the root. Code goes in `src/`,
   documents in `docs/`, and input and output data in `data/`.
@@ -121,12 +138,45 @@ in the example below. A single element stays on the line of its key.
   `p<NN>-report.pdf`. Without a lab number, use the topic instead:
   `<topic>-assignment.pdf`, `<topic>-report.pdf`, `<topic>-video.mp4`.
 - A lab with a single document has no folder of its own; the document sits in
-  the subject folder, for example `p01-synthetic-data-and-data-protection-report.pdf`.
-- A subject with several kinds of work groups them in `labs/`, `seminars/`,
-  `presentations/` and `project/`. Only the labs use the
-  `<years>-<code>-p<NN>-<topic>` name; a seminar is `seminar-<NN>-<topic>`.
+  the kind folder, for example
+  `assignments/p01-synthetic-data-and-data-protection-report.pdf`.
+- Code and data files keep the names that their language or program needs,
+  such as C++ headers, MATLAB functions, Python modules or the instances that
+  a generator writes.
 - Do not commit compiled binaries, archives (`.zip`, `.tar.gz`) or generated
   output such as Doxygen HTML; commit the sources instead.
+
+### Project README
+
+Every project folder has a `README.md` with this structure:
+
+```markdown
+# Lab <N>: <topic>
+
+<Subject>, Universidad de La Laguna, <years>. Made in pairs.
+
+<One paragraph on what the project does.>
+
+## Layout
+
+- `<path>`: what it holds.
+
+## <Topic sections, optional: problem, design, results>
+
+## Build
+
+## Run
+```
+
+- The title starts with `Lab <N>`, `Labs <N> to <M>`, `Lab` without a number,
+  `Project`, or `Seminar <N>`.
+- The line after the title names the subject, the university and the
+  academic years. Group work adds `Made in pairs.` or
+  `Made in a group of <N>.`, the same size as in the project title.
+- `Build` and `Run` only appear when there is something to build or run.
+- Links are relative to the README. `npm run check` fails if a link in a
+  Markdown file of `assets/` or in this README points to a file or folder that
+  does not exist, or starts with a slash.
 
 The identifiers (`id`) of years, semesters and subjects appear in the URL. If
 you change one, the deep links that point to it change too.

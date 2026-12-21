@@ -1,6 +1,6 @@
-# Practice 04: polynomial reduction from SAT to 3-SAT
+# Lab 4: polynomial reduction from SAT to 3-SAT
 
-Computational Complexity, Universidad de La Laguna, 2026–2027.
+Computational Complexity, Universidad de La Laguna, 2026–2027. Made in a group of 4.
 
 A command-line tool that reads a SAT instance in CNF, applies the classic polynomial-time reduction **SAT ≤ₚ 3-SAT**, and writes the resulting 3-SAT instance in JSON.
 

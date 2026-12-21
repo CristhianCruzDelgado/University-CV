@@ -99,11 +99,3 @@ By attaching a dynamic `Rigidbody` (`IsKinematic = false`) to the cube, its move
 3. Control & Navigation: Moving via physical forces or velocity updates requires handling momentum and stopping distances, adding physical inertia to player navigation when steering toward humanoids and shield targets.
 
 As a result, making the cube a fully dynamic physical entity transforms rigid collisions into realistic impulse interactions, requiring precise velocity management while retaining event-driven notifications across the scene.
-
-## Other information
-
-This code was developed by:
-
-- [Cristhian Adoney Cruz Delgado](https://github.com/CristhianCruzDelgado)
-
-_23 October 2026_

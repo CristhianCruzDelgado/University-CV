@@ -9,14 +9,6 @@ An application for Android that shows the value of every sensor of the phone and
 - `src/`: Unity project. The scripts are in `src/Assets/`.
 - `docs/figures/video-1.gif`: recording of the application on a phone.
 
-## Open the project
-
-Open `src/` with Unity 6000.5.11f1. Unity downloads the packages of `Packages/manifest.json`.
-
-Import the TextMesh Pro essentials when Unity asks for them.
-
-Third-party packs are not included. Import them from the Asset Store to see the scene complete, since the references to their models stay in it: the RFA character pack (`RFA` folder, with the Player-URP prefab).
-
 ## Objective
 
 The practice requires building an Android APK in which:
@@ -27,7 +19,7 @@ The practice requires building an Android APK in which:
 - **GPS area:** the position is read from `Input.location.lastData`. If the device leaves a valid latitude/longitude range, the accelerometer is ignored and the character goes to **Idle**; if it stays outside for more than a number of seconds, **Death** is played. When it comes back, the character is restarted in **Idle**.
 - **Actions:** **Attack** is triggered by touching the screen, and **Jump** by a sharp upward acceleration peak with a configurable threshold. Both are `Trigger` parameters of the Animator and return to the movement state when they finish.
 
-## System Architecture and Component Configuration
+## System architecture and component configuration
 
 ### Scene Hierarchy Overview
 
@@ -75,7 +67,7 @@ The scripts are in `src/Assets/`.
 - **Jump (`CheckJump`):** estimates gravity with a low-pass filter (`Vector3.Lerp`) and projects the current acceleration minus gravity on the gravity direction. If the peak exceeds `jumpThreshold` (configurable in the Inspector), the `Jump` trigger is set, with a short cooldown to avoid repeated jumps.
 - **Attack (`CheckAttack`):** sets the `Attack` trigger when the screen is touched (`Touchscreen.current.primaryTouch`), with the mouse click as a fallback for the editor.
 
-## Sensor Measurements
+## Sensor measurements
 
 The practice was completed at home, so it was not possible to take separate measurements in the laboratory and in the garden of the ESIT. The values below were recorded with the phone lying still on a table and are visible in the demo video.
 
@@ -99,7 +91,7 @@ The practice was completed at home, so it was not possible to take separate meas
 
 The accelerometer and the gravity sensor measure about -1 g on the Z axis because the phone is lying face up, and the linear acceleration is close to 0 because it is not moving. The step counter is the number of steps since the last reboot of the phone. The device does not include pressure, humidity or ambient temperature sensors. The GPS position is rounded on purpose.
 
-## System Testing
+## System testing
 
 The application was built as an Android APK and tested on a mobile device. The following behaviors were verified:
 
@@ -117,10 +109,10 @@ Sensor values, movement, attack, jump and a full turn of the user while the char
 
 ![Application on a phone](docs/figures/video-1.gif)
 
-## Other information
+## Run
 
-This code was developed by:
+Open `src/` with Unity 6000.5.11f1. Unity downloads the packages of `Packages/manifest.json`.
 
-- [Cristhian Adoney Cruz Delgado](https://github.com/CristhianCruzDelgado)
+Import the TextMesh Pro essentials when Unity asks for them.
 
-_18 December 2026_
+Third-party packs are not included. Import them from the Asset Store to see the scene complete, since the references to their models stay in it: the RFA character pack (`RFA` folder, with the Player-URP prefab).

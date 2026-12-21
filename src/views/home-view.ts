@@ -15,13 +15,12 @@ const YEAR_LABEL_PATTERN = /^(.*?)\s*\((.*)\)$/u;
  */
 export function buildHomeView(openRoute: OpenRoute): HTMLElement {
   const home = createElement('main', { className: 'home' });
-  home.append(buildHomeHeader(), buildYearNav(openRoute));
+  home.append(buildHomeHeader(openRoute), buildYearNav(openRoute));
   return home;
 }
 
-function buildHomeHeader(): HTMLElement {
+function buildHomeHeader(openRoute: OpenRoute): HTMLElement {
   const header = createElement('header', { className: 'home-header' });
-  const meta = `${PROFILE.degree}${UI_TEXT.metaSeparator}${PROFILE.period}`;
   header.append(
     createExternalLink(
       PROFILE.university,
@@ -29,9 +28,33 @@ function buildHomeHeader(): HTMLElement {
       'home-university',
     ),
     createElement('h1', { className: 'home-name', text: PROFILE.name }),
-    createElement('p', { className: 'home-meta', text: meta }),
+    buildMetaRow(openRoute),
   );
   return header;
+}
+
+/**
+ * Builds the line under the name: the degree and its years, and next to them
+ * the button that opens the highlights.
+ * @param openRoute Opens the highlights when the button is pressed.
+ * @returns The row element.
+ */
+function buildMetaRow(openRoute: OpenRoute): HTMLElement {
+  const row = createElement('div', { className: 'home-meta-row' });
+  const meta = `${PROFILE.degree}${UI_TEXT.metaSeparator}${PROFILE.period}`;
+  const button = createElement('button', {
+    className: 'home-highlights',
+    text: UI_TEXT.highlights,
+  });
+  button.type = 'button';
+  button.addEventListener('click', () => {
+    openRoute({ kind: 'highlights' }, button);
+  });
+  row.append(
+    createElement('p', { className: 'home-meta', text: meta }),
+    button,
+  );
+  return row;
 }
 
 function buildYearNav(openRoute: OpenRoute): HTMLElement {

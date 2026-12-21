@@ -9,14 +9,6 @@ A game for Android built with AR Foundation and the **Google ARCore XR Plugin**.
 - `src/`: Unity project. `src/Assets/Starter Package/` holds the starter package of Google (Apache License 2.0) with the changes of the lab in `Spawner.cs`, `CarBehaviour.cs` and `CarManager.cs`.
 - `docs/figures/`: screenshots.
 
-## Open the project
-
-Open `src/` with Unity 6000.5.11f1. Unity downloads the packages of `Packages/manifest.json`.
-
-Import the TextMesh Pro essentials when Unity asks for them.
-
-Third-party packs are not included. Import them from the Asset Store to see the scene complete, since the references to their models stay in it: the spider pack with the Black Widow model.
-
 ## Objective
 
 The practice requires adapting the Codelab car game so that the car interacts with two different types of objects placed on the detected plane:
@@ -38,7 +30,7 @@ The specific goals are:
 - Unity with Android Build Support installed.
 - AR Foundation and ARCore XR Plugin packages added through the Package Manager.
 
-## System Architecture and Component Configuration
+## System architecture and component configuration
 
 ### Scene Hierarchy Overview
 
@@ -91,7 +83,7 @@ The specifications required that both packages and spiders reappear after being 
 
 In both cases the touched object is destroyed, so its spawner creates a new one in the next frame, and `UpdateScoreUI` refreshes the text with the current value (`"Score: <score>"`).
 
-## System Testing
+## System testing
 
 The application was built as an Android APK and tested on an ARCore-compatible mobile device. The following behaviors were checked then. The link between the car and the score text, and the trigger of the spider, were corrected in the code afterwards, so the last two need another test on the device:
 
@@ -102,10 +94,10 @@ The application was built as an Android APK and tested on an ARCore-compatible m
 - [ ] Touching a spider subtracts 1 point and a new spider appears.
 - [ ] The score is updated on screen after each collision.
 
-## Other information
+## Run
 
-This code was developed by:
+Open `src/` with Unity 6000.5.11f1. Unity downloads the packages of `Packages/manifest.json`.
 
-- [Cristhian Adoney Cruz Delgado](https://github.com/CristhianCruzDelgado)
+Import the TextMesh Pro essentials when Unity asks for them.
 
-_25 November 2026_
+Third-party packs are not included. Import them from the Asset Store to see the scene complete, since the references to their models stay in it: the spider pack with the Black Widow model.

@@ -1,0 +1,98 @@
+/* Highlights view: featured project cards, then the skills of the degree. */
+.highlights {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(28px, 5vh, 56px);
+}
+
+/* Six featured cards read as two rows of three. */
+.highlights .projects-list {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.project-origin {
+  font-size: 0.95rem;
+}
+
+.project-subject {
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+}
+
+.project-pending {
+  border-style: dashed;
+}
+
+.skills {
+  display: grid;
+  gap: 14px;
+}
+
+.skills-intro {
+  max-width: 72ch;
+  line-height: 1.45;
+}
+
+/* Skills sit as labels in rows. An open skill takes the whole row, so the
+   projects under it read as a list and the other labels stay in place. */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills-item:has(.skill[open]) {
+  flex-basis: 100%;
+}
+
+.skill {
+  border: 1px solid var(--fg);
+}
+
+.skill-summary {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6em;
+  padding: 4px 10px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.skill-summary::-webkit-details-marker {
+  display: none;
+}
+
+.skill-summary:hover,
+.skill[open] .skill-summary {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+.skill-name {
+  font-weight: 700;
+}
+
+.skill-count {
+  font-size: 0.85rem;
+}
+
+.skill-projects {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 10px 12px 12px 28px;
+}
+
+.skill-project {
+  font-weight: 600;
+  text-decoration-thickness: 1px;
+}
+
+@media (max-width: 1100px) {
+  .highlights .projects-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

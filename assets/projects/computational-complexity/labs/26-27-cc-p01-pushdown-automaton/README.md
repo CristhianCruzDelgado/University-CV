@@ -1,8 +1,15 @@
-# Practice 01: pushdown automaton
+# Lab 1: pushdown automaton
 
 Computational Complexity, Universidad de La Laguna, 2026–2027.
 
 A simulator of nondeterministic pushdown automata that accept by **empty stack**. It reads the definition of an automaton from a file, checks it, and tests words given by the keyboard or in a file, with an optional trace of the computation.
+
+## Layout
+
+- `include/`, `src/`: the code.
+- `data/`: example automata. Epsilon is written as `.`.
+- `tests/`: words and invalid definitions used by CTest.
+- `docs/p01-assignment.pdf`: statement, in Spanish.
 
 ## Problem description
 
@@ -28,20 +35,18 @@ Each class has a single responsibility:
 - `SimulationObserver`: what wants to know the steps of a simulation. `TraceWriter` prints them and `SilentObserver` ignores them, so the simulator does not know about the trace.
 - `Arguments`, `PushdownAutomatonApp`: the command line and the program itself.
 
-## Layout
-
-- `include/`, `src/`: the code.
-- `data/`: example automata. Epsilon is written as `.`.
-- `tests/`: words and invalid definitions used by CTest.
-- `docs/p01-assignment.pdf`: statement, in Spanish.
-
-## Run code
+## Build
 
 Requires CMake and a C++17 compiler. From this folder:
 
 ```shell
 cmake -S . -B build
 cmake --build build
+```
+
+## Run
+
+```shell
 ctest --test-dir build   # runs the tests
 ./build/pushdown-automaton -config data/anbn.txt -trace y
 ```
@@ -53,11 +58,3 @@ ctest --test-dir build   # runs the tests
 | `-in <file>` | Words to test, one per line. By default, the keyboard |
 | `-out <file>` | File for the trace. By default, the screen |
 | `-help` | Shows the options |
-
-## Other information
-
-This code was developed by:
-
-- [Cristhian Adoney Cruz Delgado](https://github.com/CristhianCruzDelgado)
-
-_18 September 2026_

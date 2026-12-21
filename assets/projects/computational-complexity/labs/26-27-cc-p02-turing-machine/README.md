@@ -1,8 +1,15 @@
-# Practice 02: Turing machine
+# Lab 2: Turing machine
 
 Computational Complexity, Universidad de La Laguna, 2026–2027.
 
 A simulator of deterministic multitape Turing machines, and two machines designed for it. It reads the definition of a machine from a file, checks it, and shows the tapes after testing each word.
+
+## Layout
+
+- `include/`, `src/`: the code.
+- `data/`: the designed machines and other examples.
+- `tests/`: words and invalid definitions used by CTest.
+- `docs/p02-assignment.pdf`: statement, in Spanish.
 
 ## Problem description
 
@@ -55,20 +62,18 @@ Each class has a single responsibility:
 - `TuringMachineSimulator`: runs a word and returns a `SimulationResult`. A machine that reaches the limit of steps is reported as such, not as a rejection.
 - `Arguments`, `TuringMachineApp`: the command line and the program itself.
 
-## Layout
-
-- `include/`, `src/`: the code.
-- `data/`: the designed machines and other examples.
-- `tests/`: words and invalid definitions used by CTest.
-- `docs/p02-assignment.pdf`: statement, in Spanish.
-
-## Run code
+## Build
 
 Requires CMake and a C++17 compiler. From this folder:
 
 ```shell
 cmake -S . -B build
 cmake --build build
+```
+
+## Run
+
+```shell
 ctest --test-dir build   # runs the tests
 ./build/turing-machine -config data/designed-tm-1.txt
 ```
@@ -78,11 +83,3 @@ ctest --test-dir build   # runs the tests
 | `-config <file>` | Definition of the machine |
 | `-in <file>` | Words to test, one per line. By default, the keyboard |
 | `-help` | Shows the options |
-
-## Other information
-
-This code was developed by:
-
-- [Cristhian Adoney Cruz Delgado](https://github.com/CristhianCruzDelgado)
-
-_3 October 2026_

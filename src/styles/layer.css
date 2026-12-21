@@ -11,7 +11,8 @@
   will-change: clip-path, transform;
 }
 
-.layer-year {
+.layer-year,
+.layer-highlights {
   --bg: var(--ull-white);
   --fg: var(--ull-purple);
   scrollbar-color: var(--ull-purple) var(--ull-white);
